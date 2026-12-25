@@ -303,9 +303,9 @@ export default function HomeV2() {
               </h1>
             ) : (
               <>
-                {/* H1 con la palabra clave, igual que el <title> de la home. */}
+                {/* Keyword H1: same as the home <title>, minus "Agencia de". */}
                 <h1 className='rd-h1 rd-h1-seo'>
-                  Agencia de <span className='rd-mark'>diseño web</span>{' '}
+                  <span className='rd-mark'>Diseño web</span>{' '}
                   <span className='text-[#e1f56e]'>y marketing digital.</span>
                 </h1>
                 <p className='rd-slogan mt-6'>Tu negocio, visible y sin líos.</p>
