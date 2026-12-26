@@ -6,7 +6,6 @@ import { useLandingScrollDepth } from './hooks/useLandingScrollDepth';
 import { LanguageProvider } from './contexts/LanguageContext';
 import { ContactModalProvider } from './contexts/ContactModalContext';
 import Header from './redesign/SiteHeader';
-import './redesign/redesign.css';
 import { PrefsProvider } from './redesign/prefs';
 import Footer from './redesign/SiteFooter';
 import MeasurementConsent from './components/MeasurementConsent';
