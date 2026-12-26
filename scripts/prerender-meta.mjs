@@ -559,6 +559,24 @@ const patchDistRedirects = (cities) => {
   }
 };
 
+// Vistas previas de Netlify (ramas y deploy previews): Google no debe
+// indexarlas. CONTEXT lo define Netlify; en producción no se escribe nada.
+const blockPreviewIndexing = () => {
+  const context = process.env.CONTEXT;
+  if (!context || context === 'production') return;
+  const headersPath = path.join(distDir, '_headers');
+  const current = existsSync(headersPath)
+    ? `${readFileSync(headersPath, 'utf-8').trimEnd()}\n\n`
+    : '';
+  writeFileSync(
+    headersPath,
+    `${current}/*\n  X-Robots-Tag: noindex, nofollow\n`,
+    'utf-8',
+  );
+  console.log(`[prerender-meta] Contexto "${context}": vista previa con noindex.`);
+};
+
+blockPreviewIndexing();
 writeNotFoundPage(localWeb.buildNotFoundBodyHtml());
 const sitemapUrls = writeSitemap(cityList);
 patchDistRedirects(cityList);
