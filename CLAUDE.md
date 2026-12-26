@@ -48,6 +48,8 @@ Si tocas ciudades, ejecuta también `npm run local-web:similar`.
 
 ## Vista previa
 
+Cada push a `rediseno-2027` se publica en https://rediseno-2027--danipereiraweb.netlify.app
+
 En Netlify, todo lo que no es producción sale con `X-Robots-Tag: noindex` y sin analítica en `*.netlify.app`. Los formularios y los enlaces de pago sí son los reales: no completes pagos y marca los envíos como prueba.
 
 ## Tareas
