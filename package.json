@@ -9,6 +9,8 @@
     "check": "tsc --noEmit && eslint .",
     "local-web:similar": "node scripts/local-web-similarity.mjs",
     "lint": "eslint .",
+    "seo:save": "node scripts/seo-baseline.mjs save",
+    "seo:compare": "node scripts/seo-baseline.mjs compare",
     "preview": "vite preview"
   },
   "dependencies": {
