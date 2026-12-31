@@ -1,6 +1,6 @@
 // Modo mantenimiento de 36web.es.
 //
-// Para activarlo: MANTENIMIENTO_ACTIVO = false y publicar en main.
+// Para activarlo: MANTENIMIENTO_ACTIVO = true y publicar en main.
 // Para quitarlo: volver a false y publicar.
 //
 // Responde 503 con Retry-After en la misma URL, sin redirigir: así Google
