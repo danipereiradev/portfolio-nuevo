@@ -65,7 +65,6 @@ export const allTestimonials: Testimonial[] = [
   {
     name: 'Bruno Tomás',
     company: 'El viaje de los elefantes (blog de viajes)',
-    website: 'https://elviajedeloselefantes.com',
     date: 'Hace 4 semanas',
     text: 'Daniel es un gran profesional. Me ha hecho dos páginas webs para mis dos proyectos profesionales los cuales son de campos totalmente diferentes. Y en ambos he quedado muy satisfecho, pues entendió mi idea para plasmarla en cada página. Además también me dio ideas para que fueran más atractivas.',
     highlight:
