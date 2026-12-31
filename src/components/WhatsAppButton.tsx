@@ -115,7 +115,7 @@ const WhatsAppButton = () => {
   };
 
   return (
-    <div className={`fixed bottom-6 right-6 z-40 ${isAdsLaunchLandingPath(pathname) ? '' : 'md:hidden'}`}>
+    <div className={`whatsapp-bubble fixed bottom-6 right-6 z-40 ${isAdsLaunchLandingPath(pathname) ? '' : 'md:hidden'}`}>
       <a
         href={whatsappUrl}
         target='_blank'

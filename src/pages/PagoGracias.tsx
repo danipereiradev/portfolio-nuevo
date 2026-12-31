@@ -4,7 +4,6 @@ import {
   THANK_YOU_PAGES,
   type ThankYouVariant,
 } from '../config/payments';
-import { trackLaunchReserveThankYou } from '../utils/analytics';
 
 const SITE_URL = 'https://36web.es';
 
@@ -55,14 +54,10 @@ const PagoGracias = ({
     }
     canonicalLink.setAttribute('href', canonicalUrl);
 
-    if (variant === 'web-299') {
-      trackLaunchReserveThankYou();
-    }
-
     return () => {
       document.querySelector('meta[name="robots"]')?.remove();
     };
-  }, [copy.body, copy.heading, copy.path, copy.title, variant]);
+  }, [copy.body, copy.heading, copy.path, copy.title]);
 
   return (
     <main className='flex min-h-screen items-center justify-center bg-white px-4 text-center text-[#101010]'>
@@ -76,13 +71,6 @@ const PagoGracias = ({
         <p className='mt-4 text-base leading-relaxed text-[#4d4d4c]'>
           {copy.body}
         </p>
-        {variant === 'web-299' ? (
-          <p className='mt-6 text-sm leading-relaxed text-[#4d4d4c]'>
-            Si más adelante quieres que nos ocupemos de la web, hay
-            mantenimiento desde 39,90 € + IVA/mes. Es opcional. Te lo contamos
-            cuando hablemos.
-          </p>
-        ) : null}
       </div>
     </main>
   );

@@ -9,7 +9,6 @@ import {
   ADS_LAUNCH_FORM_ORIGIN,
   isAdsLandingPath,
 } from '../config/contact';
-import { LAUNCH_PRICE } from '../config/launchOffer';
 
 declare global {
   interface Window {
@@ -206,11 +205,6 @@ export const trackGoogleAdsWhatsAppConversion = (url: string): boolean => {
   return false;
 };
 
-// Evento GA4/GTM para el clic en reservar (oferta de lanzamiento).
-// En GTM se puede marcar como conversión. Si más adelante hay un send_to
-// oficial de Ads (AW-…/label), pegarlo en GOOGLE_ADS_LAUNCH_RESERVE_SEND_TO.
-const ADS_CONVERSION_RESERVA = 'ads_conversion_Reserva_1';
-
 /**
  * send_to de Google Ads para el envío del formulario de la landing
  * `/landing-mantenimiento-web`.
@@ -236,169 +230,6 @@ export const trackGoogleAdsMaintenanceFormConversion = (): void => {
       send_to: GOOGLE_ADS_MAINTENANCE_FORM_SEND_TO,
       value: 1,
       currency: 'EUR',
-    });
-  } catch {
-    // La analítica nunca debe romper la experiencia del usuario.
-  }
-};
-
-/**
- * send_to de Google Ads para el clic en Reservar (Stripe).
- * Vacío hasta que exista la conversión en la cuenta.
- */
-export const GOOGLE_ADS_LAUNCH_RESERVE_SEND_TO = '';
-
-/**
- * Dispara la conversión de reserva (Stripe) y navega al pago.
- * Misma lógica que WhatsApp: no bloquear si no hay gtag; esperar callback.
- */
-export const trackGoogleAdsLaunchReserveConversion = (
-  url: string,
-  locationSection: string,
-): boolean => {
-  if (typeof window === 'undefined') return false;
-
-  trackPricingSplitPayment('landing promo 590');
-  trackEvent('landing_promo_590_reserve_click', {
-    event_category: 'landing_promo_590',
-    event_label: locationSection,
-    location_section: locationSection,
-    value: 99,
-    currency: 'EUR',
-  });
-  trackEvent('begin_checkout', {
-    event_category: 'ecommerce',
-    event_label: 'landing promo 590',
-    location_section: locationSection,
-    landing_name: 'landing promo 590',
-    value: 99,
-    currency: 'EUR',
-    item_name: 'Reserva web profesional',
-  });
-
-  let navigated = false;
-  const go = () => {
-    if (navigated) return;
-    navigated = true;
-    if (url) {
-      window.location.assign(url);
-    }
-  };
-
-  if (isAnalyticsDisabled() || typeof window.gtag !== 'function') {
-    go();
-    return false;
-  }
-
-  try {
-    window.gtag('event', ADS_CONVERSION_RESERVA, {
-      page_path: window.location.pathname,
-      page_title: document.title,
-      event_category: 'lead',
-      event_label: locationSection,
-      value: 99,
-      currency: 'EUR',
-    });
-
-    if (GOOGLE_ADS_LAUNCH_RESERVE_SEND_TO) {
-      window.gtag('event', 'conversion', {
-        send_to: GOOGLE_ADS_LAUNCH_RESERVE_SEND_TO,
-        value: 99,
-        currency: 'EUR',
-        event_callback: go,
-      });
-    } else {
-      window.gtag('event', 'generate_lead', {
-        value: 99,
-        currency: 'EUR',
-        event_callback: go,
-      });
-    }
-  } catch {
-    go();
-    return false;
-  }
-
-  setTimeout(go, 800);
-  return false;
-};
-
-const THANKYOU_TRACKED_KEY = 'launch-reserve-thankyou-tracked';
-
-const ADS_CONVERSION_RESERVA_PAGO = 'ads_conversion_ReservaPago_1';
-
-/** Conversión oficial Ads: reserva pagada (oferta Web 299). */
-export const GOOGLE_ADS_LAUNCH_RESERVE_PAID_SEND_TO =
-  'AW-18305239496/aCsFCL3PvekcEMiTz5hE';
-
-const LAUNCH_THANKYOU_PATH = '/pago/gracias/web-299';
-
-let launchReserveThankYouLocked = false;
-
-/**
- * Conversión de reserva pagada (página de gracias).
- * Llamar UNA vez al cargar /pago/gracias/web-299.
- * No usar en /pago/gracias ni en ninguna otra ruta.
- */
-export const trackLaunchReserveThankYou = (): void => {
-  if (typeof window === 'undefined') return;
-  if (isAnalyticsDisabled()) return;
-
-  const path = window.location.pathname.replace(/\/+$/, '') || '/';
-  if (path !== LAUNCH_THANKYOU_PATH) return;
-
-  if (launchReserveThankYouLocked) return;
-  try {
-    if (sessionStorage.getItem(THANKYOU_TRACKED_KEY) === '1') return;
-  } catch {
-    // Safari privado: el candado de módulo evita el doble disparo en esta carga.
-  }
-
-  launchReserveThankYouLocked = true;
-  try {
-    sessionStorage.setItem(THANKYOU_TRACKED_KEY, '1');
-  } catch {
-    // Sin sessionStorage: el candado de módulo sigue valiendo en esta sesión JS.
-  }
-
-  trackEvent('landing_promo_590_purchase', {
-    event_category: 'landing_promo_590',
-    event_label: 'landing promo 590',
-    value: 99,
-    currency: 'EUR',
-  });
-  trackEvent('purchase', {
-    event_category: 'ecommerce',
-    event_label: 'landing promo 590',
-    landing_name: 'landing promo 590',
-    value: 99,
-    currency: 'EUR',
-    item_name: 'Reserva web profesional',
-  });
-
-  try {
-    window.gtag?.('event', 'purchase', {
-      value: 99,
-      currency: 'EUR',
-      items: [
-        {
-          item_id: 'reserva-web-profesional',
-          item_name: 'Reserva web profesional',
-          price: 99,
-          quantity: 1,
-        },
-      ],
-    });
-    window.gtag?.('event', ADS_CONVERSION_RESERVA_PAGO, {
-      page_path: window.location.pathname,
-      page_title: document.title,
-      event_category: 'ecommerce',
-      value: 99,
-      currency: 'EUR',
-    });
-    window.gtag?.('event', 'conversion', {
-      send_to: GOOGLE_ADS_LAUNCH_RESERVE_PAID_SEND_TO,
-      transaction_id: '',
     });
   } catch {
     // La analítica nunca debe romper la experiencia del usuario.
@@ -849,13 +680,13 @@ export const trackLandingPromo590FormSubmit = () => {
     event_category: 'landing_promo_590',
     event_label: 'landing promo 590',
     landing_name: 'landing promo 590',
-    value: LAUNCH_PRICE,
+    value: 590,
     currency: 'EUR',
   });
 
   try {
     window.gtag?.('event', 'generate_lead', {
-      value: LAUNCH_PRICE,
+      value: 590,
       currency: 'EUR',
       landing_name: 'landing promo 590',
     });

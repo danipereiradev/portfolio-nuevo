@@ -1,9 +1,6 @@
 /** URL de retorno tras el pago. En Stripe Payment Link, usarla como success URL. */
 export const PAYMENT_SUCCESS_PATH = '/pago/gracias';
 
-/** Gracias de la oferta de lanzamiento 590 €. Success URL del Payment Link. */
-export const PAYMENT_LAUNCH_SUCCESS_PATH = '/pago/gracias/web-299';
-
 export const PAYMENT_ROBOTS = 'noindex, nofollow, noarchive';
 
 export type ThankYouPage = {
@@ -19,12 +16,6 @@ export const THANK_YOU_PAGES = {
     title: 'Pago recibido | 36web',
     heading: 'Pago recibido',
     body: 'Gracias. Hemos recibido tu pago. En breve la persona encargada de tu proyecto se pondrá en contacto contigo.',
-  },
-  'web-299': {
-    path: PAYMENT_LAUNCH_SUCCESS_PATH,
-    title: 'Reserva recibida | 36web',
-    heading: 'Gracias por reservar tu web profesional con 36web',
-    body: 'En breve la persona encargada de tu proyecto se pondrá en contacto contigo.',
   },
   'bono-tecnico-3h': {
     path: '/pago/gracias/bono-tecnico-3h',
@@ -190,28 +181,6 @@ export const paymentConfigs: Record<string, PaymentConfig> = {
     ],
     conditions:
       '*Servicio con permanencia mínima de 6 meses.\nLa suscripción se renueva mensualmente y, una vez cumplido el periodo mínimo, puede cancelarse según las condiciones acordadas.',
-  },
-  'reserva-web-profesional-esencial': {
-    id: 'reserva-web-profesional-esencial',
-    clientName: 'Oferta de lanzamiento',
-    serviceName: 'Reserva — Web profesional',
-    description:
-      'Reserva de 99 € + IVA para la web profesional de lanzamiento (Por 590 € + IVA). El resto (491 € + IVA) se paga antes de la publicación. Queda lista en 1–2 semanas desde que nos entregas la información de tu negocio.',
-    amount: 99,
-    vatRate: 21,
-    paymentType: 'one_time',
-    // Success URL en Stripe: https://36web.es/pago/gracias/web-299
-    stripePaymentLink: 'https://buy.stripe.com/5kQ9ATcWL0Y0dfDaFI4AU01',
-    includes: [
-      'Reserva para empezar el proyecto',
-      'Web profesional Por 590 € + IVA',
-      'Tú entregas logo, textos y fotos',
-      'Hosting incluido. El dominio lo pagas tú: 12 € al año, a tu nombre',
-      'Lista en 1–2 semanas desde que nos entregas la información de tu negocio',
-      'Sin permanencia. La web es tuya',
-    ],
-    conditions:
-      '*El importe de esta página es solo la reserva (99 € + IVA).\nEl resto (491 € + IVA) se paga antes de la publicación.',
   },
   [MAINTENANCE_PACK_3H_ID]: {
     id: MAINTENANCE_PACK_3H_ID,
