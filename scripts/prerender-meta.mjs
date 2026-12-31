@@ -54,7 +54,15 @@ const buildHeroPreloadTags = (routePath) => {
   return tags.join('\n    ');
 };
 
-const template = readFileSync(distIndexPath, 'utf-8');
+// El CSS va dentro del HTML: la primera pintura no espera a otra petición.
+const inlineCss = (html) =>
+  html.replace(
+    /<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"[^>]*>/g,
+    (_tag, href) =>
+      `<style>${readFileSync(path.join(distDir, href), 'utf-8').trim()}</style>`,
+  );
+
+const template = inlineCss(readFileSync(distIndexPath, 'utf-8'));
 
 const escapeHtml = (value) =>
   value

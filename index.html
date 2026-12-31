@@ -58,10 +58,17 @@
     <script>
       (function () {
         if (window.__36webNoAnalytics) return;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-V288FHTPLQ';
-        document.head.appendChild(s);
+        // La cola (dataLayer) existe desde ya; el script de Google se descarga
+        // cuando la página ha cargado, para no retrasar lo que se ve. En pagos
+        // y gracias va inmediato: ahí se miden las conversiones.
+        var load = function () {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-V288FHTPLQ';
+          document.head.appendChild(s);
+        };
+        if (/^\/(pago|gracias)(\/|$)/.test(location.pathname)) load();
+        else window.addEventListener('load', load);
         window.dataLayer = window.dataLayer || [];
         window.gtag = function () {
           window.dataLayer.push(arguments);
@@ -109,7 +116,22 @@
       type="font/woff2"
       crossorigin
     />
+    <link
+      rel="preload"
+      href="/fonts/inter-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <style>
+      /* Un solo archivo para todos los pesos de Inter (antes eran seis). */
+      @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-display: swap;
+        font-weight: 100 900;
+        src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2');
+      }
       @font-face {
         font-family: 'Space Grotesk';
         font-style: normal;
