@@ -66,11 +66,6 @@
     "description": "Activación del servicio acordado.",
     "robots": "noindex, nofollow, noarchive"
   },
-  "/pago/paquete-horas": {
-    "title": "Paquete de horas | 36web",
-    "description": "Paga un paquete de horas de diseño y desarrollo a 35 €/h + IVA.",
-    "robots": "noindex, nofollow, noarchive"
-  },
   "/pago/paquete-mantenimiento-3h": {
     "title": "Bono técnico 3 horas | 36web",
     "description": "3 horas de trabajo en tu web. Se descuentan según el tiempo real. Las que no uses duran 6 meses.",
@@ -94,11 +89,6 @@
   "/pago/mantenimiento-negocio": {
     "title": "Mantenimiento Web · Plan Negocio | 36web",
     "description": "Mantenimiento mensual para webs activas: 79,90 € + IVA/mes. Sin permanencia.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/mantenimiento-ecommerce": {
-    "title": "Mantenimiento Ecommerce | 36web",
-    "description": "Activa el mantenimiento de tienda online desde 149 € + IVA/mes.",
     "robots": "noindex, nofollow, noarchive"
   },
   "/pago/google-ads": {

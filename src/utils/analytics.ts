@@ -883,17 +883,6 @@ export const trackLandingPromo590FitSubmit = () => {
   });
 };
 
-export const trackHoursPackCheckout = (hours: number, total: number) => {
-  trackEvent('begin_checkout', {
-    event_category: 'paquete_horas',
-    event_label: `${hours}h`,
-    hours,
-    value: total,
-    currency: 'EUR',
-    item_name: 'Paquete de horas',
-  });
-};
-
 // /mantenimiento-web
 
 export const trackMaintenancePageView = () => {
