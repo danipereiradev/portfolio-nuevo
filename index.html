@@ -15,33 +15,6 @@
       })();
     </script>
     <!--hero-lcp-->
-    <script>
-      (function () {
-        var path = location.pathname.replace(/\/+$/, '') || '/';
-        try {
-          path = decodeURIComponent(path);
-        } catch (e) {}
-        var images = {
-          '/': '/video/hero-home-2.jpg',
-        };
-        var warm = {};
-        var image = images[path];
-        if (image) {
-          document.documentElement.style.backgroundColor = '#141414';
-          warm.img = new Image();
-          warm.img.fetchPriority = 'high';
-          warm.img.src = image;
-        }
-        if (path === '/') {
-          warm.video = document.createElement('video');
-          warm.video.preload = 'auto';
-          warm.video.muted = true;
-          warm.video.playsInline = true;
-          warm.video.src = '/video/video%20home_2.mp4';
-        }
-        window.__36webHeroWarm = warm;
-      })();
-    </script>
 
     <!-- Excluir tráfico propio: ?noanalytics=1 (se guarda en este navegador).
          ?noanalytics=0 lo reactiva. Localhost no envía. -->
