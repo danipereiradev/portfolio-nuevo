@@ -39,8 +39,8 @@ function ProjectCard({ p }: { p: PortfolioPageProject }) {
   const hasCase = Boolean(caseSlug && CASES.some((c) => c.slug === caseSlug));
   const href = hasCase ? `${CASES_PATH}/${caseSlug}` : p.url;
   const ext = hasCase ? {} : { target: '_blank', rel: PORTFOLIO_PROJECT_LINK_REL };
-  return (
-    <a href={href} {...ext} className='rd-card group flex h-full flex-col overflow-hidden'>
+  const inner = (
+    <>
       <div className='aspect-[3/2] overflow-hidden bg-black'>
         <img
           src={p.image}
@@ -66,7 +66,14 @@ function ProjectCard({ p }: { p: PortfolioPageProject }) {
           ) : null}
         </div>
       </div>
+    </>
+  );
+  return href ? (
+    <a href={href} {...ext} className='rd-card group flex h-full flex-col overflow-hidden'>
+      {inner}
     </a>
+  ) : (
+    <article className='rd-card group flex h-full flex-col overflow-hidden'>{inner}</article>
   );
 }
 
