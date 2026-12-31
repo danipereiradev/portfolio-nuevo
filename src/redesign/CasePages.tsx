@@ -1,9 +1,10 @@
-import { Navigate, useParams } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { CONTACT_PATH, PORTFOLIO_PATH, buildWhatsAppUrl, withSlash } from '../config/contact';
 import { CASES_PATH, CaseItem } from './cases';
 import { usePrefs } from './prefs';
 import { useCases } from './i18n/content';
+import NotFound from '../pages/NotFound';
 import SerpProof from './SerpProof';
 import BgDigit from './BgDigit';
 import { LOCAL_WEB_LISTED_CITIES } from '../data/localWebCities';
@@ -136,7 +137,7 @@ export default function CasePage() {
   const CASES = useCases();
   const idx = CASES.findIndex((c) => c.slug === slug);
   usePageMeta(`${CASES_PATH}/${slug}`);
-  if (idx < 0) return <Navigate to={withSlash(CASES_PATH)} replace />;
+  if (idx < 0) return <NotFound />;
   const c = CASES[idx];
   const next = CASES[(idx + 1) % CASES.length];
 

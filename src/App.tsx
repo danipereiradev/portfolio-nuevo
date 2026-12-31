@@ -58,6 +58,7 @@ const CondicionesDelProyecto = lazy(
 const LegalDocument = lazy(() => import('./redesign/LegalV2'));
 const TrabajaConNosotros = lazy(() => import('./pages/TrabajaConNosotros'));
 const PortfolioPage = lazy(() => import('./redesign/PortfolioV2'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 const Gracias = lazy(() => import('./pages/Gracias'));
 const Maintenance = lazy(() => import('./pages/Maintenance'));
 const Pago = lazy(() => import('./pages/Pago'));
@@ -193,7 +194,7 @@ function AppContent() {
             <Route path={PORTFOLIO_PATH} element={<PortfolioPage />} />
             <Route path={CONTACT_PATH} element={<ContactV2 />} />
             <Route path={FORM_THANKS_PATH} element={<Gracias />} />
-            <Route path='*' element={<Navigate to='/' replace />} />
+            <Route path='*' element={<NotFound />} />
           </Routes>
         </Suspense>
 

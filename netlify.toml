@@ -319,7 +319,9 @@
   to = "/aviso-legal/index.html"
   status = 200
 
+# Lo que no existe devuelve 404 de verdad (antes salía la home con 200).
+# Toda ruta nueva necesita su ficha en src/seo/pagesMeta.json para tener HTML.
 [[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 200
+  to = "/404.html"
+  status = 404

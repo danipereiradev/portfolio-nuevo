@@ -98,4 +98,4 @@ https://www.36web.es/*  https://36web.es/:splat  301!
 /gracias/mantenimiento-web-negocio-mensual /gracias/mantenimiento-web-negocio-mensual/index.html 200
 /pago/*                         /pago/index.html                           200
 
-/*    /index.html   200
+/*    /404.html   404

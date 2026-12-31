@@ -1,6 +1,7 @@
 import { Navigate, useParams } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { CONTACT_PATH, buildWhatsAppUrl, withSlash } from '../config/contact';
+import NotFound from '../pages/NotFound';
 import GoogleBadge from './GoogleBadge';
 import { SERVICES_PATH } from './services';
 import { usePrefs } from './prefs';
@@ -80,7 +81,7 @@ export default function ServicePageV2({ slug: slugProp }: { slug?: string }) {
   const { services: SERVICES, all: ALL_SERVICES } = useServices();
   const s = ALL_SERVICES.find((x) => x.slug === slug);
   usePageMeta(s && !s.href.startsWith(SERVICES_PATH) ? s.href : `${SERVICES_PATH}/${slug}`);
-  if (!s || !s.page) return <Navigate to={withSlash(SERVICES_PATH)} replace />;
+  if (!s || !s.page) return <NotFound />;
   if (!slugProp && !s.href.startsWith(SERVICES_PATH)) return <Navigate to={withSlash(s.href)} replace />;
   const p = s.page;
   const others = SERVICES.filter((x) => x.slug !== s.slug).slice(0, 3);

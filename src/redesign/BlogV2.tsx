@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
-import { Navigate, useParams } from 'react-router-dom';
+import NotFound from '../pages/NotFound';
+import { useParams } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { useJsonLd } from '../hooks/useJsonLd';
 import { CONTACT_PATH, buildWhatsAppUrl, withSlash } from '../config/contact';
@@ -225,7 +226,7 @@ export default function BlogPostV2() {
   }, [post]);
   useJsonLd('jsonld-blog-post', jsonLd);
 
-  if (!post) return <Navigate to={withSlash(BLOG_PATH)} replace />;
+  if (!post) return <NotFound />;
 
   return (
     <main className='rd rd-page'>

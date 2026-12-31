@@ -48,8 +48,9 @@ const setMetaByAttr = (
  */
 export const usePageMeta = (path: string) => {
   useEffect(() => {
-    const meta =
-      (pagesMeta as PagesMeta)[path] ?? (pagesMeta as PagesMeta)['/'];
+    const meta = (pagesMeta as PagesMeta)[path];
+    // Ruta sin ficha: se queda lo que trae el HTML (no se copia la home).
+    if (!meta) return;
     const { title, description, canonical, ogType } = meta;
     const robots =
       meta.robots ??
