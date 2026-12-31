@@ -180,7 +180,7 @@ export function BlogIndex() {
 export default function BlogPostV2() {
   const { slug } = useParams<{ slug: string }>();
   const post = slug ? getPostBySlug(slug) : undefined;
-  const path = post ? getPostPath(post.slug) : BLOG_PATH;
+  const path = post ? getPostPath(post.slug) : '';
   const related = slug ? getRelatedPosts(slug, 3) : [];
   usePageMeta(path);
   const { t } = usePrefs();

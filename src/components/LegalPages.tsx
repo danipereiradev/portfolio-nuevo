@@ -24,7 +24,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
             </div>
 
             <div className='prose max-w-none'>
-              <p className='text-gray-600 mb-6'>
+              <p className='text-gray-600 mb-6' suppressHydrationWarning>
                 <strong>Última actualización:</strong>{' '}
                 {new Date().toLocaleDateString('es-ES')}
               </p>
@@ -229,7 +229,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
             </div>
 
             <div className='prose max-w-none'>
-              <p className='text-gray-600 mb-6'>
+              <p className='text-gray-600 mb-6' suppressHydrationWarning>
                 <strong>Última actualización:</strong>{' '}
                 {new Date().toLocaleDateString('es-ES')}
               </p>
@@ -486,7 +486,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
             </div>
 
             <div className='prose max-w-none'>
-              <p className='text-gray-600 mb-6'>
+              <p className='text-gray-600 mb-6' suppressHydrationWarning>
                 <strong>Última actualización:</strong>{' '}
                 {new Date().toLocaleDateString('es-ES')}
               </p>

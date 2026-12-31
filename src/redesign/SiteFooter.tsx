@@ -98,7 +98,7 @@ export default function SiteFooter() {
         </div>
 
         <div className='flex flex-col gap-4 border-t border-white/10 pt-6 text-xs text-white/40 md:flex-row md:items-center md:justify-between'>
-          <p>© {new Date().getFullYear()} 36web</p>
+          <p suppressHydrationWarning>© {new Date().getFullYear()} 36web</p>
           <ul className='flex flex-wrap gap-5'>
             {LEGAL.map((l) => (
               <li key={l.href}><a href={withSlash(l.href)} className='hover:text-white'>{t(l.label[0], l.label[1])}</a></li>
