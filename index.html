@@ -65,17 +65,28 @@
     <script>
       (function () {
         if (window.__36webNoAnalytics) return;
-        // La cola (dataLayer) existe desde ya; el script de Google se descarga
-        // cuando la página ha cargado, para no retrasar lo que se ve. En pagos
-        // y gracias va inmediato: ahí se miden las conversiones.
+        // La cola (dataLayer) existe desde ya; el script de Google (150 kB) se
+        // descarga con el primer gesto (tocar, bajar, teclear) o a los 6 s de
+        // cargar la página, para no bloquear el móvil al entrar. En pagos y
+        // gracias va inmediato: ahí se miden las conversiones.
+        var loaded = false;
+        var gestures = ['pointerdown', 'pointermove', 'touchstart', 'keydown', 'scroll'];
         var load = function () {
+          if (loaded) return;
+          loaded = true;
+          gestures.forEach(function (g) { window.removeEventListener(g, load); });
           var s = document.createElement('script');
           s.async = true;
           s.src = 'https://www.googletagmanager.com/gtag/js?id=G-V288FHTPLQ';
           document.head.appendChild(s);
         };
         if (/^\/(pago|gracias)(\/|$)/.test(location.pathname)) load();
-        else window.addEventListener('load', load);
+        else {
+          gestures.forEach(function (g) {
+            window.addEventListener(g, load, { passive: true });
+          });
+          window.addEventListener('load', function () { setTimeout(load, 6000); });
+        }
         window.dataLayer = window.dataLayer || [];
         window.gtag = function () {
           window.dataLayer.push(arguments);

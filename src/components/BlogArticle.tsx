@@ -1,6 +1,6 @@
 import { formatPostDate, type BlogPost } from '../blog/types';
 import { PictureImg } from './PictureImg';
-import { unsplashSrcSet } from '../utils/unsplash';
+import { photoSrcSet } from '../utils/srcset';
 
 export const BlogFigure = ({
   src,
@@ -15,7 +15,7 @@ export const BlogFigure = ({
     <div className='overflow-hidden rounded-lg'>
       <PictureImg
         src={src}
-        srcSet={unsplashSrcSet(src)}
+        srcSet={photoSrcSet(src)}
         sizes='(max-width: 1023px) 80vw, 700px'
         alt={alt}
         width={1200}

@@ -7,6 +7,7 @@ import { useCases } from './i18n/content';
 import NotFound from '../pages/NotFound';
 import SerpProof from './SerpProof';
 import BgDigit from './BgDigit';
+import { photoSrcSet } from '../utils/srcset';
 
 export function CaseCard({ c }: { c: CaseItem }) {
   const { t } = usePrefs();
@@ -15,6 +16,8 @@ export function CaseCard({ c }: { c: CaseItem }) {
       <div className='aspect-[3/2] overflow-hidden bg-black'>
         <img
           src={c.image}
+          srcSet={photoSrcSet(c.image)}
+          sizes='(max-width: 767px) 92vw, 640px'
           alt={t(`Web de ${c.name}`, `${c.name} website`)}
           loading='lazy'
           className='h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.02]'
@@ -183,7 +186,16 @@ export default function CasePage() {
       {/* IMAGEN */}
       <section className='mx-auto max-w-[1320px] px-5 md:px-8'>
         <a href={c.url} target='_blank' rel='noopener noreferrer' className='group relative block overflow-hidden rounded-[1.5rem] border border-white/10'>
-          <img src={c.image} alt={t(`Web de ${c.name}`, `${c.name} website`)} className='w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]' />
+          <img
+            src={c.image}
+            srcSet={photoSrcSet(c.image)}
+            sizes='(max-width: 1320px) 92vw, 1256px'
+            width={1536}
+            height={1024}
+            alt={t(`Web de ${c.name}`, `${c.name} website`)}
+            {...{ fetchpriority: 'high' }}
+            className='w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]'
+          />
           <span className='absolute bottom-5 right-5 rounded-full bg-[#e1f56e] px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-[#0b0c0a]'>
             {t('Ver la web', 'Visit website')} ↗
           </span>

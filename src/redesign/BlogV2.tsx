@@ -14,7 +14,7 @@ import {
 } from '../blog/posts';
 import { SpanishOnlyNotice, usePrefs } from './prefs';
 import { formatDate } from './i18n/content';
-import { unsplashSrcSet } from '../utils/unsplash';
+import { photoSrcSet } from '../utils/srcset';
 import BgDigit from './BgDigit';
 
 const SITE_URL = 'https://36web.es';
@@ -40,7 +40,7 @@ export function PostCard({ post }: { post: BlogPost }) {
       <div className='aspect-[3/2] overflow-hidden bg-black'>
         <img
           src={post.image}
-          srcSet={unsplashSrcSet(post.image)}
+          srcSet={photoSrcSet(post.image)}
           sizes='(max-width: 767px) 92vw, 420px'
           alt={post.imageAlt}
           loading='lazy'
@@ -254,7 +254,7 @@ export default function BlogPostV2() {
         <div className='overflow-hidden rounded-[1.5rem] border border-white/10 bg-black'>
           <img
             src={post.image}
-            srcSet={unsplashSrcSet(post.image)}
+            srcSet={photoSrcSet(post.image)}
             sizes='(max-width: 1100px) 92vw, 1040px'
             alt={post.imageAlt}
             {...{ fetchpriority: 'high' }}
