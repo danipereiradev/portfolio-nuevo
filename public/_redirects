@@ -74,6 +74,21 @@ https://www.36web.es/*  https://36web.es/:splat  301!
 /diseno-web/a-coruna/           /diseno-web/   301!
 /diseno-web/valencia            /diseno-web/   301!
 /diseno-web/valencia/           /diseno-web/   301!
+# Páginas de ciudad retiradas (dic 2026)
+/diseno-web/madrid   /diseno-web/   301!
+/diseno-web/madrid/   /diseno-web/   301!
+/diseno-web/torrejon-de-ardoz   /diseno-web/   301!
+/diseno-web/torrejon-de-ardoz/   /diseno-web/   301!
+/diseno-web/alcala-de-henares   /diseno-web/   301!
+/diseno-web/alcala-de-henares/   /diseno-web/   301!
+/diseno-web/san-fernando-de-henares   /diseno-web/   301!
+/diseno-web/san-fernando-de-henares/   /diseno-web/   301!
+/diseno-web/coslada   /diseno-web/   301!
+/diseno-web/coslada/   /diseno-web/   301!
+/diseno-web/vigo   /diseno-web/   301!
+/diseno-web/vigo/   /diseno-web/   301!
+/diseno-web/logrono   /diseno-web/   301!
+/diseno-web/logrono/   /diseno-web/   301!
 /diseno-web/*                   /404.html                                  404
 /contacto                      /contacto/index.html                        200
 /gracias                       /gracias/index.html                         200
@@ -98,4 +113,4 @@ https://www.36web.es/*  https://36web.es/:splat  301!
 /gracias/mantenimiento-web-negocio-mensual /gracias/mantenimiento-web-negocio-mensual/index.html 200
 /pago/*                         /pago/index.html                           200
 
-/*    /index.html   200
+/*    /404.html   404

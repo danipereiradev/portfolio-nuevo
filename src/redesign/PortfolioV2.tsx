@@ -10,6 +10,7 @@ import {
 import { APP_PROJECTS, appImage, type AppProject } from '../data/appProjects';
 import { CASES, CASES_PATH } from './cases';
 import { usePrefs } from './prefs';
+import { photoSrcSet } from '../utils/srcset';
 import { usePortfolioText } from './i18n/content';
 import { PORTFOLIO_EN } from './i18n/portfolioEn';
 import BgDigit from './BgDigit';
@@ -43,6 +44,8 @@ function ProjectCard({ p }: { p: PortfolioPageProject }) {
       <div className='aspect-[3/2] overflow-hidden bg-black'>
         <img
           src={p.image}
+          srcSet={photoSrcSet(p.image)}
+          sizes='(max-width: 767px) 92vw, 640px'
           alt={t(`Web de ${p.name}`, `${p.name} website`)}
           loading='lazy'
           className='h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.02]'

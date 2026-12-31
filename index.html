@@ -16,31 +16,11 @@
     </script>
     <!--hero-lcp-->
     <script>
-      (function () {
-        var path = location.pathname.replace(/\/+$/, '') || '/';
-        try {
-          path = decodeURIComponent(path);
-        } catch (e) {}
-        var images = {
-          '/': '/video/hero-home-2.jpg',
-        };
-        var warm = {};
-        var image = images[path];
-        if (image) {
-          document.documentElement.style.backgroundColor = '#141414';
-          warm.img = new Image();
-          warm.img.fetchPriority = 'high';
-          warm.img.src = image;
-        }
-        if (path === '/') {
-          warm.video = document.createElement('video');
-          warm.video.preload = 'auto';
-          warm.video.muted = true;
-          warm.video.playsInline = true;
-          warm.video.src = '/video/video%20home_2.mp4';
-        }
-        window.__36webHeroWarm = warm;
-      })();
+      // Tema claro guardado: se aplica antes de pintar, sin destello oscuro.
+      try {
+        if (localStorage.getItem('36web-theme') === 'light')
+          document.documentElement.classList.add('rd-theme-light');
+      } catch (e) {}
     </script>
 
     <!-- Excluir tráfico propio: ?noanalytics=1 (se guarda en este navegador).
@@ -85,10 +65,28 @@
     <script>
       (function () {
         if (window.__36webNoAnalytics) return;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-V288FHTPLQ';
-        document.head.appendChild(s);
+        // La cola (dataLayer) existe desde ya; el script de Google (150 kB) se
+        // descarga con el primer gesto (tocar, rueda, teclear) o a los 6 s de
+        // cargar la página, para no bloquear el móvil al entrar. En pagos y
+        // gracias va inmediato: ahí se miden las conversiones.
+        var loaded = false;
+        var gestures = ['pointerdown', 'pointermove', 'touchstart', 'keydown', 'wheel'];
+        var load = function () {
+          if (loaded) return;
+          loaded = true;
+          gestures.forEach(function (g) { window.removeEventListener(g, load); });
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-V288FHTPLQ';
+          document.head.appendChild(s);
+        };
+        if (/^\/(pago|gracias)(\/|$)/.test(location.pathname)) load();
+        else {
+          gestures.forEach(function (g) {
+            window.addEventListener(g, load, { passive: true });
+          });
+          window.addEventListener('load', function () { setTimeout(load, 6000); });
+        }
         window.dataLayer = window.dataLayer || [];
         window.gtag = function () {
           window.dataLayer.push(arguments);
@@ -136,7 +134,22 @@
       type="font/woff2"
       crossorigin
     />
+    <link
+      rel="preload"
+      href="/fonts/inter-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <style>
+      /* Un solo archivo para todos los pesos de Inter (antes eran seis). */
+      @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-display: swap;
+        font-weight: 100 900;
+        src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2');
+      }
       @font-face {
         font-family: 'Space Grotesk';
         font-style: normal;
@@ -150,6 +163,69 @@
         font-display: swap;
         font-weight: 700;
         src: url('/fonts/space-grotesk-latin-700-normal.woff2') format('woff2');
+      }
+      /* Letra de reserva con las mismas medidas que Inter y Space Grotesk:
+         al llegar la fuente buena, el texto no cambia de sitio.
+         Arial en iOS, Mac y Windows; Roboto en Android. */
+      @font-face {
+        font-family: 'Inter Arial';
+        src: local('Arial'), local('Liberation Sans');
+        font-weight: 100 599;
+        size-adjust: 106.1%;
+        ascent-override: 91.4%;
+        descent-override: 22.7%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
+      }
+      @font-face {
+        font-family: 'Inter Arial';
+        src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+        font-weight: 600 900;
+        size-adjust: 101.7%;
+        ascent-override: 95.3%;
+        descent-override: 23.7%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
+      }
+      @font-face {
+        font-family: 'Inter Roboto';
+        src: local('Roboto'), local('Roboto-Regular');
+        font-weight: 100 599;
+        size-adjust: 107.2%;
+        ascent-override: 90.4%;
+        descent-override: 22.5%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
+      }
+      @font-face {
+        font-family: 'Inter Roboto';
+        src: local('Roboto Bold'), local('Roboto-Bold'), local('Roboto');
+        font-weight: 600 900;
+        size-adjust: 108.4%;
+        ascent-override: 89.4%;
+        descent-override: 22.2%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
+      }
+      @font-face {
+        font-family: 'Space Arial';
+        src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+        font-weight: 100 900;
+        size-adjust: 90.0%;
+        ascent-override: 109.4%;
+        descent-override: 32.5%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
+      }
+      @font-face {
+        font-family: 'Space Roboto';
+        src: local('Roboto Bold'), local('Roboto-Bold'), local('Roboto');
+        font-weight: 100 900;
+        size-adjust: 98.4%;
+        ascent-override: 100.1%;
+        descent-override: 29.7%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
       }
     </style>
 

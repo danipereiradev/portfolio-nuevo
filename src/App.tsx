@@ -4,13 +4,12 @@ import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { useScrollToHash } from './hooks/useScrollToHash';
 import { useLandingScrollDepth } from './hooks/useLandingScrollDepth';
 import { LanguageProvider } from './contexts/LanguageContext';
-import { ContactModalProvider } from './contexts/ContactModalContext';
+import { ContactModalProvider, useContactModal } from './contexts/ContactModalContext';
 import Header from './redesign/SiteHeader';
 import './redesign/redesign.css';
 import { PrefsProvider } from './redesign/prefs';
 import Footer from './redesign/SiteFooter';
 import MeasurementConsent from './components/MeasurementConsent';
-import ContactFormModal from './components/ContactFormModal';
 import BackToTopButton from './components/BackToTopButton';
 import WhatsAppButton from './components/WhatsAppButton';
 import {
@@ -47,7 +46,6 @@ const ServicePageV2 = lazy(() => import('./redesign/ServicePageV2'));
 const ServicesIndex = lazy(() =>
   import('./redesign/ServicePageV2').then((m) => ({ default: m.ServicesIndex })),
 );
-const DisenoWebLocal = lazy(() => import('./redesign/CityPageV2'));
 const Blog = lazy(() =>
   import('./redesign/BlogV2').then((m) => ({ default: m.BlogIndex })),
 );
@@ -58,6 +56,8 @@ const CondicionesDelProyecto = lazy(
 const LegalDocument = lazy(() => import('./redesign/LegalV2'));
 const TrabajaConNosotros = lazy(() => import('./pages/TrabajaConNosotros'));
 const PortfolioPage = lazy(() => import('./redesign/PortfolioV2'));
+const ContactFormModal = lazy(() => import('./components/ContactFormModal'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 const Gracias = lazy(() => import('./pages/Gracias'));
 const Maintenance = lazy(() => import('./pages/Maintenance'));
 const Pago = lazy(() => import('./pages/Pago'));
@@ -84,6 +84,7 @@ function AppContent() {
   useScrollToHash();
   useLandingScrollDepth();
   const { pathname } = useLocation();
+  const { isOpen } = useContactModal();
 
   if (isPaymentOrThankYouPath(pathname)) {
     return (
@@ -131,10 +132,6 @@ function AppContent() {
             <Route path='/tranquilidad-digital' element={<ServicePageV2 slug='tranquilidad-digital' />} />
             <Route path={ABOUT_PATH} element={<Navigate to='/' replace />} />
             <Route path={SITE_WEB_PATH} element={<ServicePageV2 slug='diseno-web' />} />
-            <Route
-              path={`${SITE_WEB_PATH}/:ciudad`}
-              element={<DisenoWebLocal />}
-            />
             <Route
               path={SITE_WEB_PATH_N}
               element={<Navigate to={SITE_WEB_PATH} replace />}
@@ -193,13 +190,17 @@ function AppContent() {
             <Route path={PORTFOLIO_PATH} element={<PortfolioPage />} />
             <Route path={CONTACT_PATH} element={<ContactV2 />} />
             <Route path={FORM_THANKS_PATH} element={<Gracias />} />
-            <Route path='*' element={<Navigate to='/' replace />} />
+            <Route path='*' element={<NotFound />} />
           </Routes>
         </Suspense>
 
         <Footer />
       </div>
-      <ContactFormModal />
+      {isOpen ? (
+        <Suspense fallback={null}>
+          <ContactFormModal />
+        </Suspense>
+      ) : null}
       <BackToTopButton />
       <WhatsAppButton />
     </div>

@@ -1,13 +1,13 @@
-import { Navigate, useParams } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { CONTACT_PATH, PORTFOLIO_PATH, buildWhatsAppUrl, withSlash } from '../config/contact';
 import { CASES_PATH, CaseItem } from './cases';
 import { usePrefs } from './prefs';
 import { useCases } from './i18n/content';
+import NotFound from '../pages/NotFound';
 import SerpProof from './SerpProof';
 import BgDigit from './BgDigit';
-import { LOCAL_WEB_LISTED_CITIES } from '../data/localWebCities';
-import { localWebCityHref } from '../config/contact';
+import { photoSrcSet } from '../utils/srcset';
 
 export function CaseCard({ c }: { c: CaseItem }) {
   const { t } = usePrefs();
@@ -16,6 +16,8 @@ export function CaseCard({ c }: { c: CaseItem }) {
       <div className='aspect-[3/2] overflow-hidden bg-black'>
         <img
           src={c.image}
+          srcSet={photoSrcSet(c.image)}
+          sizes='(max-width: 767px) 92vw, 640px'
           alt={t(`Web de ${c.name}`, `${c.name} website`)}
           loading='lazy'
           className='h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.02]'
@@ -136,7 +138,7 @@ export default function CasePage() {
   const CASES = useCases();
   const idx = CASES.findIndex((c) => c.slug === slug);
   usePageMeta(`${CASES_PATH}/${slug}`);
-  if (idx < 0) return <Navigate to={withSlash(CASES_PATH)} replace />;
+  if (idx < 0) return <NotFound />;
   const c = CASES[idx];
   const next = CASES[(idx + 1) % CASES.length];
 
@@ -184,7 +186,16 @@ export default function CasePage() {
       {/* IMAGEN */}
       <section className='mx-auto max-w-[1320px] px-5 md:px-8'>
         <a href={c.url} target='_blank' rel='noopener noreferrer' className='group relative block overflow-hidden rounded-[1.5rem] border border-white/10'>
-          <img src={c.image} alt={t(`Web de ${c.name}`, `${c.name} website`)} className='w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]' />
+          <img
+            src={c.image}
+            srcSet={photoSrcSet(c.image)}
+            sizes='(max-width: 1320px) 92vw, 1256px'
+            width={1536}
+            height={1024}
+            alt={t(`Web de ${c.name}`, `${c.name} website`)}
+            {...{ fetchpriority: 'high' }}
+            className='w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]'
+          />
           <span className='absolute bottom-5 right-5 rounded-full bg-[#e1f56e] px-5 py-3 text-xs font-bold uppercase tracking-[0.14em] text-[#0b0c0a]'>
             {t('Ver la web', 'Visit website')} ↗
           </span>
@@ -272,22 +283,6 @@ export default function CasePage() {
           ) : null}
         </div>
       </section>
-
-      {/* CIUDAD DEL CASO: enlace a su página local */}
-      {(() => {
-        const local = LOCAL_WEB_LISTED_CITIES.find((x) => x.caso_slug === c.slug);
-        return local ? (
-          <section className='mx-auto max-w-[1320px] px-5 pt-24 md:px-8'>
-            <a href={localWebCityHref(local.slug)} className='rd-card group flex flex-col gap-3 p-8 md:flex-row md:items-center md:justify-between'>
-              <span>
-                <span className='rd-eyebrow'>{t('¿Tu negocio está en', 'Is your business in')} {local.ciudad}?</span>
-                <span className='mt-2 block text-2xl font-extrabold uppercase'>{t(`Diseño web en ${local.ciudad}`, `Web design in ${local.ciudad}`)}</span>
-              </span>
-              <span className='text-sm font-bold uppercase tracking-[0.14em] text-white/60 group-hover:text-[#e1f56e]'>{t('Ver página', 'See page')} →</span>
-            </a>
-          </section>
-        ) : null;
-      })()}
 
       {/* SIGUIENTE CASO */}
       {next && next.slug !== c.slug ? (

@@ -25,6 +25,9 @@ const read = <T extends string>(key: string, allowed: readonly T[], fallback: T)
     return fallback;
   }
 };
+/** El visitante eligió inglés en una visita anterior. */
+export const prefersEnglish = (): boolean =>
+  read<Lang>('36web-lang', ['es', 'en'], 'es') === 'en';
 const write = (key: string, value: string) => {
   try {
     window.localStorage.setItem(key, value);
