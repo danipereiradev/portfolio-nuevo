@@ -89,7 +89,24 @@
         });
         window.gtag('js', new Date());
         window.gtag('config', 'G-V288FHTPLQ');
-        window.gtag('config', 'AW-18305239496');
+        // Google Ads trae otro script igual de pesado y solo hace falta al
+        // convertir: entra con el primer gesto o a los 6 s. En pagos y gracias,
+        // de inmediato.
+        var adsReady = false;
+        var gestures = ['pointerdown', 'pointermove', 'touchstart', 'keydown', 'wheel'];
+        var loadAds = function () {
+          if (adsReady) return;
+          adsReady = true;
+          gestures.forEach(function (g) { window.removeEventListener(g, loadAds, true); });
+          window.gtag('config', 'AW-18305239496');
+        };
+        if (/^\/(pago|gracias)(\/|$)/.test(location.pathname)) loadAds();
+        else {
+          gestures.forEach(function (g) {
+            window.addEventListener(g, loadAds, { passive: true, capture: true });
+          });
+          window.addEventListener('load', function () { setTimeout(loadAds, 6000); });
+        }
       })();
     </script>
     <link
