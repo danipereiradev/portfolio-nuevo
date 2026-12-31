@@ -65,28 +65,13 @@
     <script>
       (function () {
         if (window.__36webNoAnalytics) return;
-        // La cola (dataLayer) existe desde ya; el script de Google (150 kB) se
-        // descarga con el primer gesto (tocar, rueda, teclear) o a los 6 s de
-        // cargar la página, para no bloquear el móvil al entrar. En pagos y
-        // gracias va inmediato: ahí se miden las conversiones.
-        var loaded = false;
-        var gestures = ['pointerdown', 'pointermove', 'touchstart', 'keydown', 'wheel'];
-        var load = function () {
-          if (loaded) return;
-          loaded = true;
-          gestures.forEach(function (g) { window.removeEventListener(g, load); });
-          var s = document.createElement('script');
-          s.async = true;
-          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-V288FHTPLQ';
-          document.head.appendChild(s);
-        };
-        if (/^\/(pago|gracias)(\/|$)/.test(location.pathname)) load();
-        else {
-          gestures.forEach(function (g) {
-            window.addEventListener(g, load, { passive: true });
-          });
-          window.addEventListener('load', function () { setTimeout(load, 6000); });
-        }
+        // Se descarga desde el primer momento para contar todas las visitas, en
+        // segundo plano (async) y con prioridad baja para no frenar la página.
+        var s = document.createElement('script');
+        s.async = true;
+        s.fetchPriority = 'low';
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-V288FHTPLQ';
+        document.head.appendChild(s);
         window.dataLayer = window.dataLayer || [];
         window.gtag = function () {
           window.dataLayer.push(arguments);
