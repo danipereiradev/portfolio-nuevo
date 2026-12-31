@@ -10,7 +10,7 @@
 
 import { PAGINA_MANTENIMIENTO } from '../mantenimiento/pagina.ts';
 
-export const MANTENIMIENTO_ACTIVO = true;
+export const MANTENIMIENTO_ACTIVO = false;
 
 const PREVIEW_PATH = '/vista-previa-mantenimiento';
 /** Solo la web publicada: las vistas previas de Netlify siguen abiertas. */
