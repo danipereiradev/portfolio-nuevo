@@ -65,7 +65,7 @@ export default function SiteHeader({ hideNav = false }: { hideNav?: boolean }) {
         scrolled || open ? 'border-b border-white/10 bg-[#0b0c0a]/90 backdrop-blur-md' : 'bg-transparent'
       }`}
     >
-      <div className='mx-auto flex h-[var(--site-header-h)] max-w-[1320px] items-center justify-between gap-6 px-5 md:px-8'>
+      <div className='mx-auto flex h-[var(--site-header-h)] max-w-[1320px] items-center justify-between gap-3 px-5 sm:gap-6 md:px-8'>
         <a href='/' className='flex items-center gap-3 outline-none' aria-label={t('36web, inicio', '36web, home')}>
           <Logo36 className='h-[3.3rem] w-[3.3rem]' />
           <span className='text-[1.65rem] font-extrabold tracking-tight text-white'>
