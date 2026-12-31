@@ -77,7 +77,7 @@ export const SERVICES: Service[] = [
     href: '/tiendas-online',
     page: {
       title: ['TIENDAS QUE', 'VENDEN', 'DESDE EL MÓVIL.'],
-      h1: ['', 'TIENDAS ONLINE', 'EN TORREJÓN Y EL CORREDOR DEL HENARES.'],
+      h1: ['DISEÑO DE', 'TIENDAS ONLINE', 'Y ECOMMERCE.'],
       intro:
         'Creamos tu tienda online con WooCommerce, Shopify o a medida, con un proceso de compra corto, pagos rápidos y un panel para que gestiones productos, stock y pedidos sin complicarte.',
       image: '/img/services/tiendas-online.png',
