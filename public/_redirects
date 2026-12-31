@@ -102,6 +102,13 @@ https://www.36web.es/*  https://36web.es/:splat  301!
 /terminos-y-condiciones         /terminos-y-condiciones/index.html         200
 /politica-de-cookies            /politica-de-cookies/index.html            200
 /aviso-legal                    /aviso-legal/index.html                    200
+# Páginas de pago retiradas (dic 2026). Las de gracias siguen: Stripe vuelve a ellas.
+/pago/mantenimiento-ecommerce   /mantenimiento-web/   301!
+/pago/mantenimiento-ecommerce/   /mantenimiento-web/   301!
+/pago/paquete-horas   /mantenimiento-web/   301!
+/pago/paquete-horas/   /mantenimiento-web/   301!
+/pago/web-299   /diseno-web/   301!
+/pago/web-299/   /diseno-web/   301!
 /pago                           /pago/index.html                           200
 /pago/gracias/web-299           /pago/gracias/web-299/index.html           200
 /pago/gracias/bono-tecnico-3h  /pago/gracias/bono-tecnico-3h/index.html  200
