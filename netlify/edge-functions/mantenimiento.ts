@@ -1,6 +1,6 @@
 // Modo mantenimiento de 36web.es.
 //
-// Para activarlo: MANTENIMIENTO_ACTIVO = true y publicar en main.
+// Para activarlo: MANTENIMIENTO_ACTIVO = false y publicar en main.
 // Para quitarlo: volver a false y publicar.
 //
 // Responde 503 con Retry-After en la misma URL, sin redirigir: así Google
@@ -10,7 +10,7 @@
 
 import { PAGINA_MANTENIMIENTO } from '../mantenimiento/pagina.ts';
 
-export const MANTENIMIENTO_ACTIVO = true;
+export const MANTENIMIENTO_ACTIVO = false;
 
 const PREVIEW_PATH = '/vista-previa-mantenimiento';
 /** Solo la web publicada: las vistas previas de Netlify siguen abiertas. */
