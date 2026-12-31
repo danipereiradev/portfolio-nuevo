@@ -292,7 +292,11 @@
 .rd-faq details p { margin-top: 0.6rem; }
 
 /* Sello de Trustindex alineado a la izquierda en los hero */
-.rd-trustindex { width: fit-content; max-width: 100%; }
+.rd-trustindex { width: 281px; max-width: 100%; }
+/* Hueco fijo con la medida real del sello: al llegar no mueve nada. */
+.rd-ti-box { height: 60px; overflow: clip; overflow-clip-margin: 16px; visibility: hidden; }
+.rd-ti-box.is-ready { visibility: visible; }
+@media (max-width: 311px) { .rd-ti-box { height: 80px; } }
 .rd-trustindex .ti-widget { text-align: left !important; }
 .rd-trustindex .ti-widget > * { margin-left: 0 !important; }
 
