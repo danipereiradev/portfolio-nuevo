@@ -66,11 +66,11 @@
       (function () {
         if (window.__36webNoAnalytics) return;
         // La cola (dataLayer) existe desde ya; el script de Google (150 kB) se
-        // descarga con el primer gesto (tocar, bajar, teclear) o a los 6 s de
+        // descarga con el primer gesto (tocar, rueda, teclear) o a los 6 s de
         // cargar la página, para no bloquear el móvil al entrar. En pagos y
         // gracias va inmediato: ahí se miden las conversiones.
         var loaded = false;
-        var gestures = ['pointerdown', 'pointermove', 'touchstart', 'keydown', 'scroll'];
+        var gestures = ['pointerdown', 'pointermove', 'touchstart', 'keydown', 'wheel'];
         var load = function () {
           if (loaded) return;
           loaded = true;
