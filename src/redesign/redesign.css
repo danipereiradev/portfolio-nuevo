@@ -3,7 +3,7 @@
   --rd-lime-strong: #b1d004;
   --rd-accent: #3346c1;
   --rd-bg: #0b0c0a;
-  font-family: Inter, system-ui, sans-serif;
+  font-family: Inter, 'Inter Arial', 'Inter Roboto', system-ui, sans-serif;
 }
 
 .rd-page {

@@ -569,7 +569,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  font-family: 'Space Grotesk', 'Space Arial', 'Space Roboto', system-ui, sans-serif;
   letter-spacing: -0.25px;
 }
 
@@ -627,7 +627,7 @@ h6 {
 }
 
 .video-testimonial video::cue {
-  font-family: Inter, system-ui, sans-serif;
+  font-family: Inter, 'Inter Arial', 'Inter Roboto', system-ui, sans-serif;
   font-size: 0.95rem;
   line-height: 1.35;
   color: #fff;

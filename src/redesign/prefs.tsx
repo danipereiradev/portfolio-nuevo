@@ -25,10 +25,9 @@ const read = <T extends string>(key: string, allowed: readonly T[], fallback: T)
     return fallback;
   }
 };
-/** El visitante ha elegido tema claro o inglés en una visita anterior. */
-export const hasCustomPrefs = (): boolean =>
-  read<Theme>('36web-theme', ['dark', 'light'], 'dark') !== 'dark' ||
-  read<Lang>('36web-lang', ['es', 'en'], 'es') !== 'es';
+/** El visitante eligió inglés en una visita anterior. */
+export const prefersEnglish = (): boolean =>
+  read<Lang>('36web-lang', ['es', 'en'], 'es') === 'en';
 const write = (key: string, value: string) => {
   try {
     window.localStorage.setItem(key, value);

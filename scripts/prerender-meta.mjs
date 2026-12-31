@@ -7,12 +7,14 @@
 import {
   existsSync,
   mkdirSync,
+  readdirSync,
   readFileSync,
   writeFileSync,
 } from 'node:fs';
 import path from 'node:path';
 import { Writable } from 'node:stream';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { PurgeCSS } from 'purgecss';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
@@ -53,6 +55,30 @@ const buildHeroPreloadTags = (routePath) => {
   }
   return tags.join('\n    ');
 };
+
+// Quita del CSS lo que no usa ninguna página publicada. Se compara con el JS
+// final, donde ya no están los componentes antiguos sin uso.
+const purgeCss = async () => {
+  const assetsDir = path.join(distDir, 'assets');
+  const css = readdirSync(assetsDir).filter((name) => name.endsWith('.css'));
+  for (const name of css) {
+    const file = path.join(assetsDir, name);
+    const [result] = await new PurgeCSS().purge({
+      content: [distIndexPath, path.join(assetsDir, '*.js')],
+      css: [file],
+      // Mismo criterio que Tailwind para leer clases con [ ] / : . #
+      defaultExtractor: (text) => [
+        ...(text.match(/[^<>"'`\\\s]*[^<>"'`\\\s:]/g) ?? []),
+        ...(text.match(/[^<>"'`\\\s.(){}[\]#=%$]*[^<>"'`\\\s.(){}[\]#=%:$]/g) ?? []),
+      ],
+      // ti-*: las añade Trustindex en el navegador. rd-bgdigit--*: BgDigit
+      // compone el nombre con una variable.
+      safelist: { greedy: [/^ti-/, /^rd-bgdigit/] },
+    });
+    writeFileSync(file, result.css, 'utf-8');
+  }
+};
+await purgeCss();
 
 // El CSS va dentro del HTML: la primera pintura no espera a otra petición.
 const inlineCss = (html) =>

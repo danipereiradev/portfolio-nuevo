@@ -173,8 +173,10 @@ function HeroVisual() {
 function RetentionRing({ value = 90 }: { value?: number }) {
   const { t } = usePrefs();
   const ref = useRef<HTMLDivElement>(null);
-  const [on, setOn] = useState(false);
-  const [n, setN] = useState(0);
+  // El HTML del build lleva ya la cifra final; el navegador la pone a cero
+  // (queda fuera de pantalla) y la anima cuando se llega a ella.
+  const [on, setOn] = useState(true);
+  const [n, setN] = useState(value);
 
   useEffect(() => {
     const el = ref.current;
@@ -182,11 +184,9 @@ function RetentionRing({ value = 90 }: { value?: number }) {
     const reduce = window.matchMedia(
       '(prefers-reduced-motion: reduce)',
     ).matches;
-    if (reduce || !('IntersectionObserver' in window)) {
-      setOn(true);
-      setN(value);
-      return;
-    }
+    if (reduce || !('IntersectionObserver' in window)) return;
+    setOn(false);
+    setN(0);
     const io = new IntersectionObserver(
       ([e]) => {
         if (!e.isIntersecting) return;

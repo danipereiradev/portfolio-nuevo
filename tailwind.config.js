@@ -104,8 +104,8 @@ export default {
         },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        display: ['"Space Grotesk"', 'Inter', 'system-ui', 'sans-serif'],
+        sans: ['Inter', '"Inter Arial"', '"Inter Roboto"', 'system-ui', 'sans-serif'],
+        display: ['"Space Grotesk"', '"Space Arial"', '"Space Roboto"', 'system-ui', 'sans-serif'],
       },
       spacing: {
         'page-x': 'var(--page-px)',
