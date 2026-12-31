@@ -614,6 +614,10 @@ h6 {
   background: var(--color-accent-hover);
 }
 
+html.cookies-open .whatsapp-bubble {
+  display: none;
+}
+
 .ti-widget[data-layout-id='27'][data-set-id='drop-shadow'] {
   text-align: left !important;
 
