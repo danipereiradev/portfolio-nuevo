@@ -164,8 +164,6 @@
 
 # Cada ruta comercial sirve su propio index.html pre-renderizado,
 # generado por scripts/prerender-meta.mjs tras el build.
-# Las páginas locales publicadas viven en dist/diseno-web/{slug}/index.html
-# (fichero estático: 200). Un slug no publicado no se genera: 404 de verdad.
 [[redirects]]
   from = "/web-a-medida"
   to = "/diseno-web/"
@@ -214,8 +212,92 @@
   status = 301
   force = true
 
-# Ciudades no publicadas: HTTP 404. No redirigir a /diseno-web/ (soft 404).
-# Las publicadas se sirven como fichero estático y ganan a esta regla.
+# Páginas de ciudad retiradas (dic 2026).
+[[redirects]]
+  from = "/diseno-web/madrid"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/madrid/"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/torrejon-de-ardoz"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/torrejon-de-ardoz/"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/alcala-de-henares"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/alcala-de-henares/"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/san-fernando-de-henares"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/san-fernando-de-henares/"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/coslada"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/coslada/"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/vigo"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/vigo/"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/logrono"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/diseno-web/logrono/"
+  to = "/diseno-web/"
+  status = 301
+  force = true
+
+# Cualquier otra subruta no existe: 404.
 [[redirects]]
   from = "/diseno-web/*"
   to = "/404.html"

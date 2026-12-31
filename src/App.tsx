@@ -47,7 +47,6 @@ const ServicePageV2 = lazy(() => import('./redesign/ServicePageV2'));
 const ServicesIndex = lazy(() =>
   import('./redesign/ServicePageV2').then((m) => ({ default: m.ServicesIndex })),
 );
-const DisenoWebLocal = lazy(() => import('./redesign/CityPageV2'));
 const Blog = lazy(() =>
   import('./redesign/BlogV2').then((m) => ({ default: m.BlogIndex })),
 );
@@ -132,10 +131,6 @@ function AppContent() {
             <Route path='/tranquilidad-digital' element={<ServicePageV2 slug='tranquilidad-digital' />} />
             <Route path={ABOUT_PATH} element={<Navigate to='/' replace />} />
             <Route path={SITE_WEB_PATH} element={<ServicePageV2 slug='diseno-web' />} />
-            <Route
-              path={`${SITE_WEB_PATH}/:ciudad`}
-              element={<DisenoWebLocal />}
-            />
             <Route
               path={SITE_WEB_PATH_N}
               element={<Navigate to={SITE_WEB_PATH} replace />}

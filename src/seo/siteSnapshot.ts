@@ -16,11 +16,11 @@ import {
   CONTACT_PATH,
   PHONE_DISPLAY,
   PHONE_TEL_LINK,
+  SITE_WEB_LABEL,
+  SITE_WEB_PATH,
   TRANQUILIDAD_DIGITAL_PATH,
-  localWebCityHref,
   withSlash,
 } from '../config/contact';
-import { LOCAL_WEB_LISTED_CITIES } from '../data/localWebCities';
 import { CASES, CASES_PATH } from '../redesign/cases';
 import { FAQS, PEACE, PRINCIPLES, STEPS } from '../redesign/homeContent';
 import {
@@ -57,11 +57,6 @@ const contactBlock = () =>
     <p>Te decimos qué está frenando a tus clientes y cómo lo arreglaríamos. Sin compromiso.</p>
     <p>Llámanos al <a href="${PHONE_TEL_LINK}">${esc(PHONE_DISPLAY)}</a>, escríbenos a <a href="mailto:${CONTACT_EMAIL}">${esc(CONTACT_EMAIL)}</a> o ${link(CONTACT_PATH, 'déjanos tus datos')}.</p>
     <p>${esc(BUSINESS_HOURS)}. Trabajamos desde Torrejón de Ardoz para el Corredor del Henares y toda España.</p>`);
-
-const localCitiesBlock = () =>
-  section(`
-    ${eyebrow('Diseño web por zonas')}
-    <ul>${LOCAL_WEB_LISTED_CITIES.map((c) => `<li><a href="${esc(localWebCityHref(c.slug))}">${esc(`Diseño web en ${c.ciudad}`)}</a></li>`).join('')}</ul>`);
 
 const serviceRoute = (s: Service) =>
   s.href.startsWith(SERVICES_PATH) ? `${SERVICES_PATH}/${s.slug}` : s.href;
@@ -120,7 +115,6 @@ export const buildHomeBodyHtml = () => `
       <h2 class="rd-h2">Hablemos claro.</h2>
       ${faqList(FAQS)}`)}
 
-    ${localCitiesBlock()}
     ${contactBlock()}
   </main>`;
 
@@ -153,10 +147,7 @@ export const buildServiceBodyHtml = (slug: string) => {
     ${p.local ? section(`
       ${eyebrow(p.local.eyebrow)}
       <h2 class="rd-h2">${esc(p.local.heading)}</h2>
-      ${p.local.paragraphs.map((para) => `<p>${esc(para)}</p>`).join('')}
-      <ul>${LOCAL_WEB_LISTED_CITIES.filter((c) => c.provincia === 'Madrid').map((c) => `<li><a href="${esc(localWebCityHref(c.slug))}">${esc(`Diseño web en ${c.ciudad}`)}</a></li>`).join('')}</ul>`) : ''}
-
-    ${s.slug === 'diseno-web' ? localCitiesBlock() : ''}
+      ${p.local.paragraphs.map((para) => `<p>${esc(para)}</p>`).join('')}`) : ''}
 
     ${section(`
       ${eyebrow('Para quién es')}
@@ -173,3 +164,12 @@ export const buildServiceBodyHtml = (slug: string) => {
     ${contactBlock()}
   </main>`;
 };
+
+export const buildNotFoundBodyHtml = () => `
+  <main class="rd rd-page">
+    <section class="mx-auto max-w-[1320px] px-5 pb-16 pt-[calc(var(--site-header-h,5rem)+3.5rem)] md:px-8">
+      <h1 class="rd-h1 rd-h1-seo">Página no encontrada</h1>
+      <p class="mt-7 text-lg">Esta URL no existe. Si buscabas diseño web, ve a la página de servicio.</p>
+      <p class="mt-6">${link('/', 'Inicio')} · ${link(SITE_WEB_PATH, SITE_WEB_LABEL)}</p>
+    </section>
+  </main>`;

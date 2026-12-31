@@ -2,12 +2,7 @@
 // dist/, con su title/description/canonical/OG/Twitter ya "horneados" en el
 // HTML estático.
 //
-// En páginas locales `/diseno-web/{ciudad}/` también deja en el HTML inicial
-// el H1, intro, contenido, enlaces internos, FAQ y JSON-LD. Google no tiene
-// que ejecutar React para ver esa página.
-//
-// Genera sitemap.xml (rutas indexables + ciudades publicadas) y 404.html.
-// Un slug de ciudad que no exista no se prerenderiza: Netlify lo sirve como 404.
+// Genera sitemap.xml (rutas indexables) y 404.html.
 
 import {
   existsSync,
@@ -26,7 +21,6 @@ const distDir = path.join(rootDir, 'dist');
 const distIndexPath = path.join(distDir, 'index.html');
 
 const SITE_URL = 'https://36web.es';
-const SITE_WEB_PATH = '/diseno-web';
 
 if (!existsSync(distIndexPath)) {
   console.error(
@@ -256,16 +250,16 @@ const injectJsonLd = (html, id, data) => {
   return html.replace('</head>', `${script}  </head>`);
 };
 
-const loadLocalWebSnapshot = async () => {
+const loadSiteSnapshot = async () => {
   const { build } = await import('esbuild');
   const tmpDir = path.join(rootDir, '.prerender-tmp');
   mkdirSync(tmpDir, { recursive: true });
-  const outfile = path.join(tmpDir, 'localWebSnapshot.mjs');
+  const outfile = path.join(tmpDir, 'siteSnapshot.mjs');
 
   try {
     await build({
       absWorkingDir: rootDir,
-      entryPoints: [path.join(rootDir, 'src', 'seo', 'localWebSnapshot.ts')],
+      entryPoints: [path.join(rootDir, 'src', 'seo', 'siteSnapshot.ts')],
       bundle: true,
       format: 'esm',
       platform: 'node',
@@ -390,11 +384,8 @@ const writeRouteHtml = (routePath, html) => {
   writeFileSync(path.join(routeDir, 'index.html'), html, 'utf-8');
 };
 
-const writeSitemap = (cityList) => {
+const writeSitemap = () => {
   const urls = new Set();
-  const listedCityPaths = new Set(
-    cityList.map((city) => `${SITE_WEB_PATH}/${city.slug}`),
-  );
 
   for (const [routePath, meta] of Object.entries(pagesMeta)) {
     if (
@@ -403,18 +394,7 @@ const writeSitemap = (cityList) => {
     ) {
       continue;
     }
-    if (
-      routePath.startsWith(`${SITE_WEB_PATH}/`) &&
-      routePath !== SITE_WEB_PATH &&
-      !listedCityPaths.has(routePath)
-    ) {
-      continue;
-    }
     urls.add(buildCanonicalUrl(routePath));
-  }
-
-  for (const city of cityList) {
-    urls.add(buildCanonicalUrl(`${SITE_WEB_PATH}/${city.slug}`));
   }
 
   const lastmod = new Date().toISOString().slice(0, 10);
@@ -460,41 +440,17 @@ const writeNotFoundPage = (bodyHtml) => {
   writeFileSync(path.join(distDir, '404.html'), html, 'utf-8');
 };
 
-const localWeb = await loadLocalWebSnapshot();
+const site = await loadSiteSnapshot();
 const blog = await loadBlogSnapshot();
 let blogWithBody = 0;
-const cityList = localWeb.LOCAL_WEB_LISTED_CITIES ?? [];
-const listedCityPaths = new Set(
-  cityList.map((city) => `${SITE_WEB_PATH}/${city.slug}`),
-);
-const cityByRoute = new Map(
-  cityList.map((city) => [`${SITE_WEB_PATH}/${city.slug}`, city]),
-);
 
 let generated = 0;
-let localWithBody = 0;
 let pagesWithBody = 0;
 
 for (const [routePath, meta] of Object.entries(pagesMeta)) {
-  if (
-    routePath.startsWith(`${SITE_WEB_PATH}/`) &&
-    routePath !== SITE_WEB_PATH &&
-    !listedCityPaths.has(routePath)
-  ) {
-    continue;
-  }
   let html = buildHtmlForRoute(routePath, meta);
-  const city = cityByRoute.get(routePath);
 
-  if (city) {
-    html = injectJsonLd(
-      html,
-      `jsonld-diseno-web-${city.slug}`,
-      localWeb.buildLocalWebCityJsonLd(city),
-    );
-    html = injectRoot(html, localWeb.buildLocalWebCityBodyHtml(city));
-    localWithBody += 1;
-  } else if (routePath === '/blog') {
+  if (routePath === '/blog') {
     html = injectRoot(html, blog.buildBlogIndexHtml());
   } else if (
     routePath.startsWith('/blog/') &&
@@ -506,13 +462,13 @@ for (const [routePath, meta] of Object.entries(pagesMeta)) {
     blogWithBody += 1;
   } else if (routePath === '/') {
     // Home completa en el HTML inicial (antes solo H1 + descripción).
-    html = injectRoot(html, localWeb.buildHomeBodyHtml());
+    html = injectRoot(html, site.buildHomeBodyHtml());
     pagesWithBody += 1;
-  } else if (localWeb.SERVICE_ROUTES[routePath]) {
+  } else if (site.SERVICE_ROUTES[routePath]) {
     // Páginas de servicio completas: qué incluye, zona, FAQ y contacto.
     html = injectRoot(
       html,
-      localWeb.buildServiceBodyHtml(localWeb.SERVICE_ROUTES[routePath]),
+      site.buildServiceBodyHtml(site.SERVICE_ROUTES[routePath]),
     );
     pagesWithBody += 1;
   } else if (
@@ -525,44 +481,9 @@ for (const [routePath, meta] of Object.entries(pagesMeta)) {
   generated += 1;
 }
 
-for (const city of cityList) {
-  const routePath = `${SITE_WEB_PATH}/${city.slug}`;
-  if (!pagesMeta[routePath]) {
-    console.error(
-      `[prerender-meta] Ciudad "${city.slug}" publicada sin entrada en pagesMeta.json.`,
-    );
-    process.exit(1);
-  }
-}
-
-const patchDistRedirects = (cities) => {
-  const redirectsPath = path.join(distDir, '_redirects');
-  if (!existsSync(redirectsPath)) return;
-
-  const cityRules = cities
-    .map((city) => {
-      const from = `${SITE_WEB_PATH}/${city.slug}`;
-      return `${from}    ${from}/index.html    200`;
-    })
-    .join('\n');
-
-  let text = readFileSync(redirectsPath, 'utf-8');
-  const splat =
-    '/diseno-web/*                   /404.html                                  404';
-  if (
-    cityRules &&
-    text.includes(splat) &&
-    !text.includes(`${SITE_WEB_PATH}/${cities[0]?.slug} `)
-  ) {
-    text = text.replace(splat, `${cityRules}\n${splat}`);
-    writeFileSync(redirectsPath, text, 'utf-8');
-  }
-};
-
-writeNotFoundPage(localWeb.buildNotFoundBodyHtml());
-const sitemapUrls = writeSitemap(cityList);
-patchDistRedirects(cityList);
+writeNotFoundPage(site.buildNotFoundBodyHtml());
+const sitemapUrls = writeSitemap();
 
 console.log(
-  `[prerender-meta] Generadas ${generated} páginas (${localWithBody} locales, ${pagesWithBody} home/servicios y ${blogWithBody} artículos con contenido completo), sitemap (${sitemapUrls} URLs) y 404.html.`,
+  `[prerender-meta] Generadas ${generated} páginas (${pagesWithBody} home/servicios y ${blogWithBody} artículos con contenido completo), sitemap (${sitemapUrls} URLs) y 404.html.`,
 );

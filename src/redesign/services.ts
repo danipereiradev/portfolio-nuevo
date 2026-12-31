@@ -23,7 +23,7 @@ export type Service = {
     faq: { q: string; a: string }[];
     steps?: { t: string; d: string }[];
     image?: string;
-    /** Bloque de SEO local (Corredor del Henares). Enlaza a las páginas de ciudad. */
+    /** Bloque de SEO local (Corredor del Henares). */
     local?: { eyebrow: string; heading: string; paragraphs: string[] };
   };
 };
