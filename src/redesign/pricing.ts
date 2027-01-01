@@ -137,13 +137,13 @@ export const PRICING: Record<string, Pricing> = {
     ],
   },
   'redes-sociales': {
-    from: ['Desde 300 €/mes', 'From €300/month'],
+    from: ['Desde 150 €/mes', 'From €150/month'],
     rows: [
       {
         name: ['Contenido mensual', 'Monthly content'],
-        detail: ['8 horas al mes de calendario, diseño, edición y publicación.', '8 hours a month of planning, design, editing and publishing.'],
+        detail: ['4 horas al mes de calendario, diseño, edición y publicación.', '4 hours a month of planning, design, editing and publishing.'],
         effort: MONTHLY,
-        price: ['Desde 300 €', 'From €300'],
+        price: ['Desde 150 €', 'From €150'],
       },
     ],
     note: [
