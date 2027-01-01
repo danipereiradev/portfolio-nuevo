@@ -244,7 +244,7 @@ export const HOME: Record<Lang, HomeContent> = {
         },
         {
           q: '¿Cuánto se tarda en tener la web?',
-          a: 'Una web de una página nos lleva un día de trabajo. Una de cuatro o cinco páginas, dos o tres días. Si los textos y las fotos los pones tú, la publicamos el mismo día que los tenemos.',
+          a: 'Una web de una página nos lleva un día de trabajo. Una de cuatro o cinco páginas, dos o tres días. Si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos.',
         },
         {
           q: '¿Qué es Tranquilidad digital?',

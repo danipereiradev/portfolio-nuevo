@@ -185,9 +185,9 @@ const cuantoCuesta: BlogPost = {
         Si no encaja, lo dices y no pasa nada.
       </p>
       <p>
-        El plazo va por escrito. Si los textos y las fotos los pones tú,
-        publicamos la web el mismo día que los tenemos. Cuenta desde el arranque
-        pagado, no desde el primer mensaje.
+        El plazo va por escrito. Si los textos y las fotos los pones tú, la web se
+        publica el mismo día en que los tenemos. Cuenta desde el arranque pagado,
+        no desde el primer mensaje.
       </p>
 
       <h2>¿Cuánto cuesta una página web en Madrid en 2026?</h2>
@@ -227,7 +227,7 @@ const erroresContratarWeb: BlogPost = {
     },
     {
       q: '¿Cuánto tarda en hacerse una página web profesional?',
-      a: 'Una página nos lleva un día de trabajo y una web de 4 o 5, dos o tres. Si los textos y las fotos los pones tú, la publicamos el mismo día que los tenemos. Lo que más retrasa un proyecto es no tener el contenido preparado.',
+      a: 'En 36web, si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos. Lo que más retrasa un proyecto es no tener el contenido preparado.',
     },
   ],
   content: (
@@ -423,7 +423,214 @@ const erroresContratarWeb: BlogPost = {
   ),
 };
 
-export const posts: BlogPost[] = [erroresContratarWeb, cuantoCuesta];
+const mereceLaPena: BlogPost = {
+  slug: 'merece-la-pena-pagar-por-una-web',
+  title: '¿Merece la pena pagar por una web en 2027?',
+  description:
+    'Cuánto se tarda de verdad en hacer una web y por qué la IA no lo cambia todo.',
+  date: '2027-01-01',
+  author: 'Equipo 36web',
+  readingMinutes: 6,
+  image: '/img/blog/misma-web-plantilla.webp',
+  imageAlt:
+    'Ilustración: siete webs de negocios distintos con el mismo diseño y una, la de una panadería, diferente a todas',
+  category: 'Diseño web',
+  faq: [
+    {
+      q: '¿Cuánto cuesta una página web profesional en 2027?',
+      a: 'En 36web, una web de una sola página cuesta 390 €. Una de hasta cinco páginas, 690 € si nos das los textos y las fotos, o 950 € si también escribimos los textos y preparamos el SEO de tu zona. Son precios sin IVA.',
+    },
+    {
+      q: '¿Cuánto se tarda en hacer una página web?',
+      a: 'Una web de una página nos lleva un día de trabajo y una de cuatro o cinco, dos o tres. Si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos.',
+    },
+    {
+      q: '¿Puedo hacer mi web gratis con IA?',
+      a: 'Puedes publicar algo, sí. Lo que no te da es a alguien que entienda tu negocio, decida qué contar, compruebe que todo funciona y siga ahí después. Sin eso es fácil acabar con una web igual que las demás y abandonada.',
+    },
+    {
+      q: '¿Usáis inteligencia artificial para hacer las webs?',
+      a: 'Sí. Nos ayuda a programar más rápido, a preparar borradores y con las tareas repetitivas. Qué se cuenta, cómo se diseña y el visto bueno de cada página es cosa nuestra. El tiempo que ahorramos ya está descontado del precio.',
+    },
+  ],
+  content: (
+    <>
+      <p>
+        Sí, merece la pena si pagas para que alguien piense tu web. Si pagas solo
+        por tener algo publicado, ya no: eso te lo hace una IA esta misma tarde.
+      </p>
+      <p>
+        Nosotros vivimos de hacer webs, así que haces bien en desconfiar de la
+        respuesta. Por eso te contamos cuánto tardamos, qué parte hace la IA,
+        qué parte hacemos nosotros y por qué hemos bajado los precios.
+      </p>
+
+      <h2>Cuánto se tarda en hacer una web en 2027</h2>
+      <p>
+        Una web de una sola página nos lleva <strong>un día de trabajo</strong>.
+        Una de cuatro o cinco páginas, <strong>dos o tres</strong>: dos si nos
+        das los textos y las fotos, tres si también escribimos los textos y
+        preparamos el SEO de tu zona.
+      </p>
+      <p>
+        Si los textos y las fotos los pones tú, publicamos la web{' '}
+        <strong>el mismo día en que los tenemos</strong>. Lo que suele alargar
+        el calendario está antes, y eso no lo acelera ninguna IA: encontrar
+        fotos decentes del local, decidir si quieres enseñar los precios o que
+        tu socio saque un rato para mirarla.
+      </p>
+
+      <h2>Qué hace la IA en nuestras webs y qué no</h2>
+      <p>
+        La usamos todos los días y no lo escondemos. Programamos con Claude
+        Code, le pedimos borradores y le dejamos las tareas repetitivas que
+        antes se comían horas. En{' '}
+        <a href='/quienes-somos/'>quiénes somos</a> tienes el reparto completo.
+      </p>
+      <p>
+        Lo que no hace es conocerte. La IA no ha pisado tu taller. No sabe que
+        cada semana te llaman para preguntar si abres los sábados, ni que el
+        servicio que más te piden es el que menos dinero te deja. Si nadie se lo
+        cuenta, rellena el hueco con lo más probable: «soluciones a medida»,
+        «pasión por lo que hacemos», «tu satisfacción es nuestra prioridad».
+        Frases que le valen igual a una clínica que a una gestoría.
+      </p>
+      <p>
+        Sacar a la luz lo que te hace distinto lleva una conversación. Hay que
+        preguntar, escuchar y decidir qué va primero y qué se queda fuera.
+      </p>
+      <p>
+        Además, hoy se crea de todo y se abandona enseguida. En 36web creemos en
+        un uso responsable de la IA: la usamos para hacer mejor una web que vas
+        a cuidar, no para llenar internet de páginas de usar y tirar.
+      </p>
+
+      <h2>No tener la misma web que la mitad de España</h2>
+      <p>
+        Suena duro, pero haz la prueba. Busca tu oficio y tu ciudad en Google y
+        abre cinco resultados. Es fácil que veas la misma portada varias veces:
+        foto grande, una frase que podría ser de cualquiera, tres iconos en fila
+        y un botón de «Saber más». Tapa los logos e intenta adivinar de quién es
+        cada una.
+      </p>
+      <p>
+        Con los carteles pasa igual. El del menú del día, el de la noche de
+        tapas, el de las fiestas del barrio: la misma pizarra de mentira, el
+        mismo marco, el mismo plato de archivo. Puede que ese bar tenga la mejor
+        tortilla de la ciudad, pero por el cartel no te enteras.
+      </p>
+      <BlogFigure
+        src='/img/blog/carteles-misma-plantilla.webp'
+        alt='Ilustración de tres carteles, de un menú del día, una noche de tapas y unas fiestas de barrio, hechos con la misma plantilla'
+        caption='Tres planes distintos y un solo cartel. Ilustración: 36web.'
+      />
+      <p>
+        Y quien lo cuelga no ha hecho nada mal. Tiene una cocina que sacar
+        adelante y necesitaba un cartel para el viernes. El fallo está en la
+        plantilla, que se diseñó para servirle a todo el mundo y por eso no
+        cuenta nada de nadie.
+      </p>
+      <p>
+        El cartel se quita el lunes. La web se queda años, y la gente la abre
+        justo cuando te está comparando con otros tres.
+      </p>
+
+      <h2>Qué pagas cuando pagas a un diseñador y a un desarrollador</h2>
+      <h3>Que entiendan lo que vendes</h3>
+      <p>
+        Antes de diseñar preguntamos quién te compra, qué dudas tiene y por qué
+        te elige a ti. De ahí sale el orden de la página. Con{' '}
+        <a href='/casos-de-exito/camisetas-ahora/'>Camisetas Ahora</a>, un taller
+        de serigrafía de Logroño, la respuesta fue un personalizador con el
+        que cada cliente diseña su prenda en la propia tienda. Así el pedido les
+        llega ya diseñado y ellos solo tienen que fabricarlo y enviarlo. Ninguna
+        plantilla habría hecho esa pregunta.
+      </p>
+      <h3>Que la web se parezca a ti</h3>
+      <p>
+        Letra, color, fotos y manera de hablar. Un despacho de abogados y una
+        escuela de surf no reciben igual a quien entra por la puerta, y en su
+        web tampoco deberían. De eso se encarga Cristina, que lleva más de diez
+        años en diseño y branding.
+      </p>
+      <h3>Que funcione cuando nadie mira</h3>
+      <p>
+        Que cargue rápido, que se lea en un móvil a pleno sol, que Google la
+        entienda y que los mensajes del formulario te lleguen. La IA escribe
+        código que parece correcto y a veces no lo es. Alguien tiene que saber
+        verlo antes que tus clientes.
+      </p>
+      <h3>Que haya alguien al otro lado</h3>
+      <p>
+        Si algo falla, nos llamas y te lo coge una persona que conoce tu web.
+        Tienes tres meses de garantía y, si luego quieres olvidarte del tema,
+        también hacemos{' '}
+        <a href={SITE_MAINTENANCE_PATH}>mantenimiento web</a>.
+      </p>
+
+      <h2>Entonces, ¿tenía que bajar el precio?</h2>
+      <p>
+        Creemos que sí. Si una herramienta nos quita horas y te seguimos
+        cobrando lo mismo, ese ahorro nos lo estamos quedando sin decírtelo. Así
+        que lo hemos descontado. Esto es lo que cuesta hoy una web con nosotros:
+      </p>
+      <div className='overflow-hidden rounded-lg border-2 border-ink-dark'>
+        <table>
+          <thead>
+            <tr>
+              <th>Tu web</th>
+              <th>Trabajo</th>
+              <th>Precio sin IVA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Una página</td>
+              <td>1 día</td>
+              <td>390 €</td>
+            </tr>
+            <tr>
+              <td>Hasta 5 páginas, con tus textos y fotos</td>
+              <td>2 días</td>
+              <td>690 €</td>
+            </tr>
+            <tr>
+              <td>Hasta 5 páginas, con textos y SEO para tu zona</td>
+              <td>3 días</td>
+              <td>950 €</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        El ahorro sale de programar más rápido. El rato de entender tu negocio
+        sigue siendo el mismo, porque ahí no queremos recortar. Si necesitas más
+        páginas o reservas, en <a href={SITE_WEB_PATH}>diseño web</a> están
+        todos los precios. También hemos explicado{' '}
+        <a href='/blog/cuanto-cuesta-una-pagina-web-profesional/'>
+          qué entra y qué no en el precio de una web
+        </a>
+        .
+      </p>
+
+      <h2>Nuestra respuesta</h2>
+      <p>
+        Pagar por una web en 2027 merece la pena si al acabar tienes una que no
+        le valdría a tu competencia. Y tiene que costar menos que antes, porque
+        hacerla lleva menos horas. Si te piden lo mismo que hace unos años,
+        pregunta en qué se va el tiempo.
+      </p>
+      <p>
+        ¿No sabes en qué caso estás?{' '}
+        <a href={CONTACT_PATH}>Cuéntanos qué haces</a> y te decimos si necesitas
+        una web, cuál y por cuánto. Si creemos que no te hace falta, también te
+        lo diremos.
+      </p>
+    </>
+  ),
+};
+
+export const posts: BlogPost[] = [mereceLaPena, erroresContratarWeb, cuantoCuesta];
 
 export const getPostBySlug = (slug: string) =>
   posts.find((post) => post.slug === slug);

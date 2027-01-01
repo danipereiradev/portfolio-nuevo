@@ -61,7 +61,7 @@ export const SERVICES: Service[] = [
       forWho: ['Negocios que todavía no tienen web', 'Empresas con una web antigua que no trae clientes', 'Autónomos que quieren una imagen profesional'],
       faq: [
         { q: '¿WordPress o desarrollo a medida?', a: 'Lo que pida el caso. WordPress si encaja; desarrollo a medida si hace falta. Te lo decimos en la propuesta, sin venderte lo más caro por sistema.' },
-        { q: '¿Cuánto se tarda?', a: 'Una página nos lleva un día de trabajo y una web de 4 o 5 páginas, dos o tres. Si los textos y las fotos los pones tú, la publicamos el mismo día que los tenemos. El plazo va por escrito en la propuesta.' },
+        { q: '¿Cuánto se tarda?', a: 'Una página nos lleva un día de trabajo y una web de 4 o 5 páginas, dos o tres. Si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos. El plazo va por escrito en la propuesta.' },
         { q: '¿Podré cambiar cosas yo?', a: 'Sí. Te dejamos un panel sencillo para textos y fotos. Si prefieres no tocarla, el mantenimiento es opcional.' },
         { q: '¿Rediseñáis webs existentes?', a: 'Sí. Partimos de tu marca, textos y dominio y montamos la web nueva. No es un parche sobre la vieja.' },
         { q: '¿De quién es la web?', a: 'Tuya. Dominio, archivos y accesos a tu nombre, y garantía técnica de 3 meses tras publicar.' },
