@@ -326,6 +326,17 @@ body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
 @media (min-width: 1024px) and (max-width: 1279px) {
   .hm-status { min-height: 56px; }
 }
+/* Al bajar, los bloques suben y aparecen. Solo CSS: el navegador que no lo admite los muestra quietos. */
+@keyframes hm-sube { from { opacity: 0; transform: translateY(40px); } }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .hm-section :is(h2, .hm-says > li, .hm-peace-items > li, .hm-steps > li, .hm-case, .hm-trust > div, .hm-team > li, .hm-cards > *, .hm-items > *, .hm-work > li, .hm-prices > li, .hm-names > li) {
+      animation: hm-sube linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 200px;
+    }
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .hm *, .hm *::after { transition: none !important; animation: none !important; }
 }
