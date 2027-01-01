@@ -7,12 +7,9 @@ type Item = { t: string; d: string };
 
 type HomeContent = {
   hero: {
-    /** Dos frases; la primera lleva la búsqueda principal */
-    h1: [string, string];
     /** La parte del medio va en negrita */
     lead: [string, string, string];
     whatsapp: string;
-    photoAlt: string;
     callLabel: string;
     hours: string;
     callback: {
@@ -79,14 +76,12 @@ export const PRICE_POST_PATH = '/blog/cuanto-cuesta-una-pagina-web-profesional/'
 export const HOME: Record<Lang, HomeContent> = {
   es: {
     hero: {
-      h1: ['Diseño web y marketing digital.', 'Y te cogemos el teléfono.'],
       lead: [
         'Te hacemos la web, ',
         'te ponemos en Google y en la IA',
         ' y te llevamos las redes. Desde Torrejón de Ardoz, para negocios de toda España.',
       ],
       whatsapp: 'Escríbenos por WhatsApp',
-      photoAlt: 'Una florista se ríe mientras habla por teléfono',
       callLabel: 'Llama a 36web',
       hours: 'De lunes a viernes, de 9 a 18 h. Sábados, de\u00a09\u00a0a\u00a014\u00a0h.',
       callback: {
@@ -257,7 +252,6 @@ export const HOME: Record<Lang, HomeContent> = {
   },
   en: {
     hero: {
-      h1: ['Web design and digital marketing.', 'And we pick up the phone.'],
       lead: [
         'We build your website, ',
         'put you on Google and in AI answers',
@@ -265,7 +259,6 @@ export const HOME: Record<Lang, HomeContent> = {
       ],
       cta: 'Get a free review',
       whatsapp: 'Message us on WhatsApp',
-      photoAlt: 'A florist takes a phone call in her shop',
       callLabel: 'Call 36web',
       hours: 'Monday to Friday, 9:00 to 18:00. Saturday, 9:00 to 14:00.',
       callback: {

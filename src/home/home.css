@@ -292,7 +292,8 @@ body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
   .hm h1 { grid-column: 1; align-self: end; font-size: clamp(46px, min(6.6vw, 11.6svh), 88px); line-height: 0.94; }
   .hm-hero .hm-lead { margin-block: 20px 28px; font-size: clamp(18px, 1.5vw, 21px); }
   .hm-hero-photo { grid-area: 1 / 2 / 3 / 3; margin-right: 0; }
-  .hm-hero-photo img { width: auto; max-width: 100%; max-height: max(340px, 62svh); margin-left: auto; }
+  .hm-hero-photo img { width: auto; max-width: 100%; max-height: max(330px, 57svh); margin-left: auto; }
+  .hm-hero-photo.is-wide { margin-left: -28%; }
   .hm-status { min-height: 30px; }
   .hm-says a { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: start; padding-block: 28px; }
   .hm-head { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: end; }
@@ -324,3 +325,10 @@ body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
 @media (prefers-reduced-motion: reduce) {
   .hm *, .hm *::after { transition: none !important; animation: none !important; }
 }
+
+/* Temporal: elegir foto y titular en la vista previa */
+.hm-picker { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; padding: 4px 8px; background: var(--hm-stone); font-size: 15px; }
+.hm-picker > div { display: flex; align-items: center; }
+.hm-picker span { margin-right: 6px; }
+.hm-picker button { min-width: 32px; min-height: 40px; border-radius: 4px; font-weight: 600; }
+.hm-picker button[aria-pressed='true'] { background: var(--hm-ink); color: var(--hm-white); }
