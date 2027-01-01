@@ -8,6 +8,7 @@ import { ContactModalProvider, useContactModal } from './contexts/ContactModalCo
 import Header from './redesign/SiteHeader';
 import './redesign/redesign.css';
 import './home/home.css';
+import './home/pages.css';
 import HomeHeader from './home/HomeHeader';
 import HomeFooter from './home/HomeFooter';
 import { PrefsProvider } from './redesign/prefs';
@@ -24,7 +25,6 @@ import {
   CONTACT_PATH,
   FORM_THANKS_PATH,
   SITE_MAINTENANCE_PATH,
-  isHomePath,
   SITE_SHOP_PATH,
   SITE_APPS_PATH,
   SITE_WEB_PATH,
@@ -89,9 +89,8 @@ function AppContent() {
   useLandingScrollDepth();
   const { pathname } = useLocation();
   const { isOpen } = useContactModal();
-  // Cabecera y pie nuevos, de momento solo en la home. Cuando Dani la apruebe
-  // pasan al resto de páginas.
-  const isHome = isHomePath(pathname);
+  // Las condiciones del proyecto siguen como estaban: esa página no se toca.
+  const isOldPage = pathname.startsWith('/condiciones-del-proyecto');
 
   if (isPaymentOrThankYouPath(pathname)) {
     return (
@@ -125,7 +124,7 @@ function AppContent() {
           hasVisibleLaunchBootHero() ? '' : 'min-h-svh'
         }`}
       >
-        {isHome ? <HomeHeader /> : <Header />}
+        {isOldPage ? <Header /> : <HomeHeader />}
         <Breadcrumbs />
 
         <div className='overflow-x-clip'>
@@ -201,7 +200,7 @@ function AppContent() {
           </Routes>
         </Suspense>
 
-        {isHome ? <HomeFooter /> : <Footer />}
+        {isOldPage ? <Footer /> : <HomeFooter />}
       </div>
       {isOpen ? (
         <Suspense fallback={null}>

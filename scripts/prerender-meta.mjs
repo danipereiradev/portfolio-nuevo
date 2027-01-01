@@ -143,8 +143,8 @@ const buildHtmlForRoute = (
 
   html = html.replace('<!--hero-lcp-->', buildHeroPreloadTags(routePath));
 
-  // La home usa una sola letra: se precarga la suya y no las del resto.
-  if (routePath === '/') {
+  // El diseño nuevo usa una sola letra. Pago y condiciones siguen con las de antes.
+  if (!/^\/(pago|condiciones-del-proyecto)/.test(routePath)) {
     html = html
       .replace(/<link\s[^>]*space-grotesk-latin-700-normal[^>]*>\s*/, '')
       .replace('/fonts/inter-latin-wght-normal.woff2"\n      as', '/fonts/archivo-latin-wght.woff2"\n      as');

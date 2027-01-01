@@ -179,7 +179,7 @@
 
 /* En la home, la pestaña de cookies va a la derecha para no tapar el horario. */
 body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
-body:has(.hm-hero) .cookies-tab button { font-size: 14px; }
+.cookies-tab button { font-size: 14px; }
 
 .hm-status strong, .hm-calls-end span, .hm-says-free { background: var(--hm-lime); box-shadow: 0 0 0 4px var(--hm-lime); }
 

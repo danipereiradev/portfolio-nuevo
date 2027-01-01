@@ -264,7 +264,6 @@ export const HOME: Record<Lang, HomeContent> = {
         'put you on Google and in AI answers',
         ' and run your social media. From Torrejón de Ardoz, for businesses all over Spain.',
       ],
-      cta: 'Get a free review',
       whatsapp: 'Message us on WhatsApp',
       photoAlt: 'A woman in glasses holds her face in surprise',
       callLabel: 'Call 36web',

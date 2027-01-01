@@ -4,7 +4,8 @@ Web de 36web (https://36web.es): React, Vite y Tailwind, publicada en Netlify. E
 
 ## Reglas
 
-- **La home es la excepción:** el 1 de enero de 2027 Dani pidió rediseñarla con copy nuevo. Su diseño vive en `src/home/` (estilos en `home.css`, clases `hm-`). El resto de páginas sigue estas reglas hasta que él lo diga.
+- **Diseño:** toda la web usa el diseño nuevo del 1 de enero de 2027 (clases `hm-`, estilos en `src/home/home.css` y `src/home/pages.css`, piezas comunes en `src/redesign/PageShell.tsx`). Solo `/condiciones-del-proyecto/` y `/pago` siguen con el anterior (`redesign.css`).
+- **Copy:** solo la home tiene textos nuevos, a petición de Dani. El resto de páginas sigue estas reglas.
 - **No escribas copy.** Los textos los escribe Dani en `copy/`. Colócalos tal cual, sin corregir el estilo, resumir ni completar. Si ves una errata, avisa.
 - Si falta un texto, deja el actual y dilo. No inventes textos, cifras, reseñas ni resultados de clientes.
 - **No cambies URLs**, canonical, `netlify.toml`, `public/_redirects` ni `netlify/edge-functions`. Si una URL tiene que cambiar, pregunta antes: necesita un 301.
