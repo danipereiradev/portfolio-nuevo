@@ -185,8 +185,8 @@ const cuantoCuesta: BlogPost = {
         Si no encaja, lo dices y no pasa nada.
       </p>
       <p>
-        El plazo va por escrito. Una página web de negocio suele estar en 1 a 3
-        semanas cuando tenemos textos y fotos. Cuenta desde el arranque pagado,
+        El plazo va por escrito. Si los textos y las fotos los pones tú, la web se
+        publica el mismo día en que los tenemos. Cuenta desde el arranque pagado,
         no desde el primer mensaje.
       </p>
 
@@ -227,7 +227,7 @@ const erroresContratarWeb: BlogPost = {
     },
     {
       q: '¿Cuánto tarda en hacerse una página web profesional?',
-      a: 'Una web de negocio suele estar lista en 1 a 3 semanas cuando están los textos y las fotos. Lo que más retrasa un proyecto es no tener el contenido preparado.',
+      a: 'En 36web, si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos. Lo que más retrasa un proyecto es no tener el contenido preparado.',
     },
   ],
   content: (
@@ -328,7 +328,7 @@ const erroresContratarWeb: BlogPost = {
       <h2>6. No preparar los textos y las fotos</h2>
       <p>
         El cuello de botella de casi todos los proyectos no es el diseño, es el
-        contenido. Webs que podrían estar en tres semanas se alargan meses
+        contenido. Webs que podrían estar en unos días se alargan meses
         esperando los textos de «Quiénes somos» o unas fotos decentes.
       </p>
       <p>

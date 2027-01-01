@@ -244,7 +244,7 @@ export const HOME: Record<Lang, HomeContent> = {
         },
         {
           q: '¿Cuánto se tarda en tener la web?',
-          a: 'Una web de una página nos lleva un día de trabajo. Una de cuatro o cinco páginas, dos o tres días. Con tus revisiones, lo normal es publicarla entre una y tres semanas después de tener los textos y las fotos.',
+          a: 'Una web de una página nos lleva un día de trabajo. Una de cuatro o cinco páginas, dos o tres días. Si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos.',
         },
         {
           q: '¿Qué es Tranquilidad digital?',
@@ -431,7 +431,7 @@ export const HOME: Record<Lang, HomeContent> = {
         },
         {
           q: 'How long does a website take?',
-          a: 'A one-page website takes us a day of work. One with four or five pages, two or three days. With your reviews, it usually goes live one to three weeks after we have the copy and photos.',
+          a: 'A one-page website takes us a day of work. One with four or five pages, two or three days. If you provide the copy and photos, it goes live the same day we have them.',
         },
         {
           q: 'What is Digital peace of mind?',

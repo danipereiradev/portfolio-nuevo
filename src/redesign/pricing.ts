@@ -60,8 +60,8 @@ export const PRICING: Record<string, Pricing> = {
       },
     ],
     note: [
-      'Precios sin IVA. Son días de trabajo nuestro: lo normal es publicarla entre 1 y 3 semanas después de tener los textos y las fotos. El precio va cerrado y por escrito antes de empezar.',
-      'Prices exclude VAT. These are our working days: a website usually goes live 1 to 3 weeks after we have the copy and photos. The price is fixed and in writing before we start.',
+      'Precios sin IVA. Son días de trabajo nuestro. Si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos. El precio va cerrado y por escrito antes de empezar.',
+      'Prices exclude VAT. These are our working days. If you provide the copy and photos, your website goes live the same day we have them. The price is fixed and in writing before we start.',
     ],
   },
   ecommerce: {
