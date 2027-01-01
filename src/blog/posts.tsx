@@ -442,11 +442,11 @@ const mereceLaPena: BlogPost = {
     },
     {
       q: '¿Cuánto se tarda en hacer una página web?',
-      a: 'Una web de una página nos lleva un día de trabajo y una de cuatro o cinco, dos o tres. Lo normal es publicarla entre una y tres semanas después de tener los textos y las fotos.',
+      a: 'Una web de una página nos lleva un día de trabajo y una de cuatro o cinco, dos o tres. Si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos.',
     },
     {
       q: '¿Puedo hacer mi web gratis con IA?',
-      a: 'Puedes, y para probar una idea es buena opción. Mira antes si te deja usar tu propio dominio y llevarte la web a otro sitio. Si vas a competir por clientes que comparan, necesitarás que alguien trabaje el contenido y el diseño.',
+      a: 'Puedes publicar algo, sí. Lo que no te da es a alguien que entienda tu negocio, decida qué contar, compruebe que todo funciona y siga ahí después. Sin eso es fácil acabar con una web igual que las demás y abandonada.',
     },
     {
       q: '¿Usáis inteligencia artificial para hacer las webs?',
@@ -473,11 +473,11 @@ const mereceLaPena: BlogPost = {
         preparamos el SEO de tu zona.
       </p>
       <p>
-        Hablamos de días de trabajo, que no son días de calendario. Lo normal es
-        que tu web esté publicada entre una y tres semanas después de tener los
-        textos y las fotos. Ahí dentro hay cosas que ninguna IA acelera: que
-        encuentres fotos decentes del local, que decidas si quieres enseñar los
-        precios o que tu socio saque un rato para mirarla.
+        Si los textos y las fotos los pones tú, publicamos la web{' '}
+        <strong>el mismo día en que los tenemos</strong>. Lo que suele alargar
+        el calendario está antes, y eso no lo acelera ninguna IA: encontrar
+        fotos decentes del local, decidir si quieres enseñar los precios o que
+        tu socio saque un rato para mirarla.
       </p>
 
       <h2>Qué hace la IA en nuestras webs y qué no</h2>
@@ -498,6 +498,11 @@ const mereceLaPena: BlogPost = {
       <p>
         Sacar a la luz lo que te hace distinto lleva una conversación. Hay que
         preguntar, escuchar y decidir qué va primero y qué se queda fuera.
+      </p>
+      <p>
+        Además, hoy se crea de todo y se abandona enseguida. En 36web creemos en
+        un uso responsable de la IA: la usamos para hacer mejor una web que vas
+        a cuidar, no para llenar internet de páginas de usar y tirar.
       </p>
 
       <h2>No tener la misma web que la mitad de España</h2>
@@ -536,9 +541,10 @@ const mereceLaPena: BlogPost = {
         Antes de diseñar preguntamos quién te compra, qué dudas tiene y por qué
         te elige a ti. De ahí sale el orden de la página. Con{' '}
         <a href='/casos-de-exito/camisetas-ahora/'>Camisetas Ahora</a>, un taller
-        de serigrafía de Logroño, la respuesta fue un personalizador para que
-        cada cliente se haga su prenda en la propia tienda. Ninguna plantilla
-        habría hecho esa pregunta.
+        de serigrafía de Logroño, la respuesta fue un personalizador con el
+        que cada cliente diseña su prenda en la propia tienda. Así el pedido les
+        llega ya diseñado y ellos solo tienen que fabricarlo y enviarlo. Ninguna
+        plantilla habría hecho esa pregunta.
       </p>
       <h3>Que la web se parezca a ti</h3>
       <p>
@@ -605,18 +611,6 @@ const mereceLaPena: BlogPost = {
           qué entra y qué no en el precio de una web
         </a>
         .
-      </p>
-
-      <h2>Cuándo no hace falta que pagues</h2>
-      <p>
-        Si estás probando una idea y no sabes si seguirá viva en tres meses,
-        hazte una página con un creador automático y guarda el dinero. Si tienes
-        la agenda llena solo con el boca a boca, empieza por tu ficha de Google,
-        que es gratis.
-      </p>
-      <p>
-        Paga cuando la web tenga que traerte trabajo: cuando te buscan, te
-        comparan y deciden a quién llamar sin haber hablado contigo.
       </p>
 
       <h2>Nuestra respuesta</h2>
