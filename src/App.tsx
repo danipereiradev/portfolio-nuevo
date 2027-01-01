@@ -5,14 +5,12 @@ import { useScrollToHash } from './hooks/useScrollToHash';
 import { useLandingScrollDepth } from './hooks/useLandingScrollDepth';
 import { LanguageProvider } from './contexts/LanguageContext';
 import { ContactModalProvider, useContactModal } from './contexts/ContactModalContext';
-import Header from './redesign/SiteHeader';
 import './redesign/redesign.css';
 import './home/home.css';
 import './home/pages.css';
 import HomeHeader from './home/HomeHeader';
 import HomeFooter from './home/HomeFooter';
 import { PrefsProvider } from './redesign/prefs';
-import Footer from './redesign/SiteFooter';
 import MeasurementConsent from './components/MeasurementConsent';
 import BackToTopButton from './components/BackToTopButton';
 import WhatsAppButton from './components/WhatsAppButton';
@@ -33,13 +31,7 @@ import {
   TALENT_PATH,
 } from './config/contact';
 import { BLOG_PATH } from './blog/posts';
-import {
-  isPaymentOrThankYouPath,
-  THANK_YOU_PAGES,
-  type ThankYouVariant,
-} from './config/payments';
 
-const TranquilidadCondiciones = lazy(() => import("./pages/TranquilidadCondiciones"));
 const Home = lazy(() => import('./home/HomePage'));
 const AboutV2 = lazy(() => import('./redesign/AboutV2'));
 const ContactV2 = lazy(() => import('./redesign/ContactV2'));
@@ -65,9 +57,6 @@ const ContactFormModal = lazy(() => import('./components/ContactFormModal'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 const Gracias = lazy(() => import('./pages/Gracias'));
 const Maintenance = lazy(() => import('./pages/Maintenance'));
-const Pago = lazy(() => import('./pages/Pago'));
-const PagoGracias = lazy(() => import('./pages/PagoGracias'));
-const SuscripcionGracias = lazy(() => import('./pages/SuscripcionGracias'));
 
 const hasVisibleLaunchBootHero = () =>
   typeof document !== 'undefined' &&
@@ -88,35 +77,7 @@ const PageFallback = () => (
 function AppContent() {
   useScrollToHash();
   useLandingScrollDepth();
-  const { pathname } = useLocation();
   const { isOpen } = useContactModal();
-  // Las condiciones del proyecto siguen como estaban: esa página no se toca.
-  const isOldPage = pathname.startsWith('/condiciones-del-proyecto');
-
-  if (isPaymentOrThankYouPath(pathname)) {
-    return (
-      <>
-        <Header hideNav />
-        <Suspense fallback={<PageFallback />}>
-          <Routes>
-            <Route path='/pago/gracias/tranquilidad-digital' element={<SuscripcionGracias />} />
-            {(Object.keys(THANK_YOU_PAGES) as ThankYouVariant[]).map(
-              (variant) => (
-                <Route
-                  key={variant}
-                  path={THANK_YOU_PAGES[variant].path}
-                  element={<PagoGracias variant={variant} />}
-                />
-              ),
-            )}
-            <Route path='/pago/tranquilidad-digital' element={<TranquilidadCondiciones />} />
-            <Route path='/pago/:id' element={<Pago />} />
-            <Route path='*' element={<Pago />} />
-          </Routes>
-        </Suspense>
-      </>
-    );
-  }
 
   return (
     <>
@@ -125,7 +86,7 @@ function AppContent() {
           hasVisibleLaunchBootHero() ? '' : 'min-h-svh'
         }`}
       >
-        {isOldPage ? <Header /> : <HomeHeader />}
+        <HomeHeader />
         <Breadcrumbs />
 
         <div className='overflow-x-clip'>
@@ -202,7 +163,7 @@ function AppContent() {
           </Routes>
         </Suspense>
 
-        {isOldPage ? <Footer /> : <HomeFooter />}
+        <HomeFooter />
       </div>
       {isOpen ? (
         <Suspense fallback={null}>

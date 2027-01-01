@@ -163,6 +163,16 @@ h2 + .hm-cards { margin-top: clamp(28px, 4vw, 48px); }
 .hm-panel form button[type='submit'] { width: auto; max-width: none; padding: 16px 24px; border-radius: 8px !important; font-family: inherit; font-size: 18px; font-weight: 700; letter-spacing: 0; text-transform: none; }
 .hm-panel form button[type='submit']:hover { background: var(--hm-lime) !important; color: var(--hm-ink) !important; }
 
+/* Condiciones del proyecto */
+.hm-terms li { position: relative; padding-left: 26px; }
+.hm-terms li::before { content: ''; position: absolute; left: 0; top: 0.55em; width: 10px; height: 10px; background: var(--hm-ink); }
+.hm-terms li + li { margin-top: 14px; }
+.hm-terms-service { padding-block: clamp(32px, 4vw, 56px); border-top: 2px solid var(--hm-ink); }
+.hm-terms-service h3 { font-size: clamp(26px, 2.8vw, 38px); line-height: 1.1; }
+.hm-terms-service h3 + p { margin-block: 12px 16px; color: var(--hm-soft); }
+.hm-terms-list { margin-top: clamp(32px, 4vw, 56px); }
+.hm-terms-service:last-child { padding-bottom: 0; }
+
 /* Artículos y textos legales */
 .hm-post-top h1 { max-width: 18ch; margin-bottom: 20px; }
 .hm-post-img { width: 100%; max-width: 1320px; margin-inline: auto; padding-inline: clamp(20px, 3vw, 40px); }
@@ -195,7 +205,6 @@ h2 + .hm-cards { margin-top: clamp(28px, 4vw, 48px); }
 .hm-review .hm-btn { margin-top: 20px; }
 
 .hm-legal { font-size: 18px; }
-.hm-legal > div > div:first-child { display: none; } /* cabecera antigua (icono y h1) */
 .hm-legal .prose { max-width: none; color: inherit; }
 .hm-legal section:first-of-type h2 { margin-top: 0; }
 .hm-legal p { margin-bottom: 16px; }

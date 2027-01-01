@@ -43,4 +43,4 @@ Las búsquedas de cada página salen de su title y su H1 actuales. Úsalas al me
 | miércoles 30 | textos comunes | [_comunes-servicios.md](_comunes-servicios.md) | 63 |
 | sábado 2 | textos comunes | [_comunes-ciudades.md](_comunes-ciudades.md) | 330 |
 
-Las páginas legales, `/condiciones-del-proyecto/` y `/pago` no están aquí porque su texto no cambia.
+Las páginas legales y `/condiciones-del-proyecto/` no están aquí porque su texto no cambia.

@@ -3,10 +3,16 @@ import { usePrefs } from '../redesign/prefs';
 import { useServices } from '../redesign/i18n/content';
 import { SERVICES_PATH } from '../redesign/services';
 import { CASES_PATH } from '../redesign/cases';
-import { Logo36 } from '../redesign/SiteHeader';
 import { BLOG_PATH } from '../blog/posts';
 import { CONTACT_PATH, PHONE_DISPLAY, withSlash } from '../config/contact';
 import { PhoneLink } from './PhoneLink';
+
+const Logo36 = ({ className = 'h-10 w-10' }: { className?: string }) => (
+  <svg viewBox='0 0 512 512' aria-hidden='true' className={`${className} shrink-0 rounded-lg`}>
+    <rect width='512' height='512' fill='#000' />
+    <path d='M165 150 L367 239 L367 287 L165 377 L165 321 L304 263 L165 205 Z' fill='#e1f56e' />
+  </svg>
+);
 
 export default function HomeHeader() {
   const { t, lang, setLang } = usePrefs();

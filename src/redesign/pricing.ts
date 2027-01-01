@@ -1,8 +1,8 @@
 // Precios públicos de cada servicio (sin IVA). Único sitio donde cambiarlos.
 // Referencia interna: 300 € por jornada de 8 h es el mínimo. Ningún precio
 // cerrado debería quedar por debajo de días × 300.
-// Los importes de mantenimiento, bonos y Google Ads son los mismos que se
-// cobran en src/config/payments.ts: si cambian allí, hay que cambiarlos aquí.
+// Los importes de mantenimiento, bonos y Google Ads son los mismos que los de
+// src/config/payments.ts: si cambian allí, hay que cambiarlos aquí.
 
 type Text = [es: string, en: string];
 

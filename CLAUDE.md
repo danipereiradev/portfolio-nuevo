@@ -4,13 +4,13 @@ Web de 36web (https://36web.es): React, Vite y Tailwind, publicada en Netlify. E
 
 ## Reglas
 
-- **Diseño:** toda la web usa el diseño nuevo del 1 de enero de 2027 (clases `hm-`, estilos en `src/home/home.css` y `src/home/pages.css`, piezas comunes en `src/redesign/PageShell.tsx`). Solo `/condiciones-del-proyecto/` y `/pago` siguen con el anterior (`redesign.css`).
+- **Diseño:** toda la web usa el diseño nuevo del 1 de enero de 2027 (clases `hm-`, estilos en `src/home/home.css` y `src/home/pages.css`, piezas comunes en `src/redesign/PageShell.tsx`). Las páginas de `/pago` se eliminaron en enero de 2027 y redirigen al servicio.
 - **Copy:** solo la home tiene textos nuevos, a petición de Dani. El resto de páginas sigue estas reglas.
 - **No escribas copy.** Los textos los escribe Dani en `copy/`. Colócalos tal cual, sin corregir el estilo, resumir ni completar. Si ves una errata, avisa.
 - Si falta un texto, deja el actual y dilo. No inventes textos, cifras, reseñas ni resultados de clientes.
 - **No cambies URLs**, canonical, `netlify.toml`, `public/_redirects` ni `netlify/edge-functions`. Si una URL tiene que cambiar, pregunta antes: necesita un 301.
 - No quites enlaces internos ni datos estructurados.
-- No toques los textos legales, `/condiciones-del-proyecto/` ni nada de `/pago`.
+- No toques los textos legales ni los de `/condiciones-del-proyecto/`.
 - Trabaja solo en `rediseno-2027`, con commits pequeños. No fusiones en `main` sin que Dani lo pida.
 - El repositorio es público: no subas datos de Search Console, de clientes ni claves.
 

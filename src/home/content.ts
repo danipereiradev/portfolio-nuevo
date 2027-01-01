@@ -169,7 +169,7 @@ export const HOME: Record<Lang, HomeContent> = {
         },
         {
           t: 'Construimos',
-          d: 'Diseñamos, desarrollamos y publicamos. Una web de servicios suele tardar de una a tres semanas.',
+          d: 'Diseñamos, desarrollamos y publicamos. Una página nos lleva un día de trabajo; una web de cuatro o cinco, dos o tres.',
           you: 'Textos, fotos y tu visto bueno.',
         },
         {
@@ -244,7 +244,7 @@ export const HOME: Record<Lang, HomeContent> = {
         },
         {
           q: '¿Cuánto se tarda en tener la web?',
-          a: 'El trabajo lleva entre 1 y 7 días, según la web. Lo normal es publicarla entre 1 y 3 semanas después de tener los contenidos.',
+          a: 'Una web de una página nos lleva un día de trabajo. Una de cuatro o cinco páginas, dos o tres días. Con tus revisiones, lo normal es publicarla entre una y tres semanas después de tener los textos y las fotos.',
         },
         {
           q: '¿Qué es Tranquilidad digital?',
@@ -353,7 +353,7 @@ export const HOME: Record<Lang, HomeContent> = {
         },
         {
           t: 'We build',
-          d: 'We design, develop and launch. A service website usually takes one to three weeks.',
+          d: 'We design, develop and launch. One page takes us a day of work; a website with four or five, two or three.',
           you: 'Texts, photos and your approval.',
         },
         {
@@ -431,7 +431,7 @@ export const HOME: Record<Lang, HomeContent> = {
         },
         {
           q: 'How long does a website take?',
-          a: 'The work itself takes 1 to 7 days, depending on the website. It usually goes live 1 to 3 weeks after we have the content.',
+          a: 'A one-page website takes us a day of work. One with four or five pages, two or three days. With your reviews, it usually goes live one to three weeks after we have the copy and photos.',
         },
         {
           q: 'What is Digital peace of mind?',
