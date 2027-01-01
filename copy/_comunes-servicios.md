@@ -58,6 +58,6 @@ Nuevo:
 
 ### 10 · Texto
 
-Ahora: Webs rápidas, claras y pensadas para que te llamen, no solo para que se vean bonitas.
+Ahora: Webs rápidas, claras y pensadas para que te llamen.
 
 Nuevo:

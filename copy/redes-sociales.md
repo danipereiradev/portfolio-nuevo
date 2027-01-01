@@ -41,7 +41,7 @@ Nuevo:
 
 ### 4 · Texto
 
-Ahora: Planificamos, creamos y publicamos contenido que enseña tu trabajo de verdad: reels, carruseles y stories pensados para que te escriban, no solo para sumar likes.
+Ahora: Planificamos, creamos y publicamos contenido que enseña tu trabajo de verdad: reels, carruseles y stories pensados para que te escriban.
 
 Nuevo:
 

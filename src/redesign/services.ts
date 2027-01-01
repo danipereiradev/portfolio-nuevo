@@ -36,7 +36,7 @@ export const SERVICES: Service[] = [
     num: '01',
     name: 'Diseño web',
     area: 'Presencia',
-    short: 'Webs rápidas, claras y pensadas para que te llamen, no solo para que se vean bonitas.',
+    short: 'Webs rápidas, claras y pensadas para que te llamen.',
     href: '/diseno-web',
     page: {
       title: ['Webs que', 'hacen', 'sonar el móvil.'],
@@ -152,7 +152,7 @@ export const SERVICES: Service[] = [
       intro:
         'Montamos y gestionamos tus campañas en Google Ads para que aparezcas justo cuando alguien está buscando lo que vendes, y medimos cada llamada, formulario y venta que llega.',
       includes: [
-        { t: 'Estrategia y palabras clave', d: 'Buscamos lo que tu cliente escribe cuando está listo para comprar, no solo para mirar.' },
+        { t: 'Estrategia y palabras clave', d: 'Buscamos lo que tu cliente escribe cuando está listo para comprar.' },
         { t: 'Anuncios y landings', d: 'Textos, extensiones y páginas de aterrizaje hechas para convertir.' },
         { t: 'Medición real', d: 'Seguimiento de llamadas, WhatsApp y formularios para saber qué campaña funciona.' },
         { t: 'Optimización continua', d: 'Revisamos búsquedas, pujas y anuncios cada semana para bajar el coste por cliente.' },
@@ -200,7 +200,7 @@ export const SERVICES: Service[] = [
       title: ['Redes que', 'traen', 'mensajes.'],
       h1: ['Gestión de', 'redes sociales', 'y Reels.'],
       intro:
-        'Planificamos, creamos y publicamos contenido que enseña tu trabajo de verdad: reels, carruseles y stories pensados para que te escriban, no solo para sumar likes.',
+        'Planificamos, creamos y publicamos contenido que enseña tu trabajo de verdad: reels, carruseles y stories pensados para que te escriban.',
       includes: [
         { t: 'Estrategia y calendario', d: 'Qué contar, cuándo y en qué formato, pensado para tu tipo de cliente.' },
         { t: 'Reels y carruseles', d: 'Guion, edición y diseño con tu identidad de marca.' },

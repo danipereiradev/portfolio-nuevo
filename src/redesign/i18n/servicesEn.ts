@@ -7,7 +7,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
   'diseno-web': {
     name: 'Web design',
     area: 'Presence',
-    short: 'Fast, clear websites built to make your phone ring, not just to look pretty.',
+    short: 'Fast, clear websites built to make your phone ring.',
     page: {
       title: ['Websites that', 'make your', 'phone ring.'],
       intro:
@@ -98,7 +98,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
       intro:
         'We set up and manage your Google Ads campaigns so you appear right when someone is looking for what you sell — and we track every call, form and sale that comes in.',
       includes: [
-        { t: 'Strategy and keywords', d: 'We target what your customers type when they’re ready to buy, not just browse.' },
+        { t: 'Strategy and keywords', d: 'We target what your customers type when they’re ready to buy.' },
         { t: 'Ads and landing pages', d: 'Copy, extensions and landing pages built to convert.' },
         { t: 'Real tracking', d: 'Call, WhatsApp and form tracking so you know which campaign works.' },
         { t: 'Ongoing optimisation', d: 'We review searches, bids and ads every week to lower your cost per customer.' },
@@ -138,7 +138,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     page: {
       title: ['Social media', 'that brings', 'messages.'],
       intro:
-        'We plan, create and publish content that shows your real work: reels, carousels and stories designed to get people messaging you, not just to rack up likes.',
+        'We plan, create and publish content that shows your real work: reels, carousels and stories designed to get people messaging you.',
       includes: [
         { t: 'Strategy and calendar', d: 'What to say, when and in which format, built around your type of customer.' },
         { t: 'Reels and carousels', d: 'Script, editing and design in your brand identity.' },

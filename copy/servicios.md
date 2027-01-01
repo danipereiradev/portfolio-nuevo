@@ -34,7 +34,7 @@ Nuevo:
 
 ### 3 · Lista
 
-Ahora: Diseño web Webs rápidas, claras y pensadas para que te llamen, no solo para que se vean bonitas.
+Ahora: Diseño web Webs rápidas, claras y pensadas para que te llamen.
 
 Nuevo:
 

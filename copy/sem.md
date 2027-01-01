@@ -53,7 +53,7 @@ Nuevo:
 
 ### 6 · Texto
 
-Ahora: Buscamos lo que tu cliente escribe cuando está listo para comprar, no solo para mirar.
+Ahora: Buscamos lo que tu cliente escribe cuando está listo para comprar.
 
 Nuevo:
 
