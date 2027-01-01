@@ -29,7 +29,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
       forWho: ['Businesses that don’t have a website yet', 'Companies with an old website that brings no customers', 'Freelancers who want a professional image'],
       faq: [
         { q: 'WordPress or custom development?', a: 'Whatever your project needs. WordPress when it fits; custom development when it’s required. We explain it in the proposal and never sell you the most expensive option by default.' },
-        { q: 'How long does it take?', a: 'One page takes us a day of work and a website with 4 or 5 pages, two or three. It usually goes live 1 to 3 weeks after we have the copy and photos. The timeline is in writing in the proposal.' },
+        { q: 'How long does it take?', a: 'One page takes us a day of work and a website with 4 or 5 pages, two or three. If you provide the copy and photos, it goes live the same day we have them. The timeline is in writing in the proposal.' },
         { q: 'Can I make changes myself?', a: 'Yes. You get a simple dashboard for text and photos. If you’d rather not touch it, maintenance is optional.' },
         { q: 'Do you redesign existing websites?', a: 'Yes. We start from your brand, content and domain and build a new website — not a patch on the old one.' },
         { q: 'Who owns the website?', a: 'You do. Domain, files and access in your name, plus a 3-month technical warranty after launch.' },

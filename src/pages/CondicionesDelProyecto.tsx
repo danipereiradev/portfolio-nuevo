@@ -123,7 +123,7 @@ const CondicionesDelProyecto = () => {
                 'Habitualmente: 50 % al empezar y 50 % antes de publicar. También se puede acordar otro fraccionamiento o pago único.',
                 'Si llega el plazo estimado de la propuesta y aún no nos has enviado textos, fotos o accesos, el 50 % restante se cobra igual, aunque no se haya publicado. Cuando nos lleguen, estimamos una fecha nueva de entrega.',
                 'Las rondas de cambios son las de la propuesta. Sirven para afinar lo acordado, no para añadir páginas o funciones nuevas.',
-                'El plazo suele estar entre 1 y 3 semanas cuando tenemos textos y fotos, según la web. Cuenta desde el arranque pagado.',
+                'Si los textos y las fotos los pones tú, publicamos la web el mismo día que los tenemos. El plazo cuenta desde el arranque pagado.',
                 'El dominio es tuyo. Hosting para arrancar, confirmado en la propuesta.',
                 'Tras el pago íntegro adquieres los derechos de uso. El mantenimiento mensual es opcional.',
               ]}
