@@ -153,7 +153,7 @@ export const HOME: Record<Lang, HomeContent> = {
       ],
     },
     method: {
-      h2: ['Primero entender.', 'Después construir.'],
+      h2: ['Qué hacemos nosotros', 'y qué te toca a ti'],
       yours: 'De tu parte',
       steps: [
         {
@@ -195,10 +195,10 @@ export const HOME: Record<Lang, HomeContent> = {
       quoteRole: 'Camisetas Ahora y Chicxs de la Calle, Logroño',
       googleReview: 'Reseña en Google',
       video: 'Ver el vídeo de Juanvi',
-      videoRole: 'Hoy Viajamos, blog de viajes',
+      videoRole: 'Hoy Viajamos, blog de viajes con 40.000 seguidores',
     },
     trust: {
-      h2: 'La confianza se gana trabajando',
+      h2: 'Así te vamos a tratar',
       items: [
         {
           t: 'Hablas con quien lo hace',
@@ -219,7 +219,7 @@ export const HOME: Record<Lang, HomeContent> = {
       ],
     },
     faq: {
-      h2: 'Hablemos claro',
+      h2: 'Precio, plazos y otras dudas',
       intro: 'Y si tu duda no está aquí, llámanos.',
       items: [
         {
@@ -332,7 +332,7 @@ export const HOME: Record<Lang, HomeContent> = {
       ],
     },
     method: {
-      h2: ['First, understand.', 'Then build.'],
+      h2: ['What we do', 'and what we need from you'],
       yours: 'Your part',
       steps: [
         {
@@ -374,10 +374,10 @@ export const HOME: Record<Lang, HomeContent> = {
       quoteRole: 'Camisetas Ahora and Chicxs de la Calle, Logroño',
       googleReview: 'Google review, in Spanish',
       video: 'Watch Juanvi’s video',
-      videoRole: 'Hoy Viajamos, travel blog',
+      videoRole: 'Hoy Viajamos, travel blog with 40,000 followers',
     },
     trust: {
-      h2: 'Trust is earned by working',
+      h2: 'How we’ll treat you',
       items: [
         {
           t: 'You talk to the people doing the work',
@@ -398,7 +398,7 @@ export const HOME: Record<Lang, HomeContent> = {
       ],
     },
     faq: {
-      h2: 'Straight talk',
+      h2: 'Price, timing and other questions',
       intro: 'If your question isn’t here, call us.',
       items: [
         {

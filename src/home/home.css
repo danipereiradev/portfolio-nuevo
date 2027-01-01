@@ -61,6 +61,8 @@
   --hm-rule: #cbccc7;
   --hm-display: 'Archivo', 'Titular Arial', 'Titular Roboto', system-ui, sans-serif;
   --hm-text: 'Archivo', 'Texto Arial', 'Texto Roboto', system-ui, sans-serif;
+  --hm-logo: 'Logo 36web', Inter, 'Inter Arial', sans-serif;
+  --hm-shadow: 0 8px 24px rgb(20 20 20 / 0.08);
   --hm-weight: 800;
   --hm-track: -0.03em;
   --hm-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -86,7 +88,7 @@
 .hm h1, .hm h2 { text-wrap: balance; }
 .hm h2 { font-size: clamp(35.264px, 4.756vw, 64.96px); line-height: 1.06; max-width: 22ch; }
 .hm h3 { font-size: 20.8px; line-height: 1.2; }
-.hm p { text-wrap: pretty; }
+.hm :is(p, dd) { text-wrap: pretty; }
 .hm-lead { font-size: clamp(18.4px, 1.5vw, 21.6px); line-height: 1.45; max-width: 34em; }
 .hm-section { padding-block: clamp(72px, 9vw, 136px); }
 .hm-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -105,6 +107,7 @@
   transition: background-color 0.16s, transform 0.12s var(--hm-ease);
 }
 .hm-btn:hover { background: var(--hm-lime); color: var(--hm-ink); }
+.hm-btn:disabled { opacity: 0.6; cursor: progress; }
 .hm-btn:active { transform: translateY(2px); }
 .hm-btn-small { padding: 12px 16px; font-size: 16px; }
 .hm-link {
@@ -122,12 +125,12 @@
 /* Cabecera */
 .hm-header { position: sticky; top: 0; z-index: 50; background: var(--hm-white); border-bottom: 1px solid var(--hm-rule); }
 .hm-header-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 72px; }
-.hm-brand { display: flex; align-items: center; gap: 12px; font-family: 'Logo 36web', Inter, 'Inter Arial', sans-serif; font-size: 22px; line-height: 1.5; font-weight: 800; letter-spacing: -0.025em; }
+.hm-brand { display: flex; align-items: center; gap: 12px; font-family: var(--hm-logo); font-size: 22px; line-height: 1.5; font-weight: 800; letter-spacing: -0.025em; }
 /* El lima del punto no se ve sobre blanco: usa el lima oscuro de la marca. */
 .hm-brand b { font-weight: 800; color: var(--hm-lime-dark); }
 .hm-logo { width: 44px; height: 44px; }
 .hm-nav { display: none; }
-.hm-navlink { padding-block: 12px; font-weight: 600; font-size: 17px; }
+.hm-navlink { padding-block: 12px; font-weight: 700; font-size: 17px; }
 .hm-navlink:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
 .hm-header-actions { display: flex; align-items: center; gap: 20px; }
 .hm-header-phone { font-weight: 700; font-variant-numeric: tabular-nums; padding-block: 12px; }
@@ -136,13 +139,13 @@
 .hm-services-nav { position: relative; }
 .hm-drop { position: absolute; left: -20px; top: 100%; width: 272px; visibility: hidden; opacity: 0; transition: opacity 0.16s, visibility 0.16s; }
 .hm-drop.is-open { visibility: visible; opacity: 1; }
-.hm-drop ul { padding: 8px; border: 1px solid var(--hm-rule); border-radius: 8px; background: var(--hm-white); box-shadow: 0 8px 24px rgb(20 20 20 / 0.08); }
-.hm-drop a { display: block; padding: 8px 12px; border-radius: 4px; font-weight: 600; }
+.hm-drop ul { padding: 8px; border: 1px solid var(--hm-rule); border-radius: 8px; background: var(--hm-white); box-shadow: var(--hm-shadow); }
+.hm-drop a { display: block; padding: 8px 12px; border-radius: 4px; font-weight: 700; }
 .hm-drop a:hover, .hm-drop a:focus-visible { background: var(--hm-lime); color: var(--hm-ink); }
 .hm-menu { height: calc(100svh - 72px); overflow-y: auto; padding: 16px 20px 112px; }
 .hm-menu-main { display: block; padding-block: 8px; font-family: var(--hm-display); font-size: 30.4px; line-height: 1.15; }
 .hm-menu p { margin-top: 28px; color: var(--hm-soft); }
-.hm-menu li a { display: block; padding-block: 8px; font-weight: 600; font-size: 19.2px; }
+.hm-menu li a { display: block; padding-block: 8px; font-weight: 700; font-size: 19.2px; }
 .hm-menu .hm-lang { margin-top: 24px; text-decoration: underline; text-underline-offset: 0.3em; }
 
 /* Portada: el número es el mostrador y ella está detrás */
@@ -164,11 +167,11 @@
 .hm-callback > label { display: block; margin-bottom: 8px; font-weight: 700; }
 .hm-field { display: flex; border: 2px solid var(--hm-ink); border-radius: 8px; background: var(--hm-white); }
 .hm-field:focus-within { box-shadow: 0 0 0 4px var(--hm-lime); }
-.hm-field input { flex: 1; min-width: 0; padding: 12px 16px; border: 0; border-radius: 8px; background: transparent; font: inherit; font-size: 20px; font-weight: 600; color: var(--hm-ink); }
+.hm-field input { flex: 1; min-width: 0; padding: 12px 16px; border: 0; border-radius: 8px; background: transparent; font: inherit; font-size: 20px; font-weight: 700; color: var(--hm-ink); }
 .hm-field input:focus { outline: none; box-shadow: none; }
 .hm-field input::placeholder { color: var(--hm-soft); opacity: 1; font-weight: 400; }
 .hm-field .hm-btn { border-radius: 4px; }
-.hm-consent { display: flex; flex-wrap: wrap; align-items: center; gap: 0 5px; margin-top: 4px; font-size: 16px; }
+.hm-consent { display: flex; flex-wrap: wrap; align-items: center; gap: 0 4px; margin-top: 4px; font-size: 16px; }
 .hm-consent label { display: inline-flex; align-items: center; gap: 12px; padding-block: 8px; cursor: pointer; }
 .hm-consent input { width: 20px; height: 20px; border: 2px solid var(--hm-ink); border-radius: 4px; background-color: var(--hm-white); accent-color: var(--hm-ink); color: var(--hm-ink); }
 .hm-consent a { text-decoration: underline; text-underline-offset: 0.2em; }
@@ -176,6 +179,7 @@
 
 /* En la home, la pestaña de cookies va a la derecha para no tapar el horario. */
 body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
+body:has(.hm-hero) .cookies-tab button { font-size: 14px; }
 
 .hm-status strong, .hm-calls-end span, .hm-says-free { background: var(--hm-lime); box-shadow: 0 0 0 4px var(--hm-lime); }
 
@@ -279,6 +283,7 @@ body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
 .hm-footer-legal ul { display: flex; flex-wrap: wrap; gap: 0 24px; }
 
 @media (max-width: 359px) {
+  .hm-btn { padding-inline: 12px; font-size: 16px; }
   .hm-status { min-height: 108px; }
   .hm-header-phone { display: none; }
 }
