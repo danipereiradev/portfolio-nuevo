@@ -164,7 +164,7 @@ h2 + .hm-cards { margin-top: clamp(28px, 4vw, 48px); }
 .hm-panel form .text-link { color: var(--hm-ink); }
 .hm-panel label[for='talent-consent'] { font-weight: 400; }
 .hm-panel form p { text-align: left; color: var(--hm-soft); }
-.hm-panel form button[type='submit'] { width: auto; max-width: none; padding: 16px 24px; border-radius: 8px !important; font-family: inherit; font-size: 18px; font-weight: 700; letter-spacing: 0; text-transform: none; }
+.hm-panel form button[type='submit'] { background: var(--hm-ink) !important; width: auto; max-width: none; padding: 16px 24px; border-radius: 8px !important; font-family: inherit; font-size: 18px; font-weight: 700; letter-spacing: 0; text-transform: none; }
 .hm-panel form button[type='submit']:hover { background: var(--hm-lime) !important; color: var(--hm-ink) !important; }
 
 /* Condiciones del proyecto */
