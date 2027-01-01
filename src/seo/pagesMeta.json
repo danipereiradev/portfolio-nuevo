@@ -28,6 +28,10 @@
     "description": "Hemos recibido tu mensaje. Te escribimos o te llamamos en breve.",
     "robots": "noindex, nofollow, noarchive"
   },
+  "/quienes-somos": {
+    "title": "Quiénes somos | El equipo de 36web",
+    "description": "Dani, Cristina, Sergio y Karen: las personas que diseñan y programan tu web. Qué hace cada uno, cómo usamos la IA y quién responde si algo falla."
+  },
   "/portfolio": {
     "title": "Portfolio de webs, tiendas y aplicaciones | 36web",
     "description": "Webs y tiendas online de negocios reales: clínicas, talleres, tiendas y empresas de servicios. Visita los proyectos y lee sus casos de éxito."
@@ -38,7 +42,7 @@
   },
   "/blog/cuanto-cuesta-una-pagina-web-profesional": {
     "title": "Cuánto cuesta una página web profesional en 2026 | 36web",
-    "description": "En 2026 una página web profesional suele ir de 590 € a 3.000 € + IVA. Qué entra en el precio, qué no, y cómo pedir presupuesto sin compromiso.",
+    "description": "En 36web, una página web profesional cuesta desde 390 € + IVA. Precios por tipo de web, qué entra, qué no y cómo pedir presupuesto sin compromiso.",
     "ogType": "article"
   },
   "/politica-de-privacidad": {

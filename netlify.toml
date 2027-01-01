@@ -110,19 +110,19 @@
 
 [[redirects]]
   from = "/about"
-  to = "/"
+  to = "/quienes-somos/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/about-me"
-  to = "/"
+  to = "/quienes-somos/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/sobre-mi"
-  to = "/"
+  to = "/quienes-somos/"
   status = 301
   force = true
 
@@ -315,13 +315,13 @@
 
 [[redirects]]
   from = "/sobre-36web"
-  to = "/"
+  to = "/quienes-somos/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/sobre-36web/"
-  to = "/"
+  to = "/quienes-somos/"
   status = 301
   force = true
 
@@ -362,7 +362,7 @@
 
 [[redirects]]
   from = "/sobre-el-estudio"
-  to = "/"
+  to = "/quienes-somos/"
   status = 301
   force = true
 

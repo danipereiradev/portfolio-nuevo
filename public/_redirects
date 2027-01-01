@@ -33,10 +33,10 @@ https://www.36web.es/*  https://36web.es/:splat  301!
 /landing-tienda-online   /tiendas-online/   301!
 /landing-tienda-online/  /tiendas-online/   301!
 /web-profesional   /diseno-web/   301!
-/about             /   301!
-/about-me          /   301!
-/sobre-mi          /   301!
-/sobre-el-estudio  /   301!
+/about             /quienes-somos/   301!
+/about-me          /quienes-somos/   301!
+/sobre-mi          /quienes-somos/   301!
+/sobre-el-estudio  /quienes-somos/   301!
 /contact           /contacto/   301!
 /contact/          /contacto/   301!
 /preguntas-frecuentes /diseno-web/  301!
@@ -64,8 +64,8 @@ https://www.36web.es/*  https://36web.es/:splat  301!
 /landing-google-ads/   /servicios/sem/   301!
 /landing-tranquilidad-digital   /tranquilidad-digital/   301!
 /landing-tranquilidad-digital/   /tranquilidad-digital/   301!
-/sobre-36web   /   301!
-/sobre-36web/   /   301!
+/sobre-36web   /quienes-somos/   301!
+/sobre-36web/   /quienes-somos/   301!
 /blog/tecnologias-para-crear-una-pagina-web   /blog/   301!
 /blog/tecnologias-para-crear-una-pagina-web/   /blog/   301!
 

@@ -61,7 +61,7 @@ export const SERVICES: Service[] = [
       forWho: ['Negocios que todavía no tienen web', 'Empresas con una web antigua que no trae clientes', 'Autónomos que quieren una imagen profesional'],
       faq: [
         { q: '¿WordPress o desarrollo a medida?', a: 'Lo que pida el caso. WordPress si encaja; desarrollo a medida si hace falta. Te lo decimos en la propuesta, sin venderte lo más caro por sistema.' },
-        { q: '¿Cuánto se tarda?', a: 'Una web de negocio suele estar en 3 a 8 semanas cuando tenemos textos y fotos. El plazo va por escrito en la propuesta.' },
+        { q: '¿Cuánto se tarda?', a: 'El trabajo lleva entre 1 y 7 días, según la web. Lo normal es publicarla entre 1 y 3 semanas después de tener textos y fotos. El plazo va por escrito en la propuesta.' },
         { q: '¿Podré cambiar cosas yo?', a: 'Sí. Te dejamos un panel sencillo para textos y fotos. Si prefieres no tocarla, el mantenimiento es opcional.' },
         { q: '¿Rediseñáis webs existentes?', a: 'Sí. Partimos de tu marca, textos y dominio y montamos la web nueva. No es un parche sobre la vieja.' },
         { q: '¿De quién es la web?', a: 'Tuya. Dominio, archivos y accesos a tu nombre, y garantía técnica de 60 días tras publicar.' },
@@ -107,7 +107,7 @@ export const SERVICES: Service[] = [
       faq: [
         { q: '¿Hacéis tiendas online para negocios de Torrejón y alrededores?', a: 'Sí. Estamos en Torrejón de Ardoz y trabajamos con negocios de Coslada, San Fernando de Henares, Alcalá de Henares y Madrid, además del resto de España. Hablamos por teléfono, WhatsApp o videollamada.' },
         { q: '¿WooCommerce, Shopify o a medida?', a: 'Lo que pida el caso. Con una plataforma tú llevas el control de la tienda; a medida suele ser para catálogos o procesos más complejos.' },
-        { q: '¿Cuánto se tarda?', a: 'Una tienda suele llevar de 4 a 8 semanas cuando tenemos productos, fotos y textos.' },
+        { q: '¿Cuánto se tarda?', a: 'Una tienda de hasta 50 productos lleva desde 5 días de trabajo. Lo normal es publicarla entre 2 y 4 semanas después de tener productos, fotos y textos.' },
         { q: '¿Podéis mejorar mi tienda actual?', a: 'Sí. Revisamos dónde se pierden las ventas y te decimos si compensa mejorarla o rehacerla.' },
         { q: '¿De quién es la tienda?', a: 'Tuya. Dominio, archivos y accesos a tu nombre.' },
       ],

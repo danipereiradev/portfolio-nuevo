@@ -4,6 +4,7 @@ import { withSlash } from '../config/contact';
 import { CASES_PATH } from './cases';
 import { Logo36 } from './SiteHeader';
 import {
+  ABOUT_PATH,
   BUSINESS_ADDRESS,
   BUSINESS_HOURS,
   CONTACT_EMAIL,
@@ -25,6 +26,7 @@ const LEGAL = [
 ];
 
 const COMPANY = [
+  { href: ABOUT_PATH, label: ['Quiénes somos', 'About us'] },
   { href: CASES_PATH, label: ['Casos de éxito', 'Case studies'] },
   { href: PORTFOLIO_PATH, label: ['Portfolio', 'Portfolio'] },
   { href: BLOG_PATH, label: ['36Blog', '36Blog'] },

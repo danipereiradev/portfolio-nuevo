@@ -164,7 +164,7 @@ const CondicionesDelProyecto = () => {
                 'Habitualmente: 50 % al empezar y 50 % antes de publicar. También se puede acordar otro fraccionamiento o pago único.',
                 'Si llega el plazo estimado de la propuesta y aún no nos has enviado textos, fotos o accesos, el 50 % restante se cobra igual, aunque no se haya publicado. Cuando nos lleguen, estimamos una fecha nueva de entrega.',
                 'Las rondas de cambios son las de la propuesta. Sirven para afinar lo acordado, no para añadir páginas o funciones nuevas.',
-                'El plazo suele estar entre 3 y 8 semanas cuando tenemos textos y fotos. Cuenta desde el arranque pagado.',
+                'El plazo suele estar entre 1 y 3 semanas cuando tenemos textos y fotos, según la web. Cuenta desde el arranque pagado.',
                 'El dominio es tuyo. Hosting para arrancar, confirmado en la propuesta.',
                 'Tras el pago íntegro adquieres los derechos de uso. El mantenimiento mensual es opcional.',
               ]}
@@ -178,7 +178,7 @@ const CondicionesDelProyecto = () => {
               items={[
                 'Misma lógica de pago que una web a medida: 50 % al inicio y 50 % antes de publicar, salvo otro acuerdo.',
                 'Si llega el plazo estimado de la propuesta y aún no nos has enviado textos, fotos o accesos, el 50 % restante se cobra igual, aunque no se haya publicado. Cuando nos lleguen, estimamos una fecha nueva de entrega.',
-                'Plazo habitual: 4 a 8 semanas, según el catálogo y las funciones. Cuenta desde el arranque pagado.',
+                'Plazo habitual: 2 a 4 semanas, según el catálogo y las funciones. Cuenta desde el arranque pagado.',
                 'Incluye formación de 1 h para gestionar productos, pedidos y el día a día.',
                 'El dominio es tuyo. Hosting para arrancar, confirmado en la propuesta.',
                 'El mantenimiento de la tienda se valora aparte. No se activa solo por publicar.',

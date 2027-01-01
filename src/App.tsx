@@ -37,6 +37,7 @@ import {
 
 const TranquilidadCondiciones = lazy(() => import("./pages/TranquilidadCondiciones"));
 const Home = lazy(() => import('./redesign/HomeV2'));
+const AboutV2 = lazy(() => import('./redesign/AboutV2'));
 const ContactV2 = lazy(() => import('./redesign/ContactV2'));
 const CasePage = lazy(() => import('./redesign/CasePages'));
 const CasesIndex = lazy(() =>
@@ -130,7 +131,8 @@ function AppContent() {
             <Route path='/casos-de-exito/:slug' element={<CasePage />} />
             <Route path='/servicios/:slug' element={<ServicePageV2 />} />
             <Route path='/tranquilidad-digital' element={<ServicePageV2 slug='tranquilidad-digital' />} />
-            <Route path={ABOUT_PATH} element={<Navigate to='/' replace />} />
+            <Route path={ABOUT_PATH} element={<AboutV2 />} />
+            <Route path='/sobre-36web' element={<Navigate to={ABOUT_PATH} replace />} />
             <Route path={SITE_WEB_PATH} element={<ServicePageV2 slug='diseno-web' />} />
             <Route
               path={SITE_WEB_PATH_N}

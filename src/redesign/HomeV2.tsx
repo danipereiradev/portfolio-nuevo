@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { usePageMeta } from '../hooks/usePageMeta';
 import {
+  ABOUT_PATH,
   CONTACT_PATH,
   TRANQUILIDAD_DIGITAL_PATH,
   buildWhatsAppUrl, withSlash } from '../config/contact';
@@ -11,6 +12,9 @@ import { useCases, useServices } from './i18n/content';
 import { CaseCard } from './CasePages';
 import GoogleBadge from './GoogleBadge';
 import BgDigit from './BgDigit';
+import { PRICING } from './pricing';
+import TeamGrid from './TeamGrid';
+import { TEAM_INTRO } from './team';
 import { FAQS, PEACE, PRINCIPLES, STEPS } from './homeContent';
 
 const STEPS_EN = [
@@ -63,7 +67,7 @@ const FAQS_EN = [
   },
   {
     q: 'How long does a website take?',
-    a: 'A service website is usually ready two or three weeks after we have the content.',
+    a: 'The work itself takes 1 to 7 days, depending on the website. It usually goes live 1 to 3 weeks after we have the content.',
   },
   {
     q: 'What is Digital peace of mind?',
@@ -433,6 +437,11 @@ export default function HomeV2() {
                 <p className='mt-3 text-sm leading-relaxed text-white/55'>
                   {s.short}
                 </p>
+                {PRICING[s.slug] ? (
+                  <p className='mt-4 text-sm font-bold'>
+                    {t(...PRICING[s.slug].from)}
+                  </p>
+                ) : null}
                 <span className='mt-auto pt-6 text-xs font-bold uppercase tracking-[0.16em] text-white/60 group-hover:text-[#e1f56e]'>
                   {t('Ver servicio', 'View service')} →
                 </span>
@@ -516,6 +525,32 @@ export default function HomeV2() {
           </ol>
         </section>
       </div>
+
+      {/* EQUIPO */}
+      <section id='equipo' className='border-t border-white/10'>
+        <div className='mx-auto max-w-[1320px] px-5 py-24 md:px-8 md:py-32'>
+          <div className='mb-12 grid gap-8 lg:grid-cols-2 lg:items-end'>
+            <div>
+              <p className='rd-eyebrow mb-5'>
+                {t('Quién hay detrás', 'Who’s behind it')}
+              </p>
+              <h2 className='rd-h2'>
+                {t('Personas con', 'People with')}{' '}
+                <span className='rd-mark'>
+                  {t('nombre y cara.', 'names and faces.')}
+                </span>
+              </h2>
+            </div>
+            <div className='lg:justify-self-end'>
+              <p className='max-w-lg text-white/60'>{t(...TEAM_INTRO)}</p>
+              <a href={withSlash(ABOUT_PATH)} className='rd-btn-ghost mt-6'>
+                {t('Conócenos', 'Meet us')} ↗
+              </a>
+            </div>
+          </div>
+          <TeamGrid />
+        </div>
+      </section>
 
       {/* CASOS DE ÉXITO */}
       {CASES.length > 0 ? (

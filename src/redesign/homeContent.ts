@@ -55,7 +55,7 @@ export const FAQS = [
   },
   {
     q: '¿Cuánto se tarda en tener la web?',
-    a: 'Una web de servicios suele estar lista en dos o tres semanas desde que tenemos los contenidos.',
+    a: 'El trabajo lleva entre 1 y 7 días, según la web. Lo normal es publicarla entre 1 y 3 semanas después de tener los contenidos.',
   },
   {
     q: '¿Qué es Tranquilidad digital?',

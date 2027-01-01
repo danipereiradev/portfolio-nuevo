@@ -7,6 +7,8 @@ import { SERVICES_PATH } from './services';
 import { usePrefs } from './prefs';
 import { useServices } from './i18n/content';
 import BgDigit from './BgDigit';
+import PricingSection from './PricingSection';
+import { PRICING } from './pricing';
 
 function CtaBand({ text }: { text: string }) {
   const { t } = usePrefs();
@@ -46,7 +48,10 @@ export function ServicesIndex() {
               <a href={withSlash(s.href)} className='group grid items-center gap-4 py-8 md:grid-cols-[80px_1fr_1.2fr_40px]'>
                 <span className='rd-dot' aria-hidden='true' />
                 <span className='text-3xl font-black uppercase md:text-4xl'>{s.name}</span>
-                <span className='text-white/55'>{s.short}</span>
+                <span className='text-white/55'>
+                  {s.short}
+                  {PRICING[s.slug] ? <strong className='mt-2 block text-white'>{t(...PRICING[s.slug].from)}</strong> : null}
+                </span>
                 <span className='text-2xl text-white/30 group-hover:text-[#e1f56e]'>↗</span>
               </a>
             </li>
@@ -60,6 +65,7 @@ export function ServicesIndex() {
                 <span>
                   <span className='block text-2xl font-black uppercase'>{s.name}</span>
                   <span className='mt-2 block text-sm text-white/55'>{s.short}</span>
+                  {PRICING[s.slug] ? <strong className='mt-3 block text-sm'>{t(...PRICING[s.slug].from)}</strong> : null}
                 </span>
                 <span className='text-xl text-white/30 group-hover:text-[#e1f56e]'>↗</span>
               </a>
@@ -118,7 +124,7 @@ export default function ServicePageV2({ slug: slugProp }: { slug?: string }) {
             <p className='text-lg leading-relaxed text-white/65'>{p.intro}</p>
             <div className='mt-8 flex flex-wrap gap-3'>
               <a href={withSlash(CONTACT_PATH)} className='rd-btn'>{t('Pide una revisión gratis', 'Get a free review')} ↗</a>
-              <a href='#incluye' className='rd-btn-ghost'>{t('Qué incluye', 'What’s included')}</a>
+              <a href='#precios' className='rd-btn-ghost'>{t('Ver precios', 'See prices')}</a>
             </div>
             <GoogleBadge className='mt-8' />
           </div>
@@ -167,6 +173,8 @@ export default function ServicePageV2({ slug: slugProp }: { slug?: string }) {
       ) : null}
 
       </div>
+
+      <PricingSection slug={s.slug} />
 
       <section className='bg-[#101110]'>
         <div className='mx-auto grid max-w-[1320px] gap-12 px-5 py-20 md:px-8 lg:grid-cols-2'>
