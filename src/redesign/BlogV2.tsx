@@ -33,7 +33,7 @@ function Meta({ post }: { post: BlogPost }) {
 export function PostCard({ post }: { post: BlogPost }) {
   const { t } = usePrefs();
   return (
-    <a href={getPostPath(post.slug)} className='hm-card'>
+    <a href={withSlash(getPostPath(post.slug))} className='hm-card'>
       <div className={post.image.startsWith('/img/portfolio') ? 'hm-shot' : 'hm-shot is-photo'}>
         <img
           src={post.image}
@@ -95,7 +95,7 @@ export function BlogIndex() {
         </p>
         <ReviewCta>
           {first ? (
-            <a href={getPostPath(first.slug)} className='hm-link'>{t('Último artículo', 'Latest article')}</a>
+            <a href={withSlash(getPostPath(first.slug))} className='hm-link'>{t('Último artículo', 'Latest article')}</a>
           ) : null}
         </ReviewCta>
       </PageTop>

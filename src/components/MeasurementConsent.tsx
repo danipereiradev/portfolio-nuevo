@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import {
+  OPEN_CONSENT_EVENT,
   getMeasurementConsent,
   saveMeasurementConsent,
 } from '../utils/measurementConsent';
@@ -17,6 +18,17 @@ export default function MeasurementConsent() {
       if (!getMeasurementConsent()) setOpen(true);
     }, 10_000);
     return () => window.clearTimeout(timer);
+  }, []);
+
+  // El botón flotante no sale en el móvil: allí se abre desde el pie.
+  useEffect(() => {
+    const show = () => {
+      setOpen(true);
+      // El foco pasa al aviso para quien usa teclado o lector de pantalla.
+      requestAnimationFrame(() => document.getElementById('aviso-cookies')?.focus());
+    };
+    window.addEventListener(OPEN_CONSENT_EVENT, show);
+    return () => window.removeEventListener(OPEN_CONSENT_EVENT, show);
   }, []);
 
   // Con el aviso abierto se esconde el botón flotante de WhatsApp (index.css).
@@ -59,6 +71,8 @@ export default function MeasurementConsent() {
     <div className='pointer-events-none fixed inset-x-0 bottom-3 z-[100] flex justify-center md:bottom-4'>
       <div className='flex w-full max-w-page justify-start px-3 md:w-[95%] md:px-page-x'>
         <section
+          id='aviso-cookies'
+          tabIndex={-1}
           aria-label='Preferencias de cookies'
           className='pointer-events-auto w-full max-w-lg rounded-xl bg-brand-light p-4 text-sm leading-snug md:p-5 md:leading-normal text-ink-dark shadow-xl'
         >

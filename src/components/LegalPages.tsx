@@ -279,7 +279,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                   El detalle comercial de cada servicio (forma de pago,
                   revisiones, caducidad de bonos, permanencia) se describe en{' '}
                   <a
-                    href='/condiciones-del-proyecto'
+                    href='/condiciones-del-proyecto/'
                     className='font-semibold text-accent underline'
                   >
                     Condiciones del proyecto
@@ -787,7 +787,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                   El tratamiento de datos personales se rige por lo dispuesto en
                   nuestra{' '}
                   <a
-                    href='/politica-de-privacidad'
+                    href='/politica-de-privacidad/'
                     className='text-accent hover:underline'
                   >
                     Política de Privacidad

@@ -12,6 +12,7 @@ import {
   TALENT_PATH,
   withSlash,
 } from '../config/contact';
+import { OPEN_CONSENT_EVENT } from '../utils/measurementConsent';
 import { PhoneLink, WhatsAppLink } from './PhoneLink';
 import { HOME } from './content';
 
@@ -85,6 +86,14 @@ export default function HomeFooter() {
                 <a href={l.href}>{t(l.label[0], l.label[1])}</a>
               </li>
             ))}
+            <li>
+              <button
+                type='button'
+                onClick={() => window.dispatchEvent(new Event(OPEN_CONSENT_EVENT))}
+              >
+                {t('Configurar cookies', 'Cookie settings')}
+              </button>
+            </li>
           </ul>
         </div>
       </div>

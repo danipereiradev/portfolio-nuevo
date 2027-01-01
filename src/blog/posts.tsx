@@ -3,6 +3,7 @@ import {
   SITE_MAINTENANCE_PATH,
   SITE_SHOP_PATH,
   SITE_WEB_PATH,
+  withSlash,
 } from '../config/contact';
 import { BlogFigure } from '../components/BlogArticle';
 import type { BlogPost } from './types';
@@ -118,7 +119,7 @@ const cuantoCuesta: BlogPost = {
 
       <h2>Qué incluye el precio de un diseño web</h2>
       <p>
-        En un proyecto típico de <a href={SITE_WEB_PATH}>diseño web a medida</a>{' '}
+        En un proyecto típico de <a href={withSlash(SITE_WEB_PATH)}>diseño web a medida</a>{' '}
         entra esto:
       </p>
       <BlogFigure
@@ -150,7 +151,7 @@ const cuantoCuesta: BlogPost = {
         <li>Redactar todos los textos desde cero, si no hay nada.</li>
         <li>Fotografía o vídeo de producción.</li>
         <li>
-          Una <a href={SITE_SHOP_PATH}>tienda online</a>: catálogo, pagos y
+          Una <a href={withSlash(SITE_SHOP_PATH)}>tienda online</a>: catálogo, pagos y
           envíos es un ecommerce, no una web corporativa.
         </li>
         <li>
@@ -256,7 +257,7 @@ const erroresContratarWeb: BlogPost = {
       <p>
         <strong>Cómo evitarlo:</strong> compara qué incluye cada propuesta, no
         solo la cifra final. Si quieres una referencia de precios reales, lee{' '}
-        <a href='/blog/cuanto-cuesta-una-pagina-web-profesional'>
+        <a href='/blog/cuanto-cuesta-una-pagina-web-profesional/'>
           cuánto cuesta una página web profesional
         </a>
         .
@@ -321,7 +322,7 @@ const erroresContratarWeb: BlogPost = {
       <p>
         <strong>Cómo evitarlo:</strong> pregunta qué SEO incluye la web y qué
         queda fuera. Si dependes de clientes de tu zona, el{' '}
-        <a href='/servicios/seo'>SEO local</a> y la ficha de Google suelen ser
+        <a href='/servicios/seo/'>SEO local</a> y la ficha de Google suelen ser
         lo primero que hay que trabajar.
       </p>
 
@@ -367,7 +368,7 @@ const erroresContratarWeb: BlogPost = {
         <strong>Cómo evitarlo:</strong> pregunta quién se encarga de la web
         después del lanzamiento, cuánto cuesta y qué incluye. Si prefieres
         olvidarte, un servicio de{' '}
-        <a href={SITE_MAINTENANCE_PATH}>mantenimiento web</a> lo resuelve.
+        <a href={withSlash(SITE_MAINTENANCE_PATH)}>mantenimiento web</a> lo resuelve.
       </p>
 
       <h2>9. Olvidar lo legal: cookies y privacidad</h2>
@@ -391,7 +392,7 @@ const erroresContratarWeb: BlogPost = {
       <p>
         <strong>Cómo evitarlo:</strong> pide webs reales en las que puedas
         entrar y lee sus reseñas en Google. Puedes ver cómo lo hacemos nosotros
-        en nuestros <a href='/casos-de-exito'>casos de éxito</a>.
+        en nuestros <a href='/casos-de-exito/'>casos de éxito</a>.
       </p>
 
       <BlogFigure
@@ -414,10 +415,10 @@ const erroresContratarWeb: BlogPost = {
       </ul>
       <p>
         Si estás pensando en una web nueva o en rehacer la tuya, en{' '}
-        <a href={SITE_WEB_PATH}>diseño web</a> te contamos cómo trabajamos, y
-        si vendes online, mira <a href={SITE_SHOP_PATH}>tiendas online</a>.
+        <a href={withSlash(SITE_WEB_PATH)}>diseño web</a> te contamos cómo trabajamos, y
+        si vendes online, mira <a href={withSlash(SITE_SHOP_PATH)}>tiendas online</a>.
         Y si quieres que revisemos tu web antes de decidir nada,{' '}
-        <a href={CONTACT_PATH}>escríbenos</a>: es gratis.
+        <a href={withSlash(CONTACT_PATH)}>escríbenos</a>: es gratis.
       </p>
     </>
   ),
@@ -565,7 +566,7 @@ const mereceLaPena: BlogPost = {
         Si algo falla, nos llamas y te lo coge una persona que conoce tu web.
         Tienes tres meses de garantía y, si luego quieres olvidarte del tema,
         también hacemos{' '}
-        <a href={SITE_MAINTENANCE_PATH}>mantenimiento web</a>.
+        <a href={withSlash(SITE_MAINTENANCE_PATH)}>mantenimiento web</a>.
       </p>
 
       <h2>Entonces, ¿tenía que bajar el precio?</h2>
@@ -605,7 +606,7 @@ const mereceLaPena: BlogPost = {
       <p>
         El ahorro sale de programar más rápido. El rato de entender tu negocio
         sigue siendo el mismo, porque ahí no queremos recortar. Si necesitas más
-        páginas o reservas, en <a href={SITE_WEB_PATH}>diseño web</a> están
+        páginas o reservas, en <a href={withSlash(SITE_WEB_PATH)}>diseño web</a> están
         todos los precios. También hemos explicado{' '}
         <a href='/blog/cuanto-cuesta-una-pagina-web-profesional/'>
           qué entra y qué no en el precio de una web
@@ -622,7 +623,7 @@ const mereceLaPena: BlogPost = {
       </p>
       <p>
         ¿No sabes en qué caso estás?{' '}
-        <a href={CONTACT_PATH}>Cuéntanos qué haces</a> y te decimos si necesitas
+        <a href={withSlash(CONTACT_PATH)}>Cuéntanos qué haces</a> y te decimos si necesitas
         una web, cuál y por cuánto. Si creemos que no te hace falta, también te
         lo diremos.
       </p>

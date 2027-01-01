@@ -1,4 +1,6 @@
 export const CONSENT_KEY = '36web_measurement_consent_v1';
+/** Evento que abre el aviso de cookies desde cualquier página (enlace del pie). */
+export const OPEN_CONSENT_EVENT = '36web:open-consent';
 export type MeasurementConsent = { analytics: boolean; advertising: boolean; updatedAt: number };
 let current: MeasurementConsent | null | undefined;
 export function getMeasurementConsent(): MeasurementConsent | null {

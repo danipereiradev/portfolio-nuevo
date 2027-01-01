@@ -14,6 +14,22 @@ const ALIAS_HOSTS = new Set([
   'www.pereiraweb.es',
 ]);
 
+// Direcciones antiguas con ñ. Llegan codificadas (%C3%B1) y las reglas de
+// _redirects no las reconocen, así que se resuelven aquí.
+const RUTAS_CON_ENIE: Record<string, string> = {
+  '/diseño-web': '/diseno-web/',
+  '/landing-diseño-web': '/diseno-web/',
+};
+
+export const destinoConEnie = (pathname: string): string | undefined => {
+  try {
+    const ruta = decodeURIComponent(pathname).normalize('NFC').replace(/\/+$/, '');
+    return RUTAS_CON_ENIE[ruta];
+  } catch {
+    return undefined;
+  }
+};
+
 export default async (
   request: Request,
   context: { next: () => Promise<Response> },
@@ -24,6 +40,16 @@ export default async (
 
   const url = new URL(request.url);
   const { pathname } = url;
+
+  const destino = destinoConEnie(pathname);
+  if (destino) {
+    if (ALIAS_HOSTS.has(url.hostname)) url.hostname = CANONICAL_HOST;
+    url.pathname = destino;
+    return new Response(null, {
+      status: 301,
+      headers: { Location: url.toString() },
+    });
+  }
 
   const needsSlash =
     pathname !== '/' &&
