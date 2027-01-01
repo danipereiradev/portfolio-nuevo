@@ -6,17 +6,23 @@ import GoogleBadge from './GoogleBadge';
 import { SERVICES_PATH, type Service } from './services';
 import { usePrefs } from './prefs';
 import { useServices } from './i18n/content';
+import PricingSection from './PricingSection';
+import { PRICING } from './pricing';
 import { CloseBand, PageTop, ReviewCta } from './PageShell';
 
 function ServiceRows({ items, as }: { items: Service[]; as: 'p' | 'h3' }) {
   const Name = as;
+  const { t } = usePrefs();
   return (
     <ul className='hm-names'>
       {items.map((s) => (
         <li key={s.slug}>
           <a href={withSlash(s.href)}>
             <Name className='hm-name'>{s.name}</Name>
-            <p>{s.short}</p>
+            <div>
+              <p>{s.short}</p>
+              {PRICING[s.slug] ? <p className='hm-from'>{t(...PRICING[s.slug].from)}</p> : null}
+            </div>
           </a>
         </li>
       ))}
@@ -75,9 +81,15 @@ export default function ServicePageV2({ slug: slugProp }: { slug?: string }) {
         slogan={seoTitle ? p.title.join(' ') : undefined}
       >
         <p className='hm-lead'>{p.intro}</p>
+        {PRICING[s.slug] ? (
+          <p className='hm-top-price'>
+            <strong>{t(...PRICING[s.slug].from)}</strong>
+            {PRICING[s.slug].rows.some((r) => r.price[0].includes('€')) ? <span>+ {t('IVA', 'VAT')}</span> : null}
+          </p>
+        ) : null}
         <ReviewCta>
-          <a href='#incluye' className='hm-link'>
-            {t('Qué incluye', 'What’s included')}
+          <a href='#precios' className='hm-link'>
+            {t('Ver precios', 'See prices')}
           </a>
         </ReviewCta>
         <GoogleBadge />
@@ -115,8 +127,10 @@ export default function ServicePageV2({ slug: slugProp }: { slug?: string }) {
         </div>
       </section>
 
+      <PricingSection slug={s.slug} />
+
       {p.local && lang === 'es' ? (
-        <section className='hm-section'>
+        <section className='hm-section hm-forwho'>
           <div className='hm-wrap hm-split'>
             <div>
               <p className='hm-label'>{p.local.eyebrow}</p>
@@ -131,7 +145,7 @@ export default function ServicePageV2({ slug: slugProp }: { slug?: string }) {
         </section>
       ) : null}
 
-      <section className={p.local && lang === 'es' ? 'hm-section hm-forwho' : 'hm-section'}>
+      <section className='hm-section hm-forwho'>
         <div className='hm-wrap hm-split'>
           <p className='hm-title'>{t('Para quién es', 'Who it’s for')}</p>
           <ul className='hm-lines'>

@@ -66,6 +66,7 @@ type HomeContent = {
     videoRole: string;
   };
   trust: { h2: string; items: Item[] };
+  team: { h2: string; intro: string; cta: string };
   faq: {
     h2: string;
     intro: string;
@@ -218,13 +219,19 @@ export const HOME: Record<Lang, HomeContent> = {
         },
       ],
     },
+    team: {
+      h2: 'Personas con nombre y cara',
+      intro:
+        'Tu web la hacemos nosotros y respondemos nosotros. Usamos IA para ir más rápido; lo que se publica lo decidimos y lo revisamos las personas que ves aquí.',
+      cta: 'Quiénes somos',
+    },
     faq: {
       h2: 'Precio, plazos y otras dudas',
       intro: 'Y si tu duda no está aquí, llámanos.',
       items: [
         {
           q: '¿Cuánto cuesta una web?',
-          a: 'Una web profesional suele ir de 590 € a 3.000 € + IVA, según lo que necesite tu negocio. Antes de empezar te damos el precio por escrito.',
+          a: 'Una web de una página cuesta 390 € y las de hasta 10 páginas van de 690 € a 1.390 €. Con funciones a medida, desde 2.190 €. Siempre + IVA. Antes de empezar te damos el precio por escrito.',
           link: { href: PRICE_POST_PATH, label: 'Qué entra en cada precio' },
         },
         {
@@ -396,13 +403,19 @@ export const HOME: Record<Lang, HomeContent> = {
         },
       ],
     },
+    team: {
+      h2: 'People with names and faces',
+      intro:
+        'We build your website and we stand behind it. We use AI to work faster; what goes live is decided and reviewed by the people you see here.',
+      cta: 'About us',
+    },
     faq: {
       h2: 'Price, timing and other questions',
       intro: 'If your question isn’t here, call us.',
       items: [
         {
           q: 'How much does a website cost?',
-          a: 'A professional website usually costs between €590 and €3,000 + VAT, depending on what your business needs. You get the price in writing before we start.',
+          a: 'A one-page website costs €390 and sites of up to 10 pages range from €690 to €1,390. With custom features, from €2,190. VAT not included. You get the price in writing before we start.',
           link: {
             href: PRICE_POST_PATH,
             label: 'What each price includes (in Spanish)',

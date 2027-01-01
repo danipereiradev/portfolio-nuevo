@@ -1,6 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { usePageMeta } from '../hooks/usePageMeta';
 import {
+  ABOUT_PATH,
   CONTACT_PATH,
   PHONE_DISPLAY,
   TRANQUILIDAD_DIGITAL_PATH,
@@ -10,6 +11,8 @@ import { SERVICES_PATH } from '../redesign/services';
 import { CASES_PATH, type CaseItem } from '../redesign/cases';
 import { usePrefs } from '../redesign/prefs';
 import { useCases, useServices } from '../redesign/i18n/content';
+import { PRICING } from '../redesign/pricing';
+import TeamGrid from '../redesign/TeamGrid';
 import GoogleBadge from '../redesign/GoogleBadge';
 import { photoSrcSet } from '../utils/srcset';
 import CallbackForm from './CallbackForm';
@@ -79,7 +82,7 @@ function CasePanel({ c, children }: { c: CaseItem; children?: ReactNode }) {
 
 export default function HomePage() {
   usePageMeta('/');
-  const { lang } = usePrefs();
+  const { t, lang } = usePrefs();
   const { services } = useServices();
   const cases = useCases();
   const c = HOME[lang];
@@ -146,6 +149,9 @@ export default function HomePage() {
                   <div>
                     <h3>{s.name}</h3>
                     <p>{s.short}</p>
+                    {PRICING[s.slug] ? (
+                      <p className='hm-from'>{t(...PRICING[s.slug].from)}</p>
+                    ) : null}
                   </div>
                 </a>
               </li>
@@ -299,7 +305,22 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className='hm-section hm-stone'>
+      <section id='equipo' className='hm-section hm-stone'>
+        <div className='hm-wrap'>
+          <div className='hm-head'>
+            <h2>{c.team.h2}</h2>
+            <div>
+              <p>{c.team.intro}</p>
+              <a href={withSlash(ABOUT_PATH)} className='hm-link'>
+                {c.team.cta}
+              </a>
+            </div>
+          </div>
+          <TeamGrid />
+        </div>
+      </section>
+
+      <section className='hm-section'>
         <div className='hm-wrap hm-faq'>
           <div>
             <h2>{c.faq.h2}</h2>
@@ -324,7 +345,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className='hm-section hm-close'>
+      <section className='hm-section hm-stone hm-close'>
         <div className='hm-wrap'>
           <h2>{c.close.h2}</h2>
           <div>

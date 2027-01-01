@@ -11,7 +11,7 @@ const cuantoCuesta: BlogPost = {
   slug: 'cuanto-cuesta-una-pagina-web-profesional',
   title: 'Cuánto cuesta una página web profesional en 2026',
   description:
-    'En 2026 una página web profesional en España suele ir de 590 € a 3.000 € + IVA, según alcance. Qué entra en el precio, qué no, y cómo pedimos presupuesto en 36web.',
+    'En 36web una página web profesional cuesta desde 390 € + IVA y las webs con funciones a medida, desde 2.190 €. Qué entra en el precio, qué no y cómo presupuestamos.',
   date: '2026-08-21',
   author: 'Equipo 36web',
   readingMinutes: 6,
@@ -21,8 +21,9 @@ const cuantoCuesta: BlogPost = {
   content: (
     <>
       <p>
-        Una página web profesional en España en 2026 suele costar entre{' '}
-        <strong>590 € y 3.000 € + IVA</strong>. El número concreto depende de
+        En 36web, una página web profesional cuesta{' '}
+        <strong>desde 390 € + IVA</strong>, y una con funciones a medida, desde
+        2.190 € + IVA. El número concreto depende de
         cuántas páginas hace falta, si hay que migrar una web antigua, los
         idiomas y lo que tenga que hacer el sitio: que te escriban, que reserven
         o que informen.
@@ -70,7 +71,7 @@ const cuantoCuesta: BlogPost = {
 
       <h2>Orientación de precios (2026)</h2>
       <p>
-        Rangos de una web a medida, no de una plantilla de 79 €. El IVA va
+        Precios de una web a medida, no de una plantilla de 79 €. El IVA va
         aparte. El precio cerrado va en la propuesta, por escrito.
       </p>
       <div className='overflow-hidden rounded-lg border-2 border-ink-dark'>
@@ -83,27 +84,35 @@ const cuantoCuesta: BlogPost = {
           </thead>
           <tbody>
             <tr>
-              <td>Web sencilla (home, servicios, contacto)</td>
-              <td>590 € – 900 € + IVA</td>
+              <td>Una página (1 día de trabajo)</td>
+              <td>390 € + IVA</td>
             </tr>
             <tr>
-              <td>Web de empresa o autónomo con más páginas</td>
-              <td>900 € – 2.000 € + IVA</td>
+              <td>Hasta 5 páginas, con tus textos y fotos (2 días)</td>
+              <td>690 € + IVA</td>
             </tr>
             <tr>
-              <td>Web a medida más compleja</td>
-              <td>2.000 € – 3.000 € + IVA, o más</td>
+              <td>Hasta 5 páginas, con textos y SEO local (3 días)</td>
+              <td>950 € + IVA</td>
+            </tr>
+            <tr>
+              <td>De 6 a 10 páginas (4 días)</td>
+              <td>1.390 € + IVA</td>
+            </tr>
+            <tr>
+              <td>Web con funciones a medida (desde 7 días)</td>
+              <td>Desde 2.190 € + IVA</td>
             </tr>
             <tr>
               <td>Tienda online / ecommerce</td>
-              <td>Otro proyecto. Se presupuesta aparte.</td>
+              <td>Desde 1.690 € + IVA</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p>
-        Muchas de las páginas web que montamos caen en esa horquilla de 590 € a
-        3.000 €. Si el caso se sale, te lo decimos antes de empezar, no a mitad
+        Programamos con ayuda de IA y ese ahorro de horas ya está en el precio.
+        Si tu caso se sale de estas opciones, te lo decimos antes de empezar, no a mitad
         de obra.
       </p>
 

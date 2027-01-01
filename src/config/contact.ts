@@ -164,8 +164,9 @@ export const SITE_APPS_LABEL = 'Aplicaciones';
 export const SITE_MAINTENANCE_PATH = '/mantenimiento-web';
 export const SITE_MAINTENANCE_LABEL = 'Mantenimiento Web';
 
-export const ABOUT_PATH = '/sobre-36web';
-export const ABOUT_LABEL = '36WEB';
+/** Quién hay detrás. /sobre-36web y las URLs antiguas redirigen aquí. */
+export const ABOUT_PATH = '/quienes-somos';
+export const ABOUT_LABEL = 'Quiénes somos';
 
 export const CONTACT_PATH = '/contacto';
 export const CONTACT_LABEL = 'Contacto';

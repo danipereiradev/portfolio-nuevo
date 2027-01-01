@@ -3,6 +3,7 @@ import { useServices } from '../redesign/i18n/content';
 import { CASES_PATH } from '../redesign/cases';
 import { BLOG_PATH } from '../blog/posts';
 import {
+  ABOUT_PATH,
   CONTACT_EMAIL,
   CONTACT_PATH,
   INSTAGRAM_URL,
@@ -15,6 +16,7 @@ import { PhoneLink, WhatsAppLink } from './PhoneLink';
 import { HOME } from './content';
 
 const COMPANY = [
+  { href: ABOUT_PATH, label: ['Quiénes somos', 'About us'] },
   { href: CASES_PATH, label: ['Casos de éxito', 'Case studies'] },
   { href: PORTFOLIO_PATH, label: ['Portfolio', 'Portfolio'] },
   { href: BLOG_PATH, label: ['36Blog', '36Blog'] },

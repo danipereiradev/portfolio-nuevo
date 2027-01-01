@@ -20,6 +20,8 @@ Web de 36web (https://36web.es): React, Vite y Tailwind, publicada en Netlify. E
 |---|---|
 | Home | `src/home/content.ts` (español e inglés) |
 | Servicios | `src/redesign/services.ts` |
+| Precios | `src/redesign/pricing.ts` |
+| Equipo y Quiénes somos | `src/redesign/team.ts` y `src/redesign/AboutV2.tsx` |
 | Casos de éxito | `src/redesign/cases.ts` |
 | Portfolio | `src/data/portfolioPage.ts` |
 | Contacto | `src/redesign/ContactV2.tsx` |
