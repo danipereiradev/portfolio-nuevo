@@ -113,5 +113,10 @@
     "title": "10 errores al contratar una página web | 36web",
     "description": "Dominio a nombre de otro, presupuestos sin detalle, webs que no se ven en el móvil… Los 10 errores al contratar una página web y cómo evitarlos.",
     "ogType": "article"
+  },
+  "/blog/merece-la-pena-pagar-por-una-web": {
+    "title": "¿Merece la pena pagar por una web en 2027? | 36web",
+    "description": "Cuánto se tarda en hacer una web, qué hace la IA y qué no, y por qué el precio tenía que bajar. Con precios reales y sin plantillas.",
+    "ogType": "article"
   }
 }
