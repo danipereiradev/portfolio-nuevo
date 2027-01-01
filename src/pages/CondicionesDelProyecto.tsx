@@ -123,9 +123,9 @@ const CondicionesDelProyecto = () => {
                 'Habitualmente: 50 % al empezar y 50 % antes de publicar. También se puede acordar otro fraccionamiento o pago único.',
                 'Si llega el plazo estimado de la propuesta y aún no nos has enviado textos, fotos o accesos, el 50 % restante se cobra igual, aunque no se haya publicado. Cuando nos lleguen, estimamos una fecha nueva de entrega.',
                 'Las rondas de cambios son las de la propuesta. Sirven para afinar lo acordado, no para añadir páginas o funciones nuevas.',
-                'Si los textos y las fotos los pones tú, la web se publica el mismo día en que los tenemos. Cuenta desde el arranque pagado.',
+                'Entregamos la web en un máximo de 72 horas, contadas de lunes a viernes, desde que está hecho el primer pago y tenemos todo lo necesario: textos, fotos y accesos. Las webs con funciones a medida llevan su plazo en la propuesta.',
                 'El dominio es tuyo. Hosting para arrancar, confirmado en la propuesta.',
-                'Tras el pago íntegro adquieres los derechos de uso. El mantenimiento mensual es opcional.',
+                'Tras el pago íntegro, la web es tuya al 100 %, también el código hecho para ti. El mantenimiento mensual es opcional.',
               ]}
             />
 
@@ -215,7 +215,7 @@ const CondicionesDelProyecto = () => {
           <ConditionList
             items={[
               'En un proyecto web o tienda, publicamos cuando validas la última revisión incluida y está el pago final.',
-              'Con el pago íntegro adquieres los derechos de uso. El código y las metodologías de 36web siguen siendo de 36web, según los términos de contratación.',
+              'Con el pago íntegro, el proyecto es tuyo al 100 %: diseño, textos y código hechos para ti. El software de terceros mantiene su propia licencia.',
               'Por defecto podemos mostrar el proyecto en el portfolio. Si necesitas confidencialidad, dilo antes de empezar.',
               'En proyectos web y tiendas entregados, 3 meses de garantía: corregimos gratis errores de programación de lo entregado. No incluye rediseños ni funciones nuevas.',
               'En mantenimiento y bonos, el trabajo se hace sobre las horas o el plan contratado. No sustituyen la garantía de un proyecto nuevo.',

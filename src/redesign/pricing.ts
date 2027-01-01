@@ -60,8 +60,8 @@ export const PRICING: Record<string, Pricing> = {
       },
     ],
     note: [
-      'Precios sin IVA. Son días de trabajo nuestro. Si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos. El precio va cerrado y por escrito antes de empezar.',
-      'Prices exclude VAT. These are our working days. If you provide the copy and photos, your website goes live the same day we have them. The price is fixed and in writing before we start.',
+      'Precios sin IVA. Son días de trabajo nuestro. Si nos das todo lo necesario (textos, fotos y accesos), la entregamos en un máximo de 72 horas entre semana. Las webs con funciones a medida llevan su plazo en la propuesta. El precio va cerrado y por escrito antes de empezar.',
+      'Prices exclude VAT. These are our working days. Once we have everything we need (copy, photos and access), we deliver it within 72 hours, Monday to Friday. Websites with custom features have their own timeline in the proposal. The price is fixed and in writing before we start.',
     ],
   },
   ecommerce: {

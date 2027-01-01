@@ -530,7 +530,7 @@ Mensaje: ${formData.mensaje.trim() || '—'}
           <label htmlFor='talent-consent' className='text-sm md:text-base'>
             He leído y acepto la{' '}
             <a
-              href='/politica-de-privacidad'
+              href='/politica-de-privacidad/'
               target='_blank'
               rel='noopener noreferrer'
               className='font-bold text-link underline'

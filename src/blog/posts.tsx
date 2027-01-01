@@ -3,6 +3,7 @@ import {
   SITE_MAINTENANCE_PATH,
   SITE_SHOP_PATH,
   SITE_WEB_PATH,
+  withSlash,
 } from '../config/contact';
 import { BlogFigure } from '../components/BlogArticle';
 import type { BlogPost } from './types';
@@ -118,7 +119,7 @@ const cuantoCuesta: BlogPost = {
 
       <h2>Qué incluye el precio de un diseño web</h2>
       <p>
-        En un proyecto típico de <a href={SITE_WEB_PATH}>diseño web a medida</a>{' '}
+        En un proyecto típico de <a href={withSlash(SITE_WEB_PATH)}>diseño web a medida</a>{' '}
         entra esto:
       </p>
       <BlogFigure
@@ -150,7 +151,7 @@ const cuantoCuesta: BlogPost = {
         <li>Redactar todos los textos desde cero, si no hay nada.</li>
         <li>Fotografía o vídeo de producción.</li>
         <li>
-          Una <a href={SITE_SHOP_PATH}>tienda online</a>: catálogo, pagos y
+          Una <a href={withSlash(SITE_SHOP_PATH)}>tienda online</a>: catálogo, pagos y
           envíos es un ecommerce, no una web corporativa.
         </li>
         <li>
@@ -185,9 +186,10 @@ const cuantoCuesta: BlogPost = {
         Si no encaja, lo dices y no pasa nada.
       </p>
       <p>
-        El plazo va por escrito. Si los textos y las fotos los pones tú, la web se
-        publica el mismo día en que los tenemos. Cuenta desde el arranque pagado,
-        no desde el primer mensaje.
+        El plazo va por escrito. Si nos das todo lo necesario (textos, fotos y
+        accesos), entregamos la web en un máximo de 72 horas entre semana. Cuenta
+        desde el arranque pagado, no desde el primer mensaje. Con funciones a
+        medida, el plazo depende del proyecto.
       </p>
 
       <h2>¿Cuánto cuesta una página web en Madrid en 2026?</h2>
@@ -227,7 +229,7 @@ const erroresContratarWeb: BlogPost = {
     },
     {
       q: '¿Cuánto tarda en hacerse una página web profesional?',
-      a: 'En 36web, si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos. Lo que más retrasa un proyecto es no tener el contenido preparado.',
+      a: 'En 36web, si nos das todo lo necesario (textos, fotos y accesos), la entregamos en un máximo de 72 horas entre semana. Lo que más retrasa un proyecto es no tener el contenido preparado.',
     },
   ],
   content: (
@@ -256,7 +258,7 @@ const erroresContratarWeb: BlogPost = {
       <p>
         <strong>Cómo evitarlo:</strong> compara qué incluye cada propuesta, no
         solo la cifra final. Si quieres una referencia de precios reales, lee{' '}
-        <a href='/blog/cuanto-cuesta-una-pagina-web-profesional'>
+        <a href='/blog/cuanto-cuesta-una-pagina-web-profesional/'>
           cuánto cuesta una página web profesional
         </a>
         .
@@ -321,7 +323,7 @@ const erroresContratarWeb: BlogPost = {
       <p>
         <strong>Cómo evitarlo:</strong> pregunta qué SEO incluye la web y qué
         queda fuera. Si dependes de clientes de tu zona, el{' '}
-        <a href='/servicios/seo'>SEO local</a> y la ficha de Google suelen ser
+        <a href='/servicios/seo/'>SEO local</a> y la ficha de Google suelen ser
         lo primero que hay que trabajar.
       </p>
 
@@ -367,7 +369,7 @@ const erroresContratarWeb: BlogPost = {
         <strong>Cómo evitarlo:</strong> pregunta quién se encarga de la web
         después del lanzamiento, cuánto cuesta y qué incluye. Si prefieres
         olvidarte, un servicio de{' '}
-        <a href={SITE_MAINTENANCE_PATH}>mantenimiento web</a> lo resuelve.
+        <a href={withSlash(SITE_MAINTENANCE_PATH)}>mantenimiento web</a> lo resuelve.
       </p>
 
       <h2>9. Olvidar lo legal: cookies y privacidad</h2>
@@ -391,7 +393,7 @@ const erroresContratarWeb: BlogPost = {
       <p>
         <strong>Cómo evitarlo:</strong> pide webs reales en las que puedas
         entrar y lee sus reseñas en Google. Puedes ver cómo lo hacemos nosotros
-        en nuestros <a href='/casos-de-exito'>casos de éxito</a>.
+        en nuestros <a href='/casos-de-exito/'>casos de éxito</a>.
       </p>
 
       <BlogFigure
@@ -414,10 +416,10 @@ const erroresContratarWeb: BlogPost = {
       </ul>
       <p>
         Si estás pensando en una web nueva o en rehacer la tuya, en{' '}
-        <a href={SITE_WEB_PATH}>diseño web</a> te contamos cómo trabajamos, y
-        si vendes online, mira <a href={SITE_SHOP_PATH}>tiendas online</a>.
+        <a href={withSlash(SITE_WEB_PATH)}>diseño web</a> te contamos cómo trabajamos, y
+        si vendes online, mira <a href={withSlash(SITE_SHOP_PATH)}>tiendas online</a>.
         Y si quieres que revisemos tu web antes de decidir nada,{' '}
-        <a href={CONTACT_PATH}>escríbenos</a>: es gratis.
+        <a href={withSlash(CONTACT_PATH)}>escríbenos</a>: es gratis.
       </p>
     </>
   ),
@@ -442,7 +444,7 @@ const mereceLaPena: BlogPost = {
     },
     {
       q: '¿Cuánto se tarda en hacer una página web?',
-      a: 'Una web de una página nos lleva un día de trabajo y una de cuatro o cinco, dos o tres. Si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos.',
+      a: 'Una web de una página nos lleva un día de trabajo y una de cuatro o cinco, dos o tres. Si nos das todo lo necesario (textos, fotos y accesos), la entregamos en un máximo de 72 horas entre semana.',
     },
     {
       q: '¿Puedo hacer mi web gratis con IA?',
@@ -473,8 +475,8 @@ const mereceLaPena: BlogPost = {
         preparamos el SEO de tu zona.
       </p>
       <p>
-        Si los textos y las fotos los pones tú, publicamos la web{' '}
-        <strong>el mismo día en que los tenemos</strong>. Lo que suele alargar
+        Si nos das todo lo necesario (textos, fotos y accesos), entregamos la web
+        en <strong>un máximo de 72 horas entre semana</strong>. Lo que suele alargar
         el calendario está antes, y eso no lo acelera ninguna IA: encontrar
         fotos decentes del local, decidir si quieres enseñar los precios o que
         tu socio saque un rato para mirarla.
@@ -565,7 +567,7 @@ const mereceLaPena: BlogPost = {
         Si algo falla, nos llamas y te lo coge una persona que conoce tu web.
         Tienes tres meses de garantía y, si luego quieres olvidarte del tema,
         también hacemos{' '}
-        <a href={SITE_MAINTENANCE_PATH}>mantenimiento web</a>.
+        <a href={withSlash(SITE_MAINTENANCE_PATH)}>mantenimiento web</a>.
       </p>
 
       <h2>Entonces, ¿tenía que bajar el precio?</h2>
@@ -605,7 +607,7 @@ const mereceLaPena: BlogPost = {
       <p>
         El ahorro sale de programar más rápido. El rato de entender tu negocio
         sigue siendo el mismo, porque ahí no queremos recortar. Si necesitas más
-        páginas o reservas, en <a href={SITE_WEB_PATH}>diseño web</a> están
+        páginas o reservas, en <a href={withSlash(SITE_WEB_PATH)}>diseño web</a> están
         todos los precios. También hemos explicado{' '}
         <a href='/blog/cuanto-cuesta-una-pagina-web-profesional/'>
           qué entra y qué no en el precio de una web
@@ -622,7 +624,7 @@ const mereceLaPena: BlogPost = {
       </p>
       <p>
         ¿No sabes en qué caso estás?{' '}
-        <a href={CONTACT_PATH}>Cuéntanos qué haces</a> y te decimos si necesitas
+        <a href={withSlash(CONTACT_PATH)}>Cuéntanos qué haces</a> y te decimos si necesitas
         una web, cuál y por cuánto. Si creemos que no te hace falta, también te
         lo diremos.
       </p>

@@ -18,7 +18,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
             <div className='prose max-w-none'>
               <p className='text-gray-600 mb-6'>
                 <strong>Última actualización:</strong>{' '}
-                31 de diciembre de 2026
+                1 de enero de 2027
               </p>
 
               <section className='mb-8'>
@@ -65,6 +65,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                     <strong>Datos del proyecto:</strong> Tipo de proyecto,
                     presupuesto, plazos, descripción
                   </li>
+                  <li><strong>Candidaturas:</strong> Nombre, email, teléfono, ciudad, especialidad, experiencia, disponibilidad, portfolio y currículum, si nos los envías desde Trabaja con nosotros</li>
                   <li>
                     <strong>Datos técnicos:</strong> Dirección IP, navegador,
                     dispositivo utilizado
@@ -98,23 +99,15 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                 <h2 className='text-2xl font-bold text-gray-900 mb-4'>
                   4. Base Legal
                 </h2>
-                <p className='mb-4'>El tratamiento de tus datos se basa en:</p>
+                <p className='mb-4'>
+                  El tratamiento de tus datos se basa en:
+                </p>
                 <ul className='list-disc pl-6 space-y-2'>
-                  <li>
-                    <strong>Consentimiento:</strong> Para comunicaciones
-                    comerciales
-                  </li>
-                  <li>
-                    <strong>Ejecución contractual:</strong> Para prestación de
-                    servicios
-                  </li>
-                  <li>
-                    <strong>Interés legítimo:</strong> Para mejora de servicios
-                  </li>
-                  <li>
-                    <strong>Cumplimiento legal:</strong> Para obligaciones
-                    fiscales y contables
-                  </li>
+                  <li><strong>Medidas previas a un contrato:</strong> Responder a tu consulta o preparar un presupuesto que nos pides</li>
+                  <li><strong>Ejecución del contrato:</strong> Prestarte el servicio</li>
+                  <li><strong>Consentimiento:</strong> Valorar tu candidatura, medir visitas y campañas, y enviarte comunicaciones comerciales. Puedes retirarlo cuando quieras</li>
+                  <li><strong>Obligación legal:</strong> Facturar y llevar la contabilidad</li>
+                  <li><strong>Interés legítimo:</strong> Proteger la web frente a abusos</li>
                 </ul>
               </section>
 
@@ -122,26 +115,41 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                 <h2 className='text-2xl font-bold text-gray-900 mb-4'>
                   5. Conservación de Datos
                 </h2>
-                <p>Conservaré tus datos durante:</p>
-                <ul className='list-disc pl-6 space-y-2 mt-4'>
-                  <li>
-                    <strong>Datos de contacto:</strong> Hasta que solicites su
-                    eliminación
-                  </li>
-                  <li>
-                    <strong>Datos contractuales:</strong> Durante la relación
-                    comercial + 6 años
-                  </li>
-                  <li>
-                    <strong>Datos fiscales:</strong> 4 años según normativa
-                    fiscal
-                  </li>
+                <p className='mb-4'>
+                  Conservamos tus datos durante:
+                </p>
+                <ul className='list-disc pl-6 space-y-2'>
+                  <li><strong>Consultas que no acaban en proyecto:</strong> 12 meses desde el último contacto</li>
+                  <li><strong>Candidaturas:</strong> 12 meses</li>
+                  <li><strong>Clientes:</strong> Mientras dure la relación y, después, 6 años por las obligaciones contables y mercantiles</li>
                 </ul>
               </section>
 
               <section className='mb-8'>
                 <h2 className='text-2xl font-bold text-gray-900 mb-4'>
-                  6. Tus Derechos
+                  6. Quién recibe tus datos
+                </h2>
+                <p className='mb-4'>
+                  No vendemos tus datos. Para trabajar usamos proveedores que los tratan por nuestra cuenta:
+                </p>
+                <ul className='list-disc pl-6 space-y-2'>
+                  <li><strong>Formspree:</strong> Recibe los formularios de la web y nos los envía por correo</li>
+                  <li><strong>Hostinger y Google (Gmail):</strong> Correo electrónico</li>
+                  <li><strong>Netlify:</strong> Alojamiento de la web</li>
+                  <li><strong>Google Analytics y Google Ads:</strong> Medición de visitas y campañas, según lo que elijas en el aviso de cookies</li>
+                  <li><strong>Trustindex:</strong> Muestra nuestras reseñas de Google y puede recibir datos técnicos de tu conexión, como la IP</li>
+                </ul>
+                <p className='mt-4'>
+                  Si nos escribes por WhatsApp, Meta trata los datos según su propia política.
+                </p>
+                <p className='mt-4'>
+                  Algunos proveedores pueden tratar datos fuera del Espacio Económico Europeo. En ese caso, la transferencia se apoya en una decisión de adecuación o en las cláusulas contractuales tipo de la Comisión Europea. Puedes pedirnos más información en hola@36web.es.
+                </p>
+              </section>
+
+              <section className='mb-8'>
+                <h2 className='text-2xl font-bold text-gray-900 mb-4'>
+                  7. Tus Derechos
                 </h2>
                 <p className='mb-4'>Tienes derecho a:</p>
                 <ul className='list-disc pl-6 space-y-2'>
@@ -169,11 +177,24 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                   Para ejercer estos derechos, contacta con nosotros en:
                   hola@36web.es
                 </p>
+                <p className='mt-4'>
+                  Puedes retirar tu consentimiento en cualquier momento. Si crees
+                  que no hemos tratado bien tus datos, puedes reclamar ante la{' '}
+                  <a
+                    href='https://www.aepd.es/'
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    className='font-semibold text-accent underline'
+                  >
+                    Agencia Española de Protección de Datos
+                  </a>
+                  .
+                </p>
               </section>
 
               <section className='mb-8'>
                 <h2 className='text-2xl font-bold text-gray-900 mb-4'>
-                  7. Seguridad
+                  8. Seguridad
                 </h2>
                 <p>
                   Implemento medidas técnicas y organizativas apropiadas para
@@ -270,7 +291,6 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                 <ul className='list-disc pl-6 space-y-2'>
                   <li>Diseño y desarrollo de páginas web</li>
                   <li>Diseño y desarrollo de tiendas online</li>
-                  <li>Web profesional de lanzamiento, cuando la oferta esté activa</li>
                   <li>Mantenimiento web mensual</li>
                   <li>Bonos de horas de soporte técnico</li>
                   <li>Mantenimiento de aplicaciones, previa valoración</li>
@@ -279,11 +299,11 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                   El detalle comercial de cada servicio (forma de pago,
                   revisiones, caducidad de bonos, permanencia) se describe en{' '}
                   <a
-                    href='/condiciones-del-proyecto'
+                    href='/condiciones-del-proyecto/'
                     className='font-semibold text-accent underline'
                   >
                     Condiciones del proyecto
-                  </a>
+                  </a>{' '}
                   y en la propuesta.
                 </p>
               </section>
@@ -357,10 +377,6 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                     envíe el material, se estima una nueva fecha de entrega
                   </li>
                   <li>
-                    Oferta de lanzamiento: reserva y resto antes de publicar,
-                    según la página de la oferta
-                  </li>
-                  <li>
                     Mantenimiento mensual: pago periódico. Los planes públicos
                     no tienen permanencia, salvo que se haya acordado otra cosa
                     por escrito
@@ -380,6 +396,13 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                 <h2 className='text-2xl font-bold text-gray-900 mb-4'>
                   6. Plazos de Entrega
                 </h2>
+                <p className='mb-4'>
+                  Las páginas web se entregan en un máximo de 72 horas, contadas
+                  de lunes a viernes, desde que está hecho el pago inicial y
+                  tenemos todo lo necesario: textos, fotos y accesos. Las webs con
+                  funciones a medida, las tiendas online y las aplicaciones llevan
+                  su plazo en la propuesta.
+                </p>
                 <p>
                   Los plazos se especifican en cada propuesta y cuentan desde el
                   arranque pagado, siempre que el cliente haya entregado los
@@ -397,18 +420,10 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                   7. Propiedad Intelectual
                 </h2>
                 <ul className='list-disc pl-6 space-y-2'>
-                  <li>
-                    El cliente adquiere los derechos de uso del proyecto una vez
-                    abonado íntegramente
-                  </li>
-                  <li>
-                    36web se reserva el derecho a mostrar el proyecto en su
-                    portfolio
-                  </li>
-                  <li>
-                    El código fuente y las metodologías desarrolladas son
-                    propiedad de 36web
-                  </li>
+                  <li>Cuando el proyecto está pagado por completo, es propiedad del cliente al 100 %. 36web le cede en exclusiva todos los derechos de explotación del diseño, los textos y el código hechos para él, sin límite de tiempo ni de territorio</li>
+                  <li>El cliente puede usarlo, modificarlo y encargar cambios a otro profesional</li>
+                  <li>El software, las tipografías y las imágenes de terceros mantienen su propia licencia</li>
+                  <li>36web puede mostrar el proyecto en su portfolio, salvo que el cliente pida lo contrario por escrito</li>
                 </ul>
               </section>
 
@@ -464,7 +479,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
             <div className='prose max-w-none'>
               <p className='text-gray-600 mb-6'>
                 <strong>Última actualización:</strong>{' '}
-                31 de diciembre de 2026
+                1 de enero de 2027
               </p>
 
               <section className='mb-8'>
@@ -481,66 +496,13 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
 
               <section className='mb-8'>
                 <h2 className='text-2xl font-bold text-gray-900 mb-4'>
-                  Tipos de cookies que utilizo
+                  Cookies y almacenamiento que usamos
                 </h2>
-
-                <div className='space-y-6'>
-                  <div className='border-l-4 border-green-500 pl-4'>
-                    <h3 className='text-xl font-semibold text-gray-900 mb-2'>
-                      Cookies Técnicas (Necesarias)
-                    </h3>
-                    <p className='text-gray-600 mb-2'>
-                      Esenciales para el funcionamiento del sitio web.
-                    </p>
-                    <ul className='list-disc pl-6 space-y-1 text-sm'>
-                      <li>Mantener la sesión del usuario</li>
-                      <li>Recordar preferencias de idioma</li>
-                      <li>Seguridad y autenticación</li>
-                    </ul>
-                  </div>
-
-                  <div className='border-l-4 border-accent pl-4'>
-                    <h3 className='text-xl font-semibold text-gray-900 mb-2'>
-                      Cookies Analíticas
-                    </h3>
-                    <p className='text-gray-600 mb-2'>
-                      Nos ayudan a entender cómo los usuarios interactúan con el
-                      sitio.
-                    </p>
-                    <ul className='list-disc pl-6 space-y-1 text-sm'>
-                      <li>Google Analytics (estadísticas de uso)</li>
-                      <li>Páginas más visitadas</li>
-                      <li>Tiempo de permanencia</li>
-                    </ul>
-                  </div>
-
-                  <div className='border-l-4 border-purple-500 pl-4'>
-                    <h3 className='text-xl font-semibold text-gray-900 mb-2'>
-                      Cookies de Funcionalidad
-                    </h3>
-                    <p className='text-gray-600 mb-2'>
-                      Mejoran la experiencia del usuario.
-                    </p>
-                    <ul className='list-disc pl-6 space-y-1 text-sm'>
-                      <li>Recordar formularios completados</li>
-                      <li>Preferencias de visualización</li>
-                      <li>Configuración personalizada</li>
-                    </ul>
-                  </div>
-
-                  <div className='border-l-4 border-ink-dark pl-4'>
-                    <h3 className='text-xl font-semibold text-gray-900 mb-2'>
-                      Cookies de publicidad
-                    </h3>
-                    <p className='text-gray-600 mb-2'>
-                      Solo si las aceptas. Sirven para medir si nuestros anuncios
-                      funcionan, no para mostrarte publicidad personalizada.
-                    </p>
-                    <ul className='list-disc pl-6 space-y-1 text-sm'>
-                      <li>Google Ads (medición de campañas)</li>
-                    </ul>
-                  </div>
-                </div>
+                <ul className='list-disc pl-6 space-y-2'>
+                  <li><strong>Necesarias:</strong> Guardamos en tu navegador tu elección de cookies, el idioma y el tema. No necesitan permiso</li>
+                  <li><strong>Estadísticas, solo si las aceptas:</strong> Google Analytics, con cookies como _ga, para saber qué páginas se visitan</li>
+                  <li><strong>Campañas, solo si las aceptas:</strong> Google Ads, con cookies como _gcl_au, para saber si un anuncio ha traído un contacto. No sirven para mostrarte publicidad personalizada</li>
+                </ul>
               </section>
 
               <section className='mb-8'>
@@ -580,36 +542,23 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                     ⚠️ Importante
                   </h3>
                   <p className='text-sm text-yellow-800'>
-                    Deshabilitar las cookies técnicas puede afectar al
-                    funcionamiento correcto del sitio web.
+                    Si borras los datos del navegador, volveremos a preguntarte por
+                    las cookies.
                   </p>
                 </div>
               </section>
 
               <section className='mb-8'>
                 <h2 className='text-2xl font-bold text-gray-900 mb-4'>
-                  Cookies de terceros
+                  Servicios de terceros
                 </h2>
                 <p className='mb-4'>
-                  Utilizo servicios de terceros que pueden instalar sus propias
-                  cookies:
+                  La web carga servicios de otras empresas, que pueden recibir datos técnicos de tu conexión, como la IP:
                 </p>
                 <ul className='list-disc pl-6 space-y-2'>
-                  <li>
-                    <strong>Google Analytics:</strong> Para análisis de tráfico
-                    web, si aceptas las cookies de estadísticas.
-                  </li>
-                  <li>
-                    <strong>Google Ads:</strong> Para medir el resultado de
-                    nuestras campañas, si aceptas las cookies de publicidad.
-                  </li>
-                  <li>
-                    <strong>Google Fonts:</strong> Para cargar fuentes
-                    tipográficas
-                  </li>
-                  <li>
-                    <strong>Pexels:</strong> Para mostrar imágenes optimizadas
-                  </li>
+                  <li><strong>Google Analytics y Google Ads:</strong> Medición, según tu elección</li>
+                  <li><strong>Trustindex:</strong> Carga nuestras reseñas de Google</li>
+                  <li><strong>Unsplash:</strong> Sirve algunas fotos del blog</li>
                 </ul>
               </section>
 
@@ -620,8 +569,9 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                 <p className='mb-4'>
                   Puedes aceptar, rechazar o elegir las categorías en el aviso
                   de cookies. Navegar o enviar un formulario no implica aceptar
-                  estadísticas ni campañas. Puedes cambiar tu elección desde el
-                  botón Cookies; se recuerda durante 180 días.
+                  estadísticas ni campañas. Puedes cambiar tu elección cuando
+                  quieras desde «Configurar cookies», al pie de cualquier página.
+                  La recordamos durante 180 días.
                 </p>
                 <p>
                   Con tu permiso, Google Ads recibe el email y teléfono del
@@ -787,7 +737,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                   El tratamiento de datos personales se rige por lo dispuesto en
                   nuestra{' '}
                   <a
-                    href='/politica-de-privacidad'
+                    href='/politica-de-privacidad/'
                     className='text-accent hover:underline'
                   >
                     Política de Privacidad

@@ -274,8 +274,8 @@ body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
 .hm-footer { background: var(--hm-ink); color: var(--hm-white); padding-block: clamp(56px, 7vw, 96px) 32px; }
 .hm-footer-top { display: grid; gap: 32px var(--hm-gap); }
 .hm-footer address { display: grid; justify-items: start; font-style: normal; }
-.hm-footer a { padding-block: 4px; display: inline-block; }
-.hm-footer a:hover { color: var(--hm-lime); text-decoration: underline; text-underline-offset: 0.25em; }
+.hm-footer a, .hm-footer-legal button { padding-block: 4px; display: inline-block; }
+.hm-footer a:hover, .hm-footer-legal button:hover { color: var(--hm-lime); text-decoration: underline; text-underline-offset: 0.25em; }
 .hm-footer-phone { font-size: clamp(30.4px, 3.4vw, 46.4px); line-height: 1.1; color: var(--hm-lime); }
 .hm-footer-links { display: grid; gap: 32px var(--hm-gap); margin-top: clamp(48px, 6vw, 80px); }
 .hm-footer-links p + p { margin-top: 12px; }
