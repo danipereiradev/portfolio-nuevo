@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
 import { usePageMeta } from '../hooks/usePageMeta';
 import {
   CONTACT_PATH,
@@ -12,12 +12,15 @@ import { usePrefs } from '../redesign/prefs';
 import { useCases, useServices } from '../redesign/i18n/content';
 import GoogleBadge from '../redesign/GoogleBadge';
 import { photoSrcSet } from '../utils/srcset';
-import { HOME, SEARCH_QUERY } from './content';
+import { HOME } from './content';
 import { getOpenStatus } from './openStatus';
 import { PhoneLink, WhatsAppLink } from './PhoneLink';
 import ReviewVideo from './ReviewVideo';
 
-const SEARCH_URL = `https://www.google.com/search?q=${encodeURIComponent(SEARCH_QUERY)}`;
+const googleSearchUrl = (query: string) =>
+  `https://www.google.com/search?q=${encodeURIComponent(query)}`;
+
+const FontPicker = lazy(() => import('./FontPicker'));
 
 /** El HTML del build lleva el horario; el navegador lo cambia por el estado real. */
 function OpenStatus({ hours }: { hours: string }) {
@@ -81,6 +84,11 @@ export default function HomePage() {
   const { services } = useServices();
   const cases = useCases();
   const c = HOME[lang];
+  // Solo en la vista previa, mientras Dani elige la letra.
+  const [preview, setPreview] = useState(false);
+  useEffect(() => {
+    setPreview(/(^localhost|\.netlify\.app)$/.test(window.location.hostname));
+  }, []);
   const featured = cases.find((item) => item.slug === 'carper-sonido');
   const others = cases.filter((item) => item !== featured).slice(0, 2);
 
@@ -107,11 +115,11 @@ export default function HomePage() {
             // React 18 solo conoce el atributo en minúsculas, y los tipos no.
             {...{ fetchpriority: 'high' }}
             className='hm-hero-photo'
-            src='/img/home/dani-652.webp'
-            srcSet='/img/home/dani-420.webp 420w, /img/home/dani-652.webp 652w'
-            sizes='(max-width: 767px) 210px, 420px'
-            width={652}
-            height={927}
+            src='/img/home/portada-800.webp'
+            srcSet='/img/home/portada-480.webp 480w, /img/home/portada-800.webp 800w, /img/home/portada-1200.webp 1200w'
+            sizes='(max-width: 767px) 100vw, 45vw'
+            width={1200}
+            height={1200}
             alt={c.hero.photoAlt}
           />
         </div>
@@ -131,7 +139,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id='servicios' className='hm-section'>
+      <section id='servicios' className='hm-section hm-stone'>
         <div className='hm-wrap'>
           <div className='hm-head'>
             <h2>{c.services.h2}</h2>
@@ -161,7 +169,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className='hm-section hm-blue'>
+      <section className='hm-section'>
         <div className='hm-wrap'>
           <div className='hm-peace'>
             <div>
@@ -172,7 +180,7 @@ export default function HomePage() {
               <p className='hm-lead'>{c.peace.intro}</p>
               <a
                 href={withSlash(TRANQUILIDAD_DIGITAL_PATH)}
-                className='hm-btn hm-btn-lime'
+                className='hm-btn'
               >
                 {c.peace.cta}
               </a>
@@ -186,7 +194,9 @@ export default function HomePage() {
                   </li>
                 ))}
               </ul>
-              <p className='hm-calls-end'>{c.peace.callsEnd}</p>
+              <p className='hm-calls-end'>
+                <span>{c.peace.callsEnd}</span>
+              </p>
             </div>
           </div>
           <ul className='hm-peace-items'>
@@ -200,7 +210,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className='hm-section'>
+      <section className='hm-section hm-stone'>
         <div className='hm-wrap'>
           <h2>
             {c.method.h2[0]} <br />
@@ -222,7 +232,7 @@ export default function HomePage() {
       </section>
 
       {featured ? (
-        <section id='casos' className='hm-section hm-stone'>
+        <section id='casos' className='hm-section'>
           <div className='hm-wrap'>
             <div className='hm-head'>
               <h2>{c.cases.h2}</h2>
@@ -234,10 +244,20 @@ export default function HomePage() {
               <CasePanel c={featured}>
                 <div className='hm-search'>
                   <p>{c.cases.tryIt}</p>
-                  <a href={SEARCH_URL} target='_blank' rel='nofollow noopener noreferrer'>
-                    <span>{SEARCH_QUERY}</span>
-                    <strong>{c.cases.tryCta}</strong>
-                  </a>
+                  <ul>
+                    {featured.serp?.queries.map((query) => (
+                      <li key={query}>
+                        <a
+                          href={googleSearchUrl(query)}
+                          target='_blank'
+                          rel='nofollow noopener noreferrer'
+                        >
+                          <span>{query}</span>
+                          <strong>{c.cases.tryCta}</strong>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
                   <small>{c.cases.checked}</small>
                 </div>
               </CasePanel>
@@ -249,7 +269,7 @@ export default function HomePage() {
         </section>
       ) : null}
 
-      <section className='hm-section'>
+      <section className='hm-section hm-stone'>
         <div className='hm-wrap hm-stay'>
           <div>
             <h2>{c.stay.h2}</h2>
@@ -272,7 +292,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className='hm-section hm-lime'>
+      <section className='hm-section'>
         <div className='hm-wrap'>
           <h2>{c.trust.h2}</h2>
           <dl className='hm-trust'>
@@ -286,7 +306,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className='hm-section'>
+      <section className='hm-section hm-stone'>
         <div className='hm-wrap hm-faq'>
           <div>
             <h2>{c.faq.h2}</h2>
@@ -311,7 +331,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className='hm-section hm-stone hm-close'>
+      <section className='hm-section hm-close'>
         <div className='hm-wrap'>
           <h2>{c.close.h2}</h2>
           <div>
@@ -331,6 +351,11 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      {preview ? (
+        <Suspense fallback={null}>
+          <FontPicker />
+        </Suspense>
+      ) : null}
     </main>
   );
 }

@@ -62,7 +62,9 @@ export default function HomeHeader() {
       <div className='hm-wrap hm-header-row'>
         <a href='/' className='hm-brand' aria-label={t('36web, inicio', '36web, home')}>
           <Logo36 className='hm-logo' />
-          <span>36WEB.</span>
+          <span>
+            36WEB<b>.</b>
+          </span>
         </a>
 
         <nav className='hm-nav' aria-label={t('Principal', 'Main')}>

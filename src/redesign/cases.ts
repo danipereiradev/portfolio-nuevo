@@ -157,7 +157,7 @@ export const CASES: CaseItem[] = [
       queries: ['contratar sonido en vigo', 'alquilar sonido en vigo', 'reparar sonido en vigo'],
       domain: 'carpersonido.com',
       resultTitle: 'Carper Sonido · Sonido profesional en Vigo y Pontevedra',
-      checked: ['noviembre 2026', 'November 2026'],
+      checked: ['enero 2027', 'January 2027'],
     },
     quote: {
       text: 'Nos posicionamos en el primer lugar con bastantes palabras clave. (…) Muy contentos con el resultado.',

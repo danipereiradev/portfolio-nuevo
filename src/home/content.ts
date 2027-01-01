@@ -65,7 +65,6 @@ type HomeContent = {
   close: { h2: string; intro: string; cta: string };
 };
 
-export const SEARCH_QUERY = 'contratar sonido en vigo';
 export const PRICE_POST_PATH = '/blog/cuanto-cuesta-una-pagina-web-profesional/';
 
 export const HOME: Record<Lang, HomeContent> = {
@@ -75,7 +74,7 @@ export const HOME: Record<Lang, HomeContent> = {
       lead: 'Te hacemos la web, te ponemos en Google y te llevamos las redes. Desde Torrejón de Ardoz, para negocios de toda España.',
       cta: 'Pide una revisión gratis',
       whatsapp: 'Escríbenos por WhatsApp',
-      photoAlt: 'Dani Pereira, de 36web',
+      photoAlt: 'Una florista atiende una llamada en su tienda',
       callLabel: 'Llama a 36web',
       hours: 'De lunes a viernes, de 9 a 18 h. Sábados, de\u00a09\u00a0a\u00a014\u00a0h.',
     },
@@ -159,9 +158,9 @@ export const HOME: Record<Lang, HomeContent> = {
       see: 'Ver el caso',
       before: 'Antes',
       now: 'Ahora',
-      tryIt: 'Haz la prueba. Busca esto en Google:',
-      tryCta: 'Buscarlo ahora',
-      checked: 'Primer puesto comprobado en noviembre de 2026.',
+      tryIt: 'Haz la prueba. Busca en Google cualquiera de estas tres:',
+      tryCta: 'Buscar',
+      checked: 'Primer puesto en las tres, comprobado en enero de 2027.',
     },
     stay: {
       h2: 'Clientes que se quedan',
@@ -237,7 +236,7 @@ export const HOME: Record<Lang, HomeContent> = {
       lead: 'We build your website, put you on Google and run your social media. From Torrejón de Ardoz, for businesses all over Spain.',
       cta: 'Get a free review',
       whatsapp: 'Message us on WhatsApp',
-      photoAlt: 'Dani Pereira, from 36web',
+      photoAlt: 'A florist takes a phone call in her shop',
       callLabel: 'Call 36web',
       hours: 'Monday to Friday, 9:00 to 18:00. Saturday, 9:00 to 14:00.',
     },
@@ -321,9 +320,9 @@ export const HOME: Record<Lang, HomeContent> = {
       see: 'See the case',
       before: 'Before',
       now: 'Now',
-      tryIt: 'Try it. Search this on Google:',
-      tryCta: 'Search it now',
-      checked: 'First position checked in November 2026.',
+      tryIt: 'Try it. Search any of these on Google:',
+      tryCta: 'Search',
+      checked: 'First position for all three, checked in January 2027.',
     },
     stay: {
       h2: 'Clients who stay',
