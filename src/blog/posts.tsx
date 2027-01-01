@@ -186,9 +186,10 @@ const cuantoCuesta: BlogPost = {
         Si no encaja, lo dices y no pasa nada.
       </p>
       <p>
-        El plazo va por escrito. Si los textos y las fotos los pones tú, la web se
-        publica el mismo día en que los tenemos. Cuenta desde el arranque pagado,
-        no desde el primer mensaje.
+        El plazo va por escrito. Si nos das todo lo necesario (textos, fotos y
+        accesos), entregamos la web en un máximo de 72 horas entre semana. Cuenta
+        desde el arranque pagado, no desde el primer mensaje. Con funciones a
+        medida, el plazo depende del proyecto.
       </p>
 
       <h2>¿Cuánto cuesta una página web en Madrid en 2026?</h2>
@@ -228,7 +229,7 @@ const erroresContratarWeb: BlogPost = {
     },
     {
       q: '¿Cuánto tarda en hacerse una página web profesional?',
-      a: 'En 36web, si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos. Lo que más retrasa un proyecto es no tener el contenido preparado.',
+      a: 'En 36web, si nos das todo lo necesario (textos, fotos y accesos), la entregamos en un máximo de 72 horas entre semana. Lo que más retrasa un proyecto es no tener el contenido preparado.',
     },
   ],
   content: (
@@ -443,7 +444,7 @@ const mereceLaPena: BlogPost = {
     },
     {
       q: '¿Cuánto se tarda en hacer una página web?',
-      a: 'Una web de una página nos lleva un día de trabajo y una de cuatro o cinco, dos o tres. Si los textos y las fotos los pones tú, la publicamos el mismo día en que los tenemos.',
+      a: 'Una web de una página nos lleva un día de trabajo y una de cuatro o cinco, dos o tres. Si nos das todo lo necesario (textos, fotos y accesos), la entregamos en un máximo de 72 horas entre semana.',
     },
     {
       q: '¿Puedo hacer mi web gratis con IA?',
@@ -474,8 +475,8 @@ const mereceLaPena: BlogPost = {
         preparamos el SEO de tu zona.
       </p>
       <p>
-        Si los textos y las fotos los pones tú, publicamos la web{' '}
-        <strong>el mismo día en que los tenemos</strong>. Lo que suele alargar
+        Si nos das todo lo necesario (textos, fotos y accesos), entregamos la web
+        en <strong>un máximo de 72 horas entre semana</strong>. Lo que suele alargar
         el calendario está antes, y eso no lo acelera ninguna IA: encontrar
         fotos decentes del local, decidir si quieres enseñar los precios o que
         tu socio saque un rato para mirarla.
