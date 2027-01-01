@@ -2,7 +2,7 @@
 
 - Se escribe: martes 29
 - Búsquedas que conviene mantener: diseño web, marketing digital, Torrejón de Ardoz
-- Dónde está el texto: `src/redesign/homeContent.ts` y `src/redesign/HomeV2.tsx`
+- Dónde está el texto: `src/home/content.ts`. La home ya tiene copy nuevo (1 de enero de 2027); los `Ahora:` de aquí son del diseño anterior.
 
 ## Google
 

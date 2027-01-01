@@ -143,6 +143,13 @@ const buildHtmlForRoute = (
 
   html = html.replace('<!--hero-lcp-->', buildHeroPreloadTags(routePath));
 
+  // La home usa otras letras: se precargan las suyas y no las del resto.
+  if (routePath === '/') {
+    html = html
+      .replace('space-grotesk-latin-700-normal', 'special-gothic-expanded-one-latin')
+      .replace('inter-latin-wght-normal', 'special-gothic-latin-wght');
+  }
+
   html = html.replace(
     /<title>[\s\S]*?<\/title>/,
     `<title>${safeTitle}</title>`,

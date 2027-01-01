@@ -7,6 +7,9 @@ import { LanguageProvider } from './contexts/LanguageContext';
 import { ContactModalProvider, useContactModal } from './contexts/ContactModalContext';
 import Header from './redesign/SiteHeader';
 import './redesign/redesign.css';
+import './home/home.css';
+import HomeHeader from './home/HomeHeader';
+import HomeFooter from './home/HomeFooter';
 import { PrefsProvider } from './redesign/prefs';
 import Footer from './redesign/SiteFooter';
 import MeasurementConsent from './components/MeasurementConsent';
@@ -21,6 +24,7 @@ import {
   CONTACT_PATH,
   FORM_THANKS_PATH,
   SITE_MAINTENANCE_PATH,
+  isHomePath,
   SITE_SHOP_PATH,
   SITE_APPS_PATH,
   SITE_WEB_PATH,
@@ -36,7 +40,7 @@ import {
 } from './config/payments';
 
 const TranquilidadCondiciones = lazy(() => import("./pages/TranquilidadCondiciones"));
-const Home = lazy(() => import('./redesign/HomeV2'));
+const Home = lazy(() => import('./home/HomePage'));
 const ContactV2 = lazy(() => import('./redesign/ContactV2'));
 const CasePage = lazy(() => import('./redesign/CasePages'));
 const CasesIndex = lazy(() =>
@@ -85,6 +89,9 @@ function AppContent() {
   useLandingScrollDepth();
   const { pathname } = useLocation();
   const { isOpen } = useContactModal();
+  // Cabecera y pie nuevos, de momento solo en la home. Cuando Dani la apruebe
+  // pasan al resto de páginas.
+  const isHome = isHomePath(pathname);
 
   if (isPaymentOrThankYouPath(pathname)) {
     return (
@@ -118,7 +125,7 @@ function AppContent() {
           hasVisibleLaunchBootHero() ? '' : 'min-h-svh'
         }`}
       >
-        <Header />
+        {isHome ? <HomeHeader /> : <Header />}
         <Breadcrumbs />
 
         <div className='overflow-x-clip'>
@@ -194,7 +201,7 @@ function AppContent() {
           </Routes>
         </Suspense>
 
-        <Footer />
+        {isHome ? <HomeFooter /> : <Footer />}
       </div>
       {isOpen ? (
         <Suspense fallback={null}>
