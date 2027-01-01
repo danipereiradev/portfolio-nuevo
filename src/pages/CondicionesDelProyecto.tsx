@@ -23,7 +23,7 @@ import {
   GOOGLE_ADS_MONTHLY_AMOUNT,
   GOOGLE_ADS_SETUP_AMOUNT,
   GOOGLE_ADS_TODAY_AMOUNT,
-} from '../config/payments';
+} from '../config/prices';
 
 const PROJECT_CONDITIONS_PATH = '/condiciones-del-proyecto';
 
@@ -88,9 +88,9 @@ const CondicionesDelProyecto = () => {
           <h2>Lo que aplica a todos</h2>
           <ConditionList
             items={[
-              'El alcance, el precio y los plazos van por escrito en la propuesta o en la página de pago, antes de cobrar.',
+              'El alcance, el precio y los plazos van por escrito en la propuesta, antes de cobrar.',
               'Los precios se muestran sin IVA, salvo que se indique lo contrario. Se aplica el IVA vigente.',
-              'Formas de pago: Stripe y transferencia bancaria, según el servicio.',
+              'Forma de pago: transferencia bancaria.',
               'Si hace falta algo fuera de lo acordado, te damos precio antes de hacerlo.',
               'Los retrasos en enviarnos textos, fotos o accesos pueden mover la fecha prevista.',
               <>
@@ -119,7 +119,7 @@ const CondicionesDelProyecto = () => {
               href={withSlash(SITE_WEB_PATH)}
               hrefLabel='Ver diseño web'
               items={[
-                'Garantía técnica de 60 días desde la publicación: corrección sin coste de fallos atribuibles a nuestra entrega dentro del alcance acordado. No incluye cambios de alcance, diseño o contenido, mantenimiento ni incidencias de terceros o servicios externos; no garantiza visitas, ventas o posicionamiento.',
+                'Garantía técnica de 3 meses desde la publicación: corrección sin coste de fallos atribuibles a nuestra entrega dentro del alcance acordado. No incluye cambios de alcance, diseño o contenido, mantenimiento ni incidencias de terceros o servicios externos; no garantiza visitas, ventas o posicionamiento.',
                 'Habitualmente: 50 % al empezar y 50 % antes de publicar. También se puede acordar otro fraccionamiento o pago único.',
                 'Si llega el plazo estimado de la propuesta y aún no nos has enviado textos, fotos o accesos, el 50 % restante se cobra igual, aunque no se haya publicado. Cuando nos lleguen, estimamos una fecha nueva de entrega.',
                 'Las rondas de cambios son las de la propuesta. Sirven para afinar lo acordado, no para añadir páginas o funciones nuevas.',
@@ -146,7 +146,7 @@ const CondicionesDelProyecto = () => {
 
             <ConditionBlock
               title='Mantenimiento mensual'
-              intro='Para dejar la web al día mes a mes. Los planes Web y Negocio se pagan por Stripe y no tienen permanencia. El hosting no está incluido.'
+              intro='Para dejar la web al día mes a mes. Los planes Web y Negocio no tienen permanencia. El hosting no está incluido.'
               href={`${SITE_MAINTENANCE_PATH}/#incluye`}
               hrefLabel='Ver mantenimiento'
               items={[
@@ -157,7 +157,7 @@ const CondicionesDelProyecto = () => {
                   ? `Mantenimiento Negocio: ${getPlanPriceLabel(planNegocio)}. Más prioridad y hasta 2 horas al mes. Respuesta laboral objetivo ≤ 24 h.`
                   : 'Mantenimiento Negocio: más prioridad y más horas al mes.',
                 planEcommerce
-                  ? `Mantenimiento Ecommerce: ${getPlanPriceLabel(planEcommerce)}. Antes revisamos la tienda para confirmar que el plan encaja. No se paga online hasta esa valoración.`
+                  ? `Mantenimiento Ecommerce: ${getPlanPriceLabel(planEcommerce)}. Antes revisamos la tienda para confirmar que el plan encaja.`
                   : 'Mantenimiento Ecommerce: se valora la tienda antes de aceptar el plan.',
                 `Aplicaciones: desde ${formatEuro(APP_MAINTENANCE_FROM)} + IVA/mes, según arquitectura. Antes se revisa el stack.`,
                 'Las horas de ese mes no pasan al siguiente.',
@@ -178,7 +178,6 @@ const CondicionesDelProyecto = () => {
                   (pack) =>
                     `${pack.name}: ${getHourPackPriceLabel(pack)} (${formatEuro(pack.hourlyRate)}/hora).`,
                 ),
-                'Pago único por Stripe en la página de pago del bono.',
                 'Las horas se descuentan según el tiempo real trabajado.',
                 getHourPackValidityCopy(),
                 getHourPackRemainderCopy(),
@@ -200,7 +199,6 @@ const CondicionesDelProyecto = () => {
               href='/servicios/sem/'
               hrefLabel='Ver Google Ads'
               items={[
-                'El pago se hace por Stripe: setup único y gestión mensual en el mismo checkout.',
                 'Sin permanencia. Puedes cancelar.',
                 'La inversión publicitaria en Google no está incluida. La pagas tú directamente a Google.',
                 'Setup: configuración de cuenta y campaña, tracking básico, estructura, keywords, anuncios, lanzamiento y creación de landing page.',

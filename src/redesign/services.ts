@@ -64,7 +64,7 @@ export const SERVICES: Service[] = [
         { q: '¿Cuánto se tarda?', a: 'Una página nos lleva un día de trabajo y una web de 4 o 5 páginas, dos o tres. Lo normal es publicarla entre 1 y 3 semanas después de tener textos y fotos. El plazo va por escrito en la propuesta.' },
         { q: '¿Podré cambiar cosas yo?', a: 'Sí. Te dejamos un panel sencillo para textos y fotos. Si prefieres no tocarla, el mantenimiento es opcional.' },
         { q: '¿Rediseñáis webs existentes?', a: 'Sí. Partimos de tu marca, textos y dominio y montamos la web nueva. No es un parche sobre la vieja.' },
-        { q: '¿De quién es la web?', a: 'Tuya. Dominio, archivos y accesos a tu nombre, y garantía técnica de 60 días tras publicar.' },
+        { q: '¿De quién es la web?', a: 'Tuya. Dominio, archivos y accesos a tu nombre, y garantía técnica de 3 meses tras publicar.' },
       ],
     },
   },

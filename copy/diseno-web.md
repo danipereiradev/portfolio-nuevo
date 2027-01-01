@@ -287,7 +287,7 @@ Nuevo:
 
 ### 45 · Texto
 
-Ahora: Tuya. Dominio, archivos y accesos a tu nombre, y garantía técnica de 60 días tras publicar.
+Ahora: Tuya. Dominio, archivos y accesos a tu nombre, y garantía técnica de 3 meses tras publicar.
 
 Nuevo:
 
