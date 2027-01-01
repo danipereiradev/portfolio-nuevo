@@ -29,7 +29,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
       forWho: ['Businesses that don’t have a website yet', 'Companies with an old website that brings no customers', 'Freelancers who want a professional image'],
       faq: [
         { q: 'WordPress or custom development?', a: 'Whatever your project needs. WordPress when it fits; custom development when it’s required. We explain it in the proposal and never sell you the most expensive option by default.' },
-        { q: 'How long does it take?', a: 'A business website usually takes 3 to 8 weeks once we have the copy and photos. The timeline is in writing in the proposal.' },
+        { q: 'How long does it take?', a: 'One page takes us a day of work and a website with 4 or 5 pages, two or three. It usually goes live 1 to 3 weeks after we have the copy and photos. The timeline is in writing in the proposal.' },
         { q: 'Can I make changes myself?', a: 'Yes. You get a simple dashboard for text and photos. If you’d rather not touch it, maintenance is optional.' },
         { q: 'Do you redesign existing websites?', a: 'Yes. We start from your brand, content and domain and build a new website — not a patch on the old one.' },
         { q: 'Who owns the website?', a: 'You do. Domain, files and access in your name, plus a 60-day technical warranty after launch.' },
@@ -61,7 +61,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
       forWho: ['Brands starting to sell online', 'Brick-and-mortar shops that want to sell beyond their neighbourhood', 'Stores that need a rebuild because they don’t convert'],
       faq: [
         { q: 'WooCommerce, Shopify or custom?', a: 'Whatever fits. With a platform you stay in control of your store; custom builds are usually for complex catalogues or processes.' },
-        { q: 'How long does it take?', a: 'A store usually takes 4 to 8 weeks once we have products, photos and copy.' },
+        { q: 'How long does it take?', a: 'A store usually takes 2 to 4 weeks once we have products, photos and copy.' },
         { q: 'Can you improve my current store?', a: 'Yes. We look at where sales are being lost and tell you whether it’s worth improving or rebuilding.' },
         { q: 'Who owns the store?', a: 'You do. Domain, files and access in your name.' },
       ],

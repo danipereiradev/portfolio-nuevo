@@ -176,7 +176,7 @@ const cuantoCuesta: BlogPost = {
         Si no encaja, lo dices y no pasa nada.
       </p>
       <p>
-        El plazo va por escrito. Una página web de negocio suele estar en 3 a 8
+        El plazo va por escrito. Una página web de negocio suele estar en 1 a 3
         semanas cuando tenemos textos y fotos. Cuenta desde el arranque pagado,
         no desde el primer mensaje.
       </p>
@@ -218,7 +218,7 @@ const erroresContratarWeb: BlogPost = {
     },
     {
       q: '¿Cuánto tarda en hacerse una página web profesional?',
-      a: 'Una web de negocio suele estar lista en 3 a 8 semanas cuando están los textos y las fotos. Lo que más retrasa un proyecto es no tener el contenido preparado.',
+      a: 'Una web de negocio suele estar lista en 1 a 3 semanas cuando están los textos y las fotos. Lo que más retrasa un proyecto es no tener el contenido preparado.',
     },
   ],
   content: (

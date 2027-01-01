@@ -1,12 +1,13 @@
 import type { ReactNode } from 'react';
-import { Link } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { SpanishOnlyNotice } from '../redesign/prefs';
-import { useContactModal } from '../contexts/ContactModalContext';
+import { PageTop } from '../redesign/PageShell';
 import {
+  CONTACT_PATH,
   SITE_MAINTENANCE_PATH,
   SITE_SHOP_PATH,
   SITE_WEB_PATH,
+  withSlash,
 } from '../config/contact';
 import {
   APP_MAINTENANCE_FROM,
@@ -20,10 +21,8 @@ import {
 import {
   formatEuro,
   GOOGLE_ADS_MONTHLY_AMOUNT,
-  GOOGLE_ADS_PAYMENT_ID,
   GOOGLE_ADS_SETUP_AMOUNT,
   GOOGLE_ADS_TODAY_AMOUNT,
-  paymentPath,
 } from '../config/payments';
 
 const PROJECT_CONDITIONS_PATH = '/condiciones-del-proyecto';
@@ -33,16 +32,11 @@ const planNegocio = MAINTENANCE_PLANS.find((plan) => plan.id === 'negocio');
 const planEcommerce = MAINTENANCE_PLANS.find((plan) => plan.id === 'ecommerce');
 
 const ConditionList = ({ items }: { items: ReactNode[] }) => (
-  <div className='mt-6 flex'>
-    <ul className='w-full max-w-[46rem] space-y-3 text-left text-base text-[#141414]/80 md:text-lg'>
-      {items.map((item, index) => (
-        <li key={index} className='flex gap-3'>
-          <span className='mt-2.5 h-2 w-2 shrink-0 rounded-[2px] bg-[#b1d004]' />
-          <span>{item}</span>
-        </li>
-      ))}
-    </ul>
-  </div>
+  <ul className='hm-terms'>
+    {items.map((item, index) => (
+      <li key={index}>{item}</li>
+    ))}
+  </ul>
 );
 
 const ConditionBlock = ({
@@ -54,71 +48,44 @@ const ConditionBlock = ({
 }: {
   title: string;
   intro: ReactNode;
-  href?: string;
-  hrefLabel?: string;
+  href: string;
+  hrefLabel: string;
   items: ReactNode[];
 }) => (
-  <article className='rounded-[1.25rem] bg-white p-7 text-left shadow-[0_1px_2px_rgba(0,0,0,0.04)] md:p-10'>
-    <h3 className='text-2xl font-black uppercase tracking-[-0.02em] text-[#141414] md:text-3xl'>
-      {title}
-    </h3>
-    <p className='mt-3 text-base text-[#141414]/70 md:text-lg'>{intro}</p>
+  <article className='hm-terms-service hm-split'>
+    <div>
+      <h3>{title}</h3>
+      <p>{intro}</p>
+      <a href={href} className='hm-link'>
+        {hrefLabel}
+      </a>
+    </div>
     <ConditionList items={items} />
-    {href && hrefLabel ? (
-      <p className='mt-6'>
-        <Link
-          to={href}
-          className='text-xs font-bold uppercase tracking-[0.14em] text-[#3346c1] underline underline-offset-4'
-        >
-          {hrefLabel}
-        </Link>
-      </p>
-    ) : null}
   </article>
 );
 
 const CondicionesDelProyecto = () => {
   usePageMeta(PROJECT_CONDITIONS_PATH);
-  const { openModal } = useContactModal();
 
   return (
-    <main className='rd rd-page'>
-      <section className='relative overflow-hidden pt-[var(--site-header-h)]'>
-        <div className='rd-grid-bg pointer-events-none absolute inset-0' />
-        <div className='relative mx-auto grid max-w-[1320px] gap-10 px-5 pb-20 pt-20 md:px-8 lg:grid-cols-[1.3fr_1fr] lg:items-end'>
-          <div>
-            <p className='rd-eyebrow mb-6'>00 — Condiciones del proyecto</p>
-            <h1 className='rd-h1'>
-              CÓMO SE
-              <br />
-              <span className='rd-mark'>CONTRATA</span>
-              <br />
-              <span className='text-[#e1f56e]'>Y SE PAGA.</span>
-            </h1>
-          </div>
-          <div>
-            <p className='text-lg leading-relaxed text-white/65'>
-              Precio, plazos, qué entra y qué no: queda por escrito antes de empezar. Aquí tienes el resumen de cada servicio.
-            </p>
-            <div className='mt-8 flex flex-wrap gap-3'>
-              <button type='button' onClick={() => openModal()} className='rd-btn'>
-                Pedir propuesta ↗
-              </button>
-              <Link to='/terminos-y-condiciones' className='rd-btn-ghost'>
-                Términos y condiciones
-              </Link>
-            </div>
-          </div>
+    <main className='hm hm-page'>
+      <PageTop label='Condiciones del proyecto' title='Cómo se contrata y se paga.'>
+        <p className='hm-lead'>
+          Precio, plazos, qué entra y qué no: queda por escrito antes de empezar. Aquí tienes el resumen de cada servicio.
+        </p>
+        <div className='hm-actions'>
+          <a href={withSlash(CONTACT_PATH)} className='hm-btn'>
+            Pedir propuesta
+          </a>
+          <a href='/terminos-y-condiciones/' className='hm-link'>
+            Términos y condiciones
+          </a>
         </div>
-      </section>
+      </PageTop>
 
-      <section className='rd-light'>
-        <div className='mx-auto max-w-[1320px] px-5 py-20 md:px-8'>
-          <div className='max-w-3xl'>
-            <h2 className='rd-h2'>
-              Lo que aplica a todos
-            </h2>
-          </div>
+      <section className='hm-bar hm-section'>
+        <div className='hm-wrap hm-split'>
+          <h2>Lo que aplica a todos</h2>
           <ConditionList
             items={[
               'El alcance, el precio y los plazos van por escrito en la propuesta o en la página de pago, antes de cobrar.',
@@ -128,12 +95,9 @@ const CondicionesDelProyecto = () => {
               'Los retrasos en enviarnos textos, fotos o accesos pueden mover la fecha prevista.',
               <>
                 El marco legal de contratación está en los{' '}
-                <Link
-                  to='/terminos-y-condiciones'
-                  className='font-semibold text-[#3346c1] underline underline-offset-4'
-                >
+                <a href='/terminos-y-condiciones/' className='hm-inline'>
                   términos y condiciones
-                </Link>
+                </a>
                 .
               </>,
             ]}
@@ -141,30 +105,25 @@ const CondicionesDelProyecto = () => {
         </div>
       </section>
 
-      <section className='rd-light rd-stone'>
-        <div className='mx-auto flex max-w-[1320px] flex-col gap-10 px-5 py-20 md:px-8'>
-          <div className='max-w-3xl'>
-            <h2 className='rd-h2'>
-              Condiciones por servicio
-            </h2>
-            <p className='mt-4 text-lg text-[#141414]/70'>
-              No todos se pagan igual. Elige el que te encaja y mira cómo
-              funciona.
-            </p>
-          </div>
+      <section className='hm-section hm-stone'>
+        <div className='hm-wrap'>
+          <h2>Condiciones por servicio</h2>
+          <p className='hm-lead hm-under'>
+            No todos se pagan igual. Elige el que te encaja y mira cómo funciona.
+          </p>
 
-          <div className='grid items-stretch gap-5 lg:grid-cols-2'>
+          <div className='hm-terms-list'>
             <ConditionBlock
               title='Diseño web a medida'
               intro='Para un negocio que necesita una web propia, con precio y plazos en la propuesta.'
-              href={SITE_WEB_PATH}
+              href={withSlash(SITE_WEB_PATH)}
               hrefLabel='Ver diseño web'
               items={[
                 'Garantía técnica de 60 días desde la publicación: corrección sin coste de fallos atribuibles a nuestra entrega dentro del alcance acordado. No incluye cambios de alcance, diseño o contenido, mantenimiento ni incidencias de terceros o servicios externos; no garantiza visitas, ventas o posicionamiento.',
                 'Habitualmente: 50 % al empezar y 50 % antes de publicar. También se puede acordar otro fraccionamiento o pago único.',
                 'Si llega el plazo estimado de la propuesta y aún no nos has enviado textos, fotos o accesos, el 50 % restante se cobra igual, aunque no se haya publicado. Cuando nos lleguen, estimamos una fecha nueva de entrega.',
                 'Las rondas de cambios son las de la propuesta. Sirven para afinar lo acordado, no para añadir páginas o funciones nuevas.',
-                'El plazo suele estar entre 3 y 8 semanas cuando tenemos textos y fotos. Cuenta desde el arranque pagado.',
+                'El plazo suele estar entre 1 y 3 semanas cuando tenemos textos y fotos, según la web. Cuenta desde el arranque pagado.',
                 'El dominio es tuyo. Hosting para arrancar, confirmado en la propuesta.',
                 'Tras el pago íntegro adquieres los derechos de uso. El mantenimiento mensual es opcional.',
               ]}
@@ -173,12 +132,12 @@ const CondicionesDelProyecto = () => {
             <ConditionBlock
               title='Tiendas online'
               intro='Catálogo, cobro y pedidos. El alcance concreto (productos, envíos, pasarela) va en la propuesta.'
-              href={SITE_SHOP_PATH}
+              href={withSlash(SITE_SHOP_PATH)}
               hrefLabel='Ver tiendas online'
               items={[
                 'Misma lógica de pago que una web a medida: 50 % al inicio y 50 % antes de publicar, salvo otro acuerdo.',
                 'Si llega el plazo estimado de la propuesta y aún no nos has enviado textos, fotos o accesos, el 50 % restante se cobra igual, aunque no se haya publicado. Cuando nos lleguen, estimamos una fecha nueva de entrega.',
-                'Plazo habitual: 4 a 8 semanas, según el catálogo y las funciones. Cuenta desde el arranque pagado.',
+                'Plazo habitual: 2 a 4 semanas, según el catálogo y las funciones. Cuenta desde el arranque pagado.',
                 'Incluye formación de 1 h para gestionar productos, pedidos y el día a día.',
                 'El dominio es tuyo. Hosting para arrancar, confirmado en la propuesta.',
                 'El mantenimiento de la tienda se valora aparte. No se activa solo por publicar.',
@@ -238,7 +197,7 @@ const CondicionesDelProyecto = () => {
                   {formatEuro(GOOGLE_ADS_MONTHLY_AMOUNT)} + IVA/mes.
                 </>
               }
-              href={paymentPath(GOOGLE_ADS_PAYMENT_ID)}
+              href='/servicios/sem/'
               hrefLabel='Ver Google Ads'
               items={[
                 'El pago se hace por Stripe: setup único y gestión mensual en el mismo checkout.',
@@ -252,13 +211,9 @@ const CondicionesDelProyecto = () => {
         </div>
       </section>
 
-      <section className='rd-light'>
-        <div className='mx-auto max-w-[1320px] px-5 py-20 md:px-8'>
-          <div className='max-w-3xl'>
-            <h2 className='rd-h2'>
-              Publicación, propiedad y garantía
-            </h2>
-          </div>
+      <section className='hm-section'>
+        <div className='hm-wrap hm-split'>
+          <h2>Publicación, propiedad y garantía</h2>
           <ConditionList
             items={[
               'En un proyecto web o tienda, publicamos cuando validas la última revisión incluida y está el pago final.',
@@ -271,16 +226,17 @@ const CondicionesDelProyecto = () => {
         </div>
       </section>
 
-      <section className='px-5 py-24 md:px-8'>
-        <div className='mx-auto flex max-w-[1320px] flex-col gap-8 rounded-[1.75rem] bg-[#e1f56e] px-7 py-14 text-[#0b0c0a] md:flex-row md:items-center md:justify-between md:px-14'>
-          <div>
-            <p className='font-mono text-xs uppercase tracking-[0.2em]'>// let&apos;s build</p>
-            <h2 className='rd-h2 mt-4 max-w-[18ch] !text-[clamp(1.9rem,4vw,3.4rem)]'>¿Dudas sobre cómo se paga tu caso?</h2>
-            <p className='mt-4 max-w-lg text-[#0b0c0a]/70'>Cuéntanos el servicio y te decimos por escrito qué entra, cuánto sale y cómo se cobra.</p>
+      <section className='hm-section hm-close'>
+        <div className='hm-wrap'>
+          <h2>¿Dudas sobre cómo se paga tu caso?</h2>
+          <p className='hm-lead hm-under'>
+            Cuéntanos el servicio y te decimos por escrito qué entra, cuánto sale y cómo se cobra.
+          </p>
+          <div className='hm-actions'>
+            <a href={withSlash(CONTACT_PATH)} className='hm-btn'>
+              Pedir propuesta
+            </a>
           </div>
-          <button type='button' onClick={() => openModal()} className='inline-flex w-fit items-center gap-2 rounded-full bg-[#0b0c0a] px-7 py-4 text-xs font-bold uppercase tracking-[0.14em] text-white hover:bg-[#3346c1]'>
-            Pedir propuesta ↗
-          </button>
         </div>
       </section>
       <SpanishOnlyNotice />

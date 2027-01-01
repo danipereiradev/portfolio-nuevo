@@ -71,9 +71,8 @@ const purgeCss = async () => {
         ...(text.match(/[^<>"'`\\\s]*[^<>"'`\\\s:]/g) ?? []),
         ...(text.match(/[^<>"'`\\\s.(){}[\]#=%$]*[^<>"'`\\\s.(){}[\]#=%:$]/g) ?? []),
       ],
-      // ti-*: las añade Trustindex en el navegador. rd-bgdigit--*: BgDigit
-      // compone el nombre con una variable.
-      safelist: { greedy: [/^ti-/, /^rd-bgdigit/] },
+      // ti-*: las añade Trustindex en el navegador.
+      safelist: { greedy: [/^ti-/] },
     });
     writeFileSync(file, result.css, 'utf-8');
   }
@@ -142,13 +141,6 @@ const buildHtmlForRoute = (
   let html = template;
 
   html = html.replace('<!--hero-lcp-->', buildHeroPreloadTags(routePath));
-
-  // El diseño nuevo usa una sola letra. Pago y condiciones siguen con las de antes.
-  if (!/^\/(pago|condiciones-del-proyecto)/.test(routePath)) {
-    html = html
-      .replace(/<link\s[^>]*space-grotesk-latin-700-normal[^>]*>\s*/, '')
-      .replace('/fonts/inter-latin-wght-normal.woff2"\n      as', '/fonts/archivo-latin-wght.woff2"\n      as');
-  }
 
   html = html.replace(
     /<title>[\s\S]*?<\/title>/,
@@ -305,7 +297,7 @@ let rendered = 0;
 for (const [routePath, meta] of Object.entries(pagesMeta)) {
   let html = buildHtmlForRoute(routePath, meta);
 
-  // Pagos y gracias (noindex) se siguen pintando solo en el navegador.
+  // Gracias (noindex) se sigue pintando solo en el navegador.
   if (!isNoindex(meta)) {
     const url = routePath === '/' ? '/' : `${routePath}/`;
     const body = await render(url);
