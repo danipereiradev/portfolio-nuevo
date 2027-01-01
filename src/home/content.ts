@@ -7,6 +7,8 @@ type Item = { t: string; d: string };
 
 type HomeContent = {
   hero: {
+    /** Dos frases; la primera lleva la búsqueda principal */
+    h1: [string, string];
     /** La parte del medio va en negrita */
     lead: [string, string, string];
     whatsapp: string;
@@ -76,6 +78,8 @@ export const PRICE_POST_PATH = '/blog/cuanto-cuesta-una-pagina-web-profesional/'
 export const HOME: Record<Lang, HomeContent> = {
   es: {
     hero: {
+      // Con espacios duros para que «a ti» no se quede solo en otra línea.
+      h1: ['Diseño web y marketing digital.', 'Para que te\u00a0llamen\u00a0a\u00a0ti.'],
       lead: [
         'Te hacemos la web, ',
         'te ponemos en Google y en la IA',
@@ -252,6 +256,7 @@ export const HOME: Record<Lang, HomeContent> = {
   },
   en: {
     hero: {
+      h1: ['Web design and digital marketing.', 'So they call you.'],
       lead: [
         'We build your website, ',
         'put you on Google and in AI answers',

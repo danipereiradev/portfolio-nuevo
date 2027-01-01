@@ -15,7 +15,7 @@ import { photoSrcSet } from '../utils/srcset';
 import CallbackForm from './CallbackForm';
 import { HOME } from './content';
 import HeroPicker from './HeroPicker';
-import { PHOTOS, TITLES } from './heroOptions';
+import { PHOTOS } from './heroOptions';
 import { getOpenStatus } from './openStatus';
 import { PhoneLink, WhatsAppLink } from './PhoneLink';
 import ReviewVideo from './ReviewVideo';
@@ -85,45 +85,34 @@ export default function HomePage() {
   const { services } = useServices();
   const cases = useCases();
   const c = HOME[lang];
-  // Temporal: en la vista previa Dani elige foto y titular (?foto=2&titular=b).
+  // Temporal: en la vista previa Dani elige la foto (?foto=2).
   const [photoIndex, setPhotoIndex] = useState(0);
-  const [titleIndex, setTitleIndex] = useState(0);
   const [preview, setPreview] = useState(false);
   useEffect(() => {
     if (!/(^localhost|\.netlify\.app)$/.test(window.location.hostname)) return;
     setPreview(true);
-    const params = new URLSearchParams(window.location.search);
-    const wanted = (list: { name: string }[], key: string) =>
-      Math.max(0, list.findIndex((o) => o.name === params.get(key)?.toUpperCase()));
-    setPhotoIndex(wanted(PHOTOS, 'foto'));
-    setTitleIndex(wanted(TITLES.es, 'titular'));
+    const wanted = new URLSearchParams(window.location.search).get('foto');
+    setPhotoIndex(Math.max(0, PHOTOS.findIndex((p) => p.name === wanted)));
   }, []);
   const photo = PHOTOS[photoIndex];
-  const title = TITLES[lang][titleIndex];
-  const lead = title.lead ?? c.hero.lead;
   const featured = cases.find((item) => item.slug === 'carper-sonido');
   const others = cases.filter((item) => item !== featured).slice(0, 2);
 
   return (
     <main className='hm'>
       {preview ? (
-        <HeroPicker
-          photo={photoIndex}
-          title={titleIndex}
-          onPhoto={setPhotoIndex}
-          onTitle={setTitleIndex}
-        />
+        <HeroPicker photo={photoIndex} onPhoto={setPhotoIndex} />
       ) : null}
       <section className='hm-hero'>
         <div className='hm-wrap hm-hero-grid'>
           <h1>
-            {title.h1[0]} <br />
-            {title.h1[1]}
+            {c.hero.h1[0]} <br />
+            {c.hero.h1[1]}
           </h1>
           <p className='hm-lead'>
-            {lead[0]}
-            <strong>{lead[1]}</strong>
-            {lead[2]}
+            {c.hero.lead[0]}
+            <strong>{c.hero.lead[1]}</strong>
+            {c.hero.lead[2]}
           </p>
           <div className={`hm-hero-photo ${photo.className ?? ''}`}>
             <img

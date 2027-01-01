@@ -327,8 +327,7 @@ body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
 }
 
 /* Temporal: elegir foto y titular en la vista previa */
-.hm-picker { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; padding: 4px 8px; background: var(--hm-stone); font-size: 15px; }
-.hm-picker > div { display: flex; align-items: center; }
+.hm-picker { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; padding: 4px 8px; background: var(--hm-stone); font-size: 15px; }
 .hm-picker span { margin-right: 6px; }
 .hm-picker button { min-width: 32px; min-height: 40px; border-radius: 4px; font-weight: 600; }
 .hm-picker button[aria-pressed='true'] { background: var(--hm-ink); color: var(--hm-white); }
