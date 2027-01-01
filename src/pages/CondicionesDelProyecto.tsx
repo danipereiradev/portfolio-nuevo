@@ -11,8 +11,6 @@ import {
 import {
   APP_MAINTENANCE_FROM,
   HOUR_PACKS,
-  MAINTENANCE_BONOS_ID,
-  MAINTENANCE_PLANES_ID,
   MAINTENANCE_PLANS,
   getHourPackPriceLabel,
   getHourPackRemainderCopy,
@@ -190,7 +188,7 @@ const CondicionesDelProyecto = () => {
             <ConditionBlock
               title='Mantenimiento mensual'
               intro='Para dejar la web al día mes a mes. Los planes Web y Negocio se pagan por Stripe y no tienen permanencia. El hosting no está incluido.'
-              href={`${SITE_MAINTENANCE_PATH}#${MAINTENANCE_PLANES_ID}`}
+              href={`${SITE_MAINTENANCE_PATH}/#incluye`}
               hrefLabel='Ver mantenimiento'
               items={[
                 planWeb
@@ -214,8 +212,8 @@ const CondicionesDelProyecto = () => {
             <ConditionBlock
               title='Bonos técnicos'
               intro='Horas de trabajo para arreglar o mejorar tu web. Pago único. Las usamos cuando las necesites.'
-              href={`${SITE_MAINTENANCE_PATH}#${MAINTENANCE_BONOS_ID}`}
-              hrefLabel='Ver bonos'
+              href={`${SITE_MAINTENANCE_PATH}/#incluye`}
+              hrefLabel='Ver mantenimiento'
               items={[
                 ...HOUR_PACKS.map(
                   (pack) =>

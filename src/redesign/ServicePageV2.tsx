@@ -1,13 +1,12 @@
 import { Navigate, useParams } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { CONTACT_PATH, buildWhatsAppUrl, withSlash } from '../config/contact';
+import NotFound from '../pages/NotFound';
 import GoogleBadge from './GoogleBadge';
 import { SERVICES_PATH } from './services';
 import { usePrefs } from './prefs';
 import { useServices } from './i18n/content';
 import BgDigit from './BgDigit';
-import { LOCAL_WEB_LISTED_CITIES } from '../data/localWebCities';
-import { localWebCityHref } from '../config/contact';
 
 function CtaBand({ text }: { text: string }) {
   const { t } = usePrefs();
@@ -80,7 +79,7 @@ export default function ServicePageV2({ slug: slugProp }: { slug?: string }) {
   const { services: SERVICES, all: ALL_SERVICES } = useServices();
   const s = ALL_SERVICES.find((x) => x.slug === slug);
   usePageMeta(s && !s.href.startsWith(SERVICES_PATH) ? s.href : `${SERVICES_PATH}/${slug}`);
-  if (!s || !s.page) return <Navigate to={withSlash(SERVICES_PATH)} replace />;
+  if (!s || !s.page) return <NotFound />;
   if (!slugProp && !s.href.startsWith(SERVICES_PATH)) return <Navigate to={withSlash(s.href)} replace />;
   const p = s.page;
   const others = SERVICES.filter((x) => x.slug !== s.slug).slice(0, 3);
@@ -164,30 +163,6 @@ export default function ServicePageV2({ slug: slugProp }: { slug?: string }) {
               <p key={para}>{para}</p>
             ))}
           </div>
-          <ul className='mt-8 flex flex-wrap gap-2'>
-            {LOCAL_WEB_LISTED_CITIES.filter((c) => c.provincia === 'Madrid').map((c) => (
-              <li key={c.slug}>
-                <a href={localWebCityHref(c.slug)} className='inline-block rounded-full border border-white/15 px-4 py-2 text-sm font-semibold hover:border-[#141414]'>
-                  {`Diseño web en ${c.ciudad}`}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ) : null}
-
-      {s.slug === 'diseno-web' ? (
-        <section className='mx-auto max-w-[1320px] px-5 pb-20 md:px-8'>
-          <p className='rd-eyebrow mb-5'>{t('Diseño web por zonas', 'Web design by area')}</p>
-          <ul className='flex flex-wrap gap-2'>
-            {LOCAL_WEB_LISTED_CITIES.map((c) => (
-              <li key={c.slug}>
-                <a href={localWebCityHref(c.slug)} className='inline-block rounded-full border border-white/15 px-4 py-2 text-sm font-semibold hover:border-[#141414]'>
-                  {t(`Diseño web en ${c.ciudad}`, `Web design in ${c.ciudad}`)}
-                </a>
-              </li>
-            ))}
-          </ul>
         </section>
       ) : null}
 

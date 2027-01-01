@@ -16,31 +16,11 @@
     </script>
     <!--hero-lcp-->
     <script>
-      (function () {
-        var path = location.pathname.replace(/\/+$/, '') || '/';
-        try {
-          path = decodeURIComponent(path);
-        } catch (e) {}
-        var images = {
-          '/': '/video/hero-home-2.jpg',
-        };
-        var warm = {};
-        var image = images[path];
-        if (image) {
-          document.documentElement.style.backgroundColor = '#141414';
-          warm.img = new Image();
-          warm.img.fetchPriority = 'high';
-          warm.img.src = image;
-        }
-        if (path === '/') {
-          warm.video = document.createElement('video');
-          warm.video.preload = 'auto';
-          warm.video.muted = true;
-          warm.video.playsInline = true;
-          warm.video.src = '/video/video%20home_2.mp4';
-        }
-        window.__36webHeroWarm = warm;
-      })();
+      // Tema claro guardado: se aplica antes de pintar, sin destello oscuro.
+      try {
+        if (localStorage.getItem('36web-theme') === 'light')
+          document.documentElement.classList.add('rd-theme-light');
+      } catch (e) {}
     </script>
 
     <!-- Excluir tráfico propio: ?noanalytics=1 (se guarda en este navegador).
@@ -87,10 +67,26 @@
     <script>
       (function () {
         if (window.__36webNoAnalytics) return;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-V288FHTPLQ';
-        document.head.appendChild(s);
+        // Se descarga nada más pintarse la página (décimas de segundo), para
+        // contar todas las visitas sin retrasar lo primero que se ve. El
+        // temporizador cubre las pestañas abiertas en segundo plano.
+        var started = false;
+        var start = function () {
+          if (started) return;
+          started = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.fetchPriority = 'low';
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-V288FHTPLQ';
+          document.head.appendChild(s);
+        };
+        if (/^\/(pago|gracias)(\/|$)/.test(location.pathname)) start();
+        else {
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () { setTimeout(start, 0); });
+          });
+          setTimeout(start, 1000);
+        }
         window.dataLayer = window.dataLayer || [];
         window.gtag = function () {
           window.dataLayer.push(arguments);
@@ -108,7 +104,24 @@
         });
         window.gtag('js', new Date());
         window.gtag('config', 'G-V288FHTPLQ');
-        window.gtag('config', 'AW-18305239496');
+        // Google Ads trae otro script igual de pesado y solo hace falta al
+        // convertir: entra con el primer gesto o a los 6 s. En pagos y gracias,
+        // de inmediato.
+        var adsReady = false;
+        var gestures = ['pointerdown', 'pointermove', 'touchstart', 'keydown', 'wheel'];
+        var loadAds = function () {
+          if (adsReady) return;
+          adsReady = true;
+          gestures.forEach(function (g) { window.removeEventListener(g, loadAds, true); });
+          window.gtag('config', 'AW-18305239496');
+        };
+        if (/^\/(pago|gracias)(\/|$)/.test(location.pathname)) loadAds();
+        else {
+          gestures.forEach(function (g) {
+            window.addEventListener(g, loadAds, { passive: true, capture: true });
+          });
+          window.addEventListener('load', function () { setTimeout(loadAds, 6000); });
+        }
       })();
     </script>
     <link
@@ -138,7 +151,22 @@
       type="font/woff2"
       crossorigin
     />
+    <link
+      rel="preload"
+      href="/fonts/inter-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <style>
+      /* Un solo archivo para todos los pesos de Inter (antes eran seis). */
+      @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-display: swap;
+        font-weight: 100 900;
+        src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2');
+      }
       @font-face {
         font-family: 'Space Grotesk';
         font-style: normal;
@@ -152,6 +180,69 @@
         font-display: swap;
         font-weight: 700;
         src: url('/fonts/space-grotesk-latin-700-normal.woff2') format('woff2');
+      }
+      /* Letra de reserva con las mismas medidas que Inter y Space Grotesk:
+         al llegar la fuente buena, el texto no cambia de sitio.
+         Arial en iOS, Mac y Windows; Roboto en Android. */
+      @font-face {
+        font-family: 'Inter Arial';
+        src: local('Arial'), local('Liberation Sans');
+        font-weight: 100 599;
+        size-adjust: 106.1%;
+        ascent-override: 91.4%;
+        descent-override: 22.7%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
+      }
+      @font-face {
+        font-family: 'Inter Arial';
+        src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+        font-weight: 600 900;
+        size-adjust: 101.7%;
+        ascent-override: 95.3%;
+        descent-override: 23.7%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
+      }
+      @font-face {
+        font-family: 'Inter Roboto';
+        src: local('Roboto'), local('Roboto-Regular');
+        font-weight: 100 599;
+        size-adjust: 107.2%;
+        ascent-override: 90.4%;
+        descent-override: 22.5%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
+      }
+      @font-face {
+        font-family: 'Inter Roboto';
+        src: local('Roboto Bold'), local('Roboto-Bold'), local('Roboto');
+        font-weight: 600 900;
+        size-adjust: 108.4%;
+        ascent-override: 89.4%;
+        descent-override: 22.2%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
+      }
+      @font-face {
+        font-family: 'Space Arial';
+        src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
+        font-weight: 100 900;
+        size-adjust: 90.0%;
+        ascent-override: 109.4%;
+        descent-override: 32.5%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
+      }
+      @font-face {
+        font-family: 'Space Roboto';
+        src: local('Roboto Bold'), local('Roboto-Bold'), local('Roboto');
+        font-weight: 100 900;
+        size-adjust: 98.4%;
+        ascent-override: 100.1%;
+        descent-override: 29.7%;
+        line-gap-override: 0%;
+        unicode-range: U+0-FF, U+2010-2027, U+20AC;
       }
     </style>
 

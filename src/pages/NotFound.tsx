@@ -1,13 +1,14 @@
 import { useEffect } from 'react';
-import { SITE_WEB_LABEL, SITE_WEB_PATH } from '../config/contact';
+import { SITE_WEB_LABEL, SITE_WEB_PATH, withSlash } from '../config/contact';
+import { usePrefs } from '../redesign/prefs';
 
 /**
- * 404 de verdad: no redirige a otra página comercial.
- * En Netlify, `/diseno-web/{slug}/` de una ciudad no publicada se sirve
- * con HTTP 404 (`404.html`). En el cliente, las rutas desconocidas
- * (p. ej. `/diseno-web/sevilla`) renderizan este componente.
+ * 404 de verdad. Netlify responde HTTP 404 con `404.html` a cualquier URL que
+ * no exista, y React pinta aquí el mismo contenido (sin redirigir a la home).
  */
 const NotFound = () => {
+  const { t } = usePrefs();
+
   useEffect(() => {
     document.title = 'Página no encontrada | 36web';
 
@@ -23,26 +24,30 @@ const NotFound = () => {
   }, []);
 
   return (
-    <section className='page-section pt-[calc(var(--site-header-h)+var(--page-hero-offset)+1rem)]'>
-      <div className='container mx-auto max-w-3xl text-center'>
-        <h1 className='text-3xl font-extrabold text-ink-dark md:text-5xl'>
-          Página no encontrada
-        </h1>
-        <p className='mt-6 text-xl text-ink-dark md:text-2xl'>
-          Esta URL no existe. Si buscabas diseño web, ve a la página de
-          servicio.
-        </p>
-        <p className='mt-8 text-lg'>
-          <a href='/' className='font-bold text-link underline'>
-            Inicio
-          </a>
-          <span className='px-2 text-ink-medium'>·</span>
-          <a href={SITE_WEB_PATH} className='font-bold text-link underline'>
-            {SITE_WEB_LABEL}
-          </a>
-        </p>
-      </div>
-    </section>
+    <main className='rd rd-page'>
+      <section className='relative overflow-hidden pt-[var(--site-header-h)]'>
+        <div className='rd-grid-bg pointer-events-none absolute inset-0' />
+        <div className='relative mx-auto flex min-h-[calc(80svh-var(--site-header-h))] max-w-[1320px] flex-col justify-center px-5 py-20 md:px-8'>
+          <p className='rd-eyebrow mb-6'>404</p>
+          <h1 className='rd-h1 rd-h1-seo'>
+            {t('Página', 'Page')}{' '}
+            <span className='rd-mark'>{t('no encontrada', 'not found')}</span>
+          </h1>
+          <p className='mt-8 max-w-xl text-lg leading-relaxed text-white/65'>
+            {t(
+              'Esta URL no existe. Si buscabas diseño web, ve a la página de servicio.',
+              'This URL doesn’t exist. If you were looking for web design, go to the service page.',
+            )}
+          </p>
+          <div className='mt-9 flex flex-wrap gap-3'>
+            <a href='/' className='rd-btn'>{t('Inicio', 'Home')}</a>
+            <a href={withSlash(SITE_WEB_PATH)} className='rd-btn-ghost'>
+              {t(SITE_WEB_LABEL, 'Web design')}
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 };
 

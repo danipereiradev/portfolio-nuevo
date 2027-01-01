@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
-import { Navigate, useParams } from 'react-router-dom';
+import NotFound from '../pages/NotFound';
+import { useParams } from 'react-router-dom';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { useJsonLd } from '../hooks/useJsonLd';
 import { CONTACT_PATH, buildWhatsAppUrl, withSlash } from '../config/contact';
@@ -13,6 +14,7 @@ import {
 } from '../blog/posts';
 import { SpanishOnlyNotice, usePrefs } from './prefs';
 import { formatDate } from './i18n/content';
+import { photoSrcSet } from '../utils/srcset';
 import BgDigit from './BgDigit';
 
 const SITE_URL = 'https://36web.es';
@@ -38,6 +40,8 @@ export function PostCard({ post }: { post: BlogPost }) {
       <div className='aspect-[3/2] overflow-hidden bg-black'>
         <img
           src={post.image}
+          srcSet={photoSrcSet(post.image)}
+          sizes='(max-width: 767px) 92vw, 420px'
           alt={post.imageAlt}
           loading='lazy'
           className={`h-full w-full transition-transform duration-500 group-hover:scale-[1.03] ${
@@ -179,7 +183,7 @@ export function BlogIndex() {
 export default function BlogPostV2() {
   const { slug } = useParams<{ slug: string }>();
   const post = slug ? getPostBySlug(slug) : undefined;
-  const path = post ? getPostPath(post.slug) : BLOG_PATH;
+  const path = post ? getPostPath(post.slug) : '';
   const related = slug ? getRelatedPosts(slug, 3) : [];
   usePageMeta(path);
   const { t } = usePrefs();
@@ -225,7 +229,7 @@ export default function BlogPostV2() {
   }, [post]);
   useJsonLd('jsonld-blog-post', jsonLd);
 
-  if (!post) return <Navigate to={withSlash(BLOG_PATH)} replace />;
+  if (!post) return <NotFound />;
 
   return (
     <main className='rd rd-page'>
@@ -248,7 +252,14 @@ export default function BlogPostV2() {
 
       <div className='mx-auto max-w-[1100px] px-5 md:px-8'>
         <div className='overflow-hidden rounded-[1.5rem] border border-white/10 bg-black'>
-          <img src={post.image} alt={post.imageAlt} className='aspect-[16/7] w-full object-cover' />
+          <img
+            src={post.image}
+            srcSet={photoSrcSet(post.image)}
+            sizes='(max-width: 1100px) 92vw, 1040px'
+            alt={post.imageAlt}
+            {...{ fetchpriority: 'high' }}
+            className='aspect-[16/7] w-full object-cover'
+          />
         </div>
       </div>
 

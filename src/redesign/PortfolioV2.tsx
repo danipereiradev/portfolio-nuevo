@@ -10,6 +10,7 @@ import {
 import { APP_PROJECTS, appImage, type AppProject } from '../data/appProjects';
 import { CASES, CASES_PATH } from './cases';
 import { usePrefs } from './prefs';
+import { photoSrcSet } from '../utils/srcset';
 import { usePortfolioText } from './i18n/content';
 import { PORTFOLIO_EN } from './i18n/portfolioEn';
 import BgDigit from './BgDigit';
@@ -38,11 +39,13 @@ function ProjectCard({ p }: { p: PortfolioPageProject }) {
   const hasCase = Boolean(caseSlug && CASES.some((c) => c.slug === caseSlug));
   const href = hasCase ? `${CASES_PATH}/${caseSlug}` : p.url;
   const ext = hasCase ? {} : { target: '_blank', rel: PORTFOLIO_PROJECT_LINK_REL };
-  return (
-    <a href={href} {...ext} className='rd-card group flex h-full flex-col overflow-hidden'>
+  const inner = (
+    <>
       <div className='aspect-[3/2] overflow-hidden bg-black'>
         <img
           src={p.image}
+          srcSet={photoSrcSet(p.image)}
+          sizes='(max-width: 767px) 92vw, 640px'
           alt={t(`Web de ${p.name}`, `${p.name} website`)}
           loading='lazy'
           className='h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.02]'
@@ -63,7 +66,14 @@ function ProjectCard({ p }: { p: PortfolioPageProject }) {
           ) : null}
         </div>
       </div>
+    </>
+  );
+  return href ? (
+    <a href={href} {...ext} className='rd-card group flex h-full flex-col overflow-hidden'>
+      {inner}
     </a>
+  ) : (
+    <article className='rd-card group flex h-full flex-col overflow-hidden'>{inner}</article>
   );
 }
 

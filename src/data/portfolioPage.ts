@@ -7,13 +7,14 @@ export type PortfolioPageProject = {
   sector: string;
   description: string;
   image: string;
-  url: string;
+  /** Sin url, la tarjeta se muestra sin enlace. */
+  url?: string;
 };
 
 export const PORTFOLIO_PROJECT_LINK_REL =
   'nofollow noopener noreferrer';
 
-/** Proyectos reales con URL pública. Sin demos de sector. */
+/** Proyectos reales. Sin demos de sector. */
 export const PORTFOLIO_PAGE_PROJECTS: readonly PortfolioPageProject[] = [
   {
     id: 'beachvans',
@@ -83,7 +84,6 @@ export const PORTFOLIO_PAGE_PROJECTS: readonly PortfolioPageProject[] = [
     description:
       'Blog de viajes con galería y estructura pensada para buscadores.',
     image: '/img/portfolio/new/elefantes.webp',
-    url: 'https://elviajedeloselefantes.com',
   },
   {
     id: 'detectives',

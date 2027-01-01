@@ -424,7 +424,6 @@ const Portfolio = ({
       image: '/img/portfolio/new/elefantes.webp',
       product: SITE_WEB_LABEL,
       productHref: SITE_WEB_PATH,
-      url: 'https://elviajedeloselefantes.com',
       nofollow: true,
       exito: t('portfolio.elefantes.desc'),
     },

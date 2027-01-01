@@ -1,9 +1,6 @@
 /** URL de retorno tras el pago. En Stripe Payment Link, usarla como success URL. */
 export const PAYMENT_SUCCESS_PATH = '/pago/gracias';
 
-/** Gracias de la oferta de lanzamiento 590 €. Success URL del Payment Link. */
-export const PAYMENT_LAUNCH_SUCCESS_PATH = '/pago/gracias/web-299';
-
 export const PAYMENT_ROBOTS = 'noindex, nofollow, noarchive';
 
 export type ThankYouPage = {
@@ -19,12 +16,6 @@ export const THANK_YOU_PAGES = {
     title: 'Pago recibido | 36web',
     heading: 'Pago recibido',
     body: 'Gracias. Hemos recibido tu pago. En breve la persona encargada de tu proyecto se pondrá en contacto contigo.',
-  },
-  'web-299': {
-    path: PAYMENT_LAUNCH_SUCCESS_PATH,
-    title: 'Reserva recibida | 36web',
-    heading: 'Gracias por reservar tu web profesional con 36web',
-    body: 'En breve la persona encargada de tu proyecto se pondrá en contacto contigo.',
   },
   'bono-tecnico-3h': {
     path: '/pago/gracias/bono-tecnico-3h',
@@ -83,14 +74,14 @@ export type PaymentType = 'one_time' | 'subscription';
 /** Por ahora solo mensual. Se puede ampliar el modelo más adelante. */
 export type BillingInterval = 'monthly';
 
-export type PricingMode = 'fixed' | 'hourly' | 'setup_subscription';
+export type PricingMode = 'fixed' | 'setup_subscription';
 
 export type PaymentConfig = {
   id: string;
   clientName: string;
   serviceName: string;
   description: string;
-  /** Importe SIN IVA, en euros. Si pricingMode es hourly, es el precio por hora. */
+  /** Importe SIN IVA, en euros. */
   amount: number;
   /** Porcentaje de IVA. Ejemplo: 21 = 21%. */
   vatRate: number;
@@ -122,7 +113,6 @@ export const MAINTENANCE_PACK_6H_ID = 'paquete-mantenimiento-6h';
 export const MAINTENANCE_PACK_10H_ID = 'paquete-mantenimiento-10h';
 export const MAINTENANCE_PLAN_WEB_ID = 'mantenimiento-web';
 export const MAINTENANCE_PLAN_NEGOCIO_ID = 'mantenimiento-negocio';
-export const MAINTENANCE_PLAN_ECOMMERCE_ID = 'mantenimiento-ecommerce';
 
 export const GOOGLE_ADS_PAYMENT_ID = 'google-ads';
 export const GOOGLE_ADS_SETUP_AMOUNT = 250;
@@ -144,16 +134,6 @@ export const MAINTENANCE_INFRA_SUCCESS_PATH =
 export const HOUR_PACK_VALIDITY_MONTHS = 6;
 
 export const paymentPath = (id: string): string => `/pago/${id}`;
-
-/** Tarifa del paquete de horas, sin IVA. */
-export const HOURLY_RATE = 35;
-
-export const HOURLY_PAYMENT_ID = 'paquete-horas';
-
-export const HOURLY_MIN_HOURS = 1;
-
-/** Tope de Stripe en Payment Links con quantity. */
-export const HOURLY_MAX_HOURS = 99;
 
 const hourPackIncludes = (hours: number): string[] => [
   `${hours} horas de trabajo en tu web`,
@@ -201,50 +181,6 @@ export const paymentConfigs: Record<string, PaymentConfig> = {
     ],
     conditions:
       '*Servicio con permanencia mínima de 6 meses.\nLa suscripción se renueva mensualmente y, una vez cumplido el periodo mínimo, puede cancelarse según las condiciones acordadas.',
-  },
-  'reserva-web-profesional-esencial': {
-    id: 'reserva-web-profesional-esencial',
-    clientName: 'Oferta de lanzamiento',
-    serviceName: 'Reserva — Web profesional',
-    description:
-      'Reserva de 99 € + IVA para la web profesional de lanzamiento (Por 590 € + IVA). El resto (491 € + IVA) se paga antes de la publicación. Queda lista en 1–2 semanas desde que nos entregas la información de tu negocio.',
-    amount: 99,
-    vatRate: 21,
-    paymentType: 'one_time',
-    // Success URL en Stripe: https://36web.es/pago/gracias/web-299
-    stripePaymentLink: 'https://buy.stripe.com/5kQ9ATcWL0Y0dfDaFI4AU01',
-    includes: [
-      'Reserva para empezar el proyecto',
-      'Web profesional Por 590 € + IVA',
-      'Tú entregas logo, textos y fotos',
-      'Hosting incluido. El dominio lo pagas tú: 12 € al año, a tu nombre',
-      'Lista en 1–2 semanas desde que nos entregas la información de tu negocio',
-      'Sin permanencia. La web es tuya',
-    ],
-    conditions:
-      '*El importe de esta página es solo la reserva (99 € + IVA).\nEl resto (491 € + IVA) se paga antes de la publicación.',
-  },
-  [HOURLY_PAYMENT_ID]: {
-    id: HOURLY_PAYMENT_ID,
-    clientName: '',
-    serviceName: 'Paquete de horas',
-    description:
-      'Bolsa de horas de diseño y desarrollo a 35 €/h + IVA. Indica las horas acordadas y paga el total correspondiente.',
-    amount: HOURLY_RATE,
-    vatRate: 21,
-    paymentType: 'one_time',
-    pricingMode: 'hourly',
-    // Payment Link de Stripe: producto de 35 € SIN IVA, IVA 21 %, cantidad por URL.
-    // Success URL: https://36web.es/pago/gracias
-    // Desactivar «los clientes pueden ajustar la cantidad»: la pone esta página.
-    stripePaymentLink: '',
-    includes: [
-      'Horas de diseño y desarrollo',
-      'Tarifa 35 €/h + IVA',
-      'Pago único según las horas que indiques',
-    ],
-    conditions:
-      '*El precio es 35 € por hora, sin IVA.\nEl IVA (21 %) se aplica sobre el subtotal.\nLas horas se cobran en bloques enteros (mínimo 1).',
   },
   [MAINTENANCE_PACK_3H_ID]: {
     id: MAINTENANCE_PACK_3H_ID,
@@ -336,29 +272,6 @@ export const paymentConfigs: Record<string, PaymentConfig> = {
     excludes: monthlyMaintenanceExcludes(2),
     cta: 'Activar mantenimiento mensual',
     conditions: monthlyMaintenanceConditions,
-  },
-  [MAINTENANCE_PLAN_ECOMMERCE_ID]: {
-    id: MAINTENANCE_PLAN_ECOMMERCE_ID,
-    clientName: '',
-    serviceName: 'Mantenimiento Ecommerce',
-    description:
-      'Mantenimiento mensual para WooCommerce, Shopify, Prestashop y otras tiendas. Desde 149 € + IVA/mes, según la tienda.',
-    amount: 149,
-    vatRate: 21,
-    paymentType: 'subscription',
-    billingInterval: 'monthly',
-    stripePaymentLink: '',
-    includes: [
-      'Revisión técnica',
-      'Checkout, pagos y pedidos',
-      'Actualizaciones e integraciones',
-      'Copias cuando corresponda',
-      'Rendimiento',
-      'Soporte prioritario',
-      'Hasta 2 horas mensuales para soporte y pequeños cambios (no acumulables)',
-    ],
-    conditions:
-      '*Precio de partida. Antes de aceptar el mantenimiento revisamos tu tienda para confirmar que este plan encaja.\nSin permanencia. Pago mensual. Puedes cancelar.',
   },
   'mantenimiento-base': {
     id: 'mantenimiento-base',
@@ -493,31 +406,6 @@ export const getPaymentTotals = (payment: PaymentConfig) => {
     payment.vatRate,
   );
   return { vatAmount, total };
-};
-
-export const clampHours = (hours: number): number =>
-  Math.min(HOURLY_MAX_HOURS, Math.max(HOURLY_MIN_HOURS, hours));
-
-export const parseHours = (raw: string): number | null => {
-  const n = Number.parseInt(raw, 10);
-  if (!Number.isFinite(n) || n < HOURLY_MIN_HOURS) return null;
-  return clampHours(n);
-};
-
-export const getHourlyTotals = (hours: number, payment: PaymentConfig) => {
-  const amount = Math.round(hours * payment.amount * 100) / 100;
-  return { amount, ...getTotalsFromNet(amount, payment.vatRate) };
-};
-
-/** Stripe Payment Link: quantity = horas (el producto debe ser 1 hora a 35 € + IVA). */
-export const buildStripeHoursCheckoutUrl = (
-  paymentLink: string,
-  hours: number,
-): string => {
-  const url = new URL(paymentLink);
-  url.searchParams.set('quantity', String(hours));
-  url.searchParams.set('client_reference_id', `paquete-horas-${hours}`);
-  return url.toString();
 };
 
 const NBSP = '\u00A0';
