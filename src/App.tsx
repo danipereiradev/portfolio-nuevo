@@ -4,7 +4,6 @@ import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { useScrollToHash } from './hooks/useScrollToHash';
 import { useLandingScrollDepth } from './hooks/useLandingScrollDepth';
 import { LanguageProvider } from './contexts/LanguageContext';
-import { ContactModalProvider, useContactModal } from './contexts/ContactModalContext';
 import './redesign/redesign.css';
 import './home/home.css';
 import './home/pages.css';
@@ -53,7 +52,6 @@ const CondicionesDelProyecto = lazy(
 const LegalDocument = lazy(() => import('./redesign/LegalV2'));
 const TrabajaConNosotros = lazy(() => import('./pages/TrabajaConNosotros'));
 const PortfolioPage = lazy(() => import('./redesign/PortfolioV2'));
-const ContactFormModal = lazy(() => import('./components/ContactFormModal'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 const Gracias = lazy(() => import('./pages/Gracias'));
 const Maintenance = lazy(() => import('./pages/Maintenance'));
@@ -77,8 +75,6 @@ const PageFallback = () => (
 function AppContent() {
   useScrollToHash();
   useLandingScrollDepth();
-  const { isOpen } = useContactModal();
-
   return (
     <>
       <div
@@ -165,11 +161,6 @@ function AppContent() {
 
         <HomeFooter />
       </div>
-      {isOpen ? (
-        <Suspense fallback={null}>
-          <ContactFormModal />
-        </Suspense>
-      ) : null}
       <BackToTopButton />
       <WhatsAppButton />
     </div>
@@ -195,10 +186,8 @@ function App() {
   return (
     <LanguageProvider>
       <PrefsProvider>
-        <ContactModalProvider>
-          <AppContent />
-          <MeasurementConsent />
-        </ContactModalProvider>
+        <AppContent />
+        <MeasurementConsent />
       </PrefsProvider>
     </LanguageProvider>
   );

@@ -131,7 +131,7 @@ export const MAINTENANCE_PLANS: MaintenancePlan[] = [
       'Cambios de contenido y nuevas funcionalidades se presupuestan aparte.',
     ],
     cta: 'Contratar',
-    ctaHref: PLAN_WEB_URL,
+    ctaHref: `#${MAINTENANCE_CONTACT_ID}`,
   },
   {
     id: 'negocio',
@@ -153,7 +153,7 @@ export const MAINTENANCE_PLANS: MaintenancePlan[] = [
     ],
     notes: ['No acumulable.'],
     cta: 'Contratar',
-    ctaHref: PLAN_NEGOCIO_URL,
+    ctaHref: `#${MAINTENANCE_CONTACT_ID}`,
   },
   {
     id: 'ecommerce',
