@@ -1,9 +1,9 @@
 # Foto del SEO antes del rediseño
 
-Tomada el 26 de diciembre de 2026 sobre `main` (`5a77b7a`), con las 33 URLs del sitemap.
+Tomada el 1 de enero de 2027 sobre `main` (`311be1f`), con las 26 URLs del sitemap. Sustituye a la del 26 de diciembre, anterior a quitar las páginas de ciudad.
 
 - `estatico.json`: lo que hay en el HTML sin ejecutar JavaScript. Es la referencia de `npm run seo:compare`.
-- `renderizado.json`: lo mismo visto en el navegador, con H2, enlaces y palabras reales de cada página.
+- `renderizado.json`: la foto del 26 de diciembre en el navegador, con H2, enlaces y palabras reales de cada página.
 
 ## Comparar
 

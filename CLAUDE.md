@@ -18,15 +18,14 @@ Web de 36web (https://36web.es): React, Vite y Tailwind, publicada en Netlify. E
 |---|---|
 | Home | `src/redesign/homeContent.ts` y `src/redesign/HomeV2.tsx` |
 | Servicios | `src/redesign/services.ts` |
-| Ciudades | `src/data/localWebCities.ts` |
 | Casos de éxito | `src/redesign/cases.ts` |
 | Portfolio | `src/data/portfolioPage.ts` |
 | Contacto | `src/redesign/ContactV2.tsx` |
 | Blog | `src/blog/posts.tsx` |
-| Title y description | `src/seo/pagesMeta.json`; los de ciudad, también en `src/data/localWebCities.ts` |
+| Title y description | `src/seo/pagesMeta.json` |
 | Inglés | `src/redesign/i18n/` y los textos `en` dentro de cada componente |
 
-**El HTML estático va aparte.** Google y los buscadores de IA leen el que genera `scripts/prerender-meta.mjs`. Algunos textos de la home y de los servicios están copiados a mano en `src/seo/siteSnapshot.ts`: si cambias uno en React, cámbialo también ahí.
+**El HTML estático sale de React.** `scripts/prerender-meta.mjs` pinta cada página con sus componentes (`src/entry-server.tsx`), así que el copy solo se cambia en un sitio. Todo lo que tenga que leer Google debe salir en ese primer pintado, sin esperar a `useEffect`.
 
 `src/redesign/` es el diseño en uso. Varias páginas de `src/pages/` y `src/components/` son del anterior: mira en `src/App.tsx` qué componente usa cada ruta antes de editar.
 
@@ -43,8 +42,6 @@ npm run seo:compare
 ```
 
 `npm run check` ya daba un error de ESLint en `src/pages/Home.tsx` antes del rediseño. No añadas otros.
-
-Si tocas ciudades, ejecuta también `npm run local-web:similar`.
 
 ## Vista previa
 

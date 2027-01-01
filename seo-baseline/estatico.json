@@ -15,27 +15,32 @@
       "Clientes que se quedan.",
       "La confianza se gana trabajando.",
       "Hablemos claro.",
-      "¿Revisamos tu web gratis?"
+      "¿Revisamos tu web gratis?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
       "/casos-de-exito/",
-      "/casos-de-exito/camisetas-ahora/",
-      "/casos-de-exito/carper-sonido/",
-      "/casos-de-exito/hatena/",
+      "/casos-de-exito/camisetas-ahora",
+      "/casos-de-exito/carper-sonido",
+      "/casos-de-exito/hatena",
       "/contacto/",
       "/diseno-web/",
-      "/diseno-web/alcala-de-henares/",
-      "/diseno-web/coslada/",
-      "/diseno-web/logrono/",
-      "/diseno-web/madrid/",
-      "/diseno-web/san-fernando-de-henares/",
-      "/diseno-web/torrejon-de-ardoz/",
-      "/diseno-web/vigo/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
       "/servicios/geo/",
       "/servicios/redes-sociales/",
       "/servicios/sem/",
       "/servicios/seo/",
+      "/terminos-y-condiciones/",
       "/tiendas-online/",
+      "/trabaja-con-nosotros/",
       "/tranquilidad-digital/"
     ],
     "schema": [
@@ -46,7 +51,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 756
+    "words": 960
   },
   "/aplicaciones/": {
     "title": "Desarrollo de aplicaciones web y móviles a medida | 36web",
@@ -57,17 +62,36 @@
       "DESARROLLO DE APLICACIONES WEB Y MÓVILES A MEDIDA."
     ],
     "h2": [
-      "Qué incluye el servicio de Aplicaciones",
-      "Preguntas frecuentes: Aplicaciones",
-      "¿Revisamos tu web gratis?"
+      "Definición",
+      "Diseño de producto",
+      "Datos y lógica",
+      "Integraciones",
+      "Web, Android e iOS",
+      "Pruebas y lanzamiento",
+      "¿Empezamos con Aplicaciones?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
       "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
       "/contacto/",
       "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
       "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
       "/servicios/seo/",
-      "/tiendas-online/"
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "City",
@@ -77,7 +101,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 364
+    "words": 444
   },
   "/aviso-legal/": {
     "title": "Aviso Legal | 36web",
@@ -85,10 +109,45 @@
     "canonical": "https://36web.es/aviso-legal/",
     "robots": null,
     "h1": [
+      "AVISO LEGAL.",
       "Aviso Legal"
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "1. Datos Identificativos",
+      "2. Objeto",
+      "3. Condiciones de Uso",
+      "4. Responsabilidad",
+      "5. Propiedad Intelectual",
+      "6. Enlaces",
+      "7. Protección de Datos",
+      "8. Modificaciones",
+      "9. Legislación Aplicable",
+      "10. Contacto",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -97,7 +156,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 19
+    "words": 596
   },
   "/blog/": {
     "title": "36blog: diseño web, SEO y marketing para negocios | 36web",
@@ -105,15 +164,35 @@
     "canonical": "https://36web.es/blog/",
     "robots": null,
     "h1": [
-      "36blog: diseño web, SEO y marketing para negocios"
+      "36 BLOG."
     ],
     "h2": [
-      "10 errores al contratar una página web (y cómo evitarlos)",
-      "Cuánto cuesta una página web profesional en 2026"
+      "¿Prefieres que te lo hagamos?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
-      "/blog/cuanto-cuesta-una-pagina-web-profesional/",
-      "/blog/errores-al-contratar-una-pagina-web/"
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/blog/cuanto-cuesta-una-pagina-web-profesional",
+      "/blog/errores-al-contratar-una-pagina-web",
+      "/casos-de-exito/",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "City",
@@ -123,7 +202,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 90
+    "words": 315
   },
   "/blog/cuanto-cuesta-una-pagina-web-profesional/": {
     "title": "Cuánto cuesta una página web profesional en 2026 | 36web",
@@ -140,12 +219,35 @@
       "Qué no entra (y conviene saberlo)",
       "Página web barata, plantilla o a medida",
       "Cómo se paga y cuánto tarda",
-      "¿Cuánto cuesta una página web en Madrid en 2026?"
+      "¿Cuánto cuesta una página web en Madrid en 2026?",
+      "Más del 36blog.",
+      "¿Hablamos de tu web?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
       "/blog/",
+      "/blog/errores-al-contratar-una-pagina-web",
+      "/casos-de-exito/",
+      "/contacto/",
       "/diseno-web",
-      "/tiendas-online"
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "BlogPosting",
@@ -159,7 +261,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 795
+    "words": 1055
   },
   "/blog/errores-al-contratar-una-pagina-web/": {
     "title": "10 errores al contratar una página web | 36web",
@@ -181,17 +283,39 @@
       "9. Olvidar lo legal: cookies y privacidad",
       "10. No pedir ejemplos ni referencias reales",
       "Checklist antes de firmar",
-      "Preguntas frecuentes"
+      "Preguntas frecuentes",
+      "Más del 36blog.",
+      "¿Hablamos de tu web?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
       "/blog/",
       "/blog/cuanto-cuesta-una-pagina-web-profesional",
       "/casos-de-exito",
+      "/casos-de-exito/",
       "/contacto",
+      "/contacto/",
       "/diseno-web",
+      "/diseno-web/",
       "/mantenimiento-web",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
       "/servicios/seo",
-      "/tiendas-online"
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "Answer",
@@ -208,7 +332,7 @@
       "ProfessionalService",
       "Question"
     ],
-    "words": 1200
+    "words": 1458
   },
   "/casos-de-exito/": {
     "title": "Casos de éxito de diseño web, eCommerce y SEO | 36web",
@@ -216,10 +340,40 @@
     "canonical": "https://36web.es/casos-de-exito/",
     "robots": null,
     "h1": [
-      "Casos de éxito de diseño web, eCommerce y SEO"
+      "NEGOCIOS QUE CRECEN CON NOSOTROS."
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "Camisetas Ahora",
+      "Hatena",
+      "Carper Sonido",
+      "¿El próximo caso es el tuyo?",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/casos-de-exito/camisetas-ahora",
+      "/casos-de-exito/carper-sonido",
+      "/casos-de-exito/hatena",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -228,7 +382,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 34
+    "words": 317
   },
   "/casos-de-exito/camisetas-ahora/": {
     "title": "Caso Camisetas Ahora: tienda online desde Logroño | 36web",
@@ -236,10 +390,38 @@
     "canonical": "https://36web.es/casos-de-exito/camisetas-ahora/",
     "robots": null,
     "h1": [
-      "Caso Camisetas Ahora: tienda online desde Logroño"
+      "DE TALLER LOCAL A TODA ESPAÑA."
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "El reto.",
+      "Paso a paso, sin humo.",
+      "Una tienda online que vende prendas personalizadas en toda España.",
+      "¿El próximo caso es el tuyo?",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/casos-de-exito/hatena",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -248,7 +430,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 31
+    "words": 431
   },
   "/casos-de-exito/carper-sonido/": {
     "title": "Caso Carper Sonido: primeros en Google en Vigo | 36web",
@@ -256,10 +438,39 @@
     "canonical": "https://36web.es/casos-de-exito/carper-sonido/",
     "robots": null,
     "h1": [
-      "Caso Carper Sonido: primeros en Google en Vigo"
+      "EL SONIDO QUE SUENA EN VIGO."
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "Cuando buscan, salen ellos.",
+      "El reto.",
+      "Paso a paso, sin humo.",
+      "Una referencia en Google para sonido y eventos en Vigo.",
+      "¿El próximo caso es el tuyo?",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/casos-de-exito/camisetas-ahora",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -268,7 +479,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 35
+    "words": 477
   },
   "/casos-de-exito/hatena/": {
     "title": "Caso Hatena: SEO local para una clínica en Ourense | 36web",
@@ -276,10 +487,38 @@
     "canonical": "https://36web.es/casos-de-exito/hatena/",
     "robots": null,
     "h1": [
-      "Caso Hatena: SEO local para una clínica en Ourense"
+      "DE NO SALIR EN GOOGLE A AGENDA LLENA."
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "El reto.",
+      "Paso a paso, sin humo.",
+      "Una agenda prácticamente llena todos los días.",
+      "¿El próximo caso es el tuyo?",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/casos-de-exito/carper-sonido",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -288,7 +527,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 35
+    "words": 404
   },
   "/condiciones-del-proyecto/": {
     "title": "Condiciones del proyecto | 36web",
@@ -296,10 +535,41 @@
     "canonical": "https://36web.es/condiciones-del-proyecto/",
     "robots": null,
     "h1": [
-      "Condiciones del proyecto"
+      "CÓMO SE CONTRATA Y SE PAGA."
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "Lo que aplica a todos",
+      "Condiciones por servicio",
+      "Publicación, propiedad y garantía",
+      "¿Dudas sobre cómo se paga tu caso?",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/contacto/",
+      "/diseno-web",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/pago/google-ads",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones",
+      "/terminos-y-condiciones/",
+      "/tiendas-online",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -308,7 +578,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 26
+    "words": 1159
   },
   "/contacto/": {
     "title": "Contacto | Cuéntanos tu proyecto | 36web",
@@ -316,10 +586,33 @@
     "canonical": "https://36web.es/contacto/",
     "robots": null,
     "h1": [
-      "Contacto | Cuéntanos tu proyecto"
+      "¿Qué le falta a tu negocio ?"
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -328,7 +621,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 27
+    "words": 252
   },
   "/diseno-web/": {
     "title": "Diseño web a medida para empresas | 36web",
@@ -339,25 +632,40 @@
       "DISEÑO WEB A MEDIDA PARA EMPRESAS."
     ],
     "h2": [
-      "Cómo trabajamos",
-      "Qué incluye el servicio de Diseño web",
-      "Preguntas frecuentes: Diseño web",
-      "¿Revisamos tu web gratis?"
+      "Llamada",
+      "Propuesta",
+      "Diseño",
+      "Publicación",
+      "Diseño a medida",
+      "Versión móvil",
+      "Contacto directo",
+      "Base SEO técnica",
+      "Editor sencillo",
+      "Publicación completa",
+      "¿Empezamos con Diseño web?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
       "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
       "/contacto/",
-      "/diseno-web/alcala-de-henares/",
-      "/diseno-web/coslada/",
-      "/diseno-web/logrono/",
-      "/diseno-web/madrid/",
-      "/diseno-web/san-fernando-de-henares/",
-      "/diseno-web/torrejon-de-ardoz/",
-      "/diseno-web/vigo/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
       "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
       "/servicios/sem/",
       "/servicios/seo/",
-      "/tiendas-online/"
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "City",
@@ -367,348 +675,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 514
-  },
-  "/diseno-web/alcala-de-henares/": {
-    "title": "Diseño web en Alcalá de Henares para negocios | 36web",
-    "description": "Diseño web en Alcalá de Henares para autónomos, comercio del casco, clínicas y profesionales. Precio y plazos por escrito.",
-    "canonical": "https://36web.es/diseno-web/alcala-de-henares/",
-    "robots": null,
-    "h1": [
-      "Diseño web en Alcalá de Henares"
-    ],
-    "h2": [
-      "Una web para tu negocio en Alcalá de Henares.",
-      "Trabajamos con negocios de Alcalá de Henares y del Corredor del Henares",
-      "Qué suele necesitar un negocio de Alcalá de Henares en su web",
-      "Sectores con los que trabajamos en Alcalá de Henares",
-      "Qué incluye tu página web",
-      "Para autónomos, pymes y empresas",
-      "Así puede quedar tu web en Alcalá de Henares",
-      "Nuestros clientes están contentos con cómo lo hacemos",
-      "Cómo trabajamos",
-      "Diseño web, tienda o mantenimiento",
-      "Otras páginas de diseño web",
-      "Preguntas de diseño web en Alcalá de Henares",
-      "Cuéntanos tu negocio en Alcalá. Te llamamos."
-    ],
-    "links": [
-      "/",
-      "/diseno-web/",
-      "/diseno-web/san-fernando-de-henares/",
-      "/diseno-web/torrejon-de-ardoz/",
-      "/mantenimiento-web/",
-      "/tiendas-online/",
-      "/trabaja-con-nosotros/"
-    ],
-    "schema": [
-      "AdministrativeArea",
-      "Answer",
-      "BreadcrumbList",
-      "City",
-      "Country",
-      "FAQPage",
-      "ListItem",
-      "OpeningHoursSpecification",
-      "Person",
-      "PostalAddress",
-      "ProfessionalService",
-      "Question",
-      "Service"
-    ],
-    "words": 1007
-  },
-  "/diseno-web/coslada/": {
-    "title": "Diseño web en Coslada | Páginas web para empresas | 36web",
-    "description": "Diseño de páginas web en Coslada para comercios, logística, oficios y clínicas. Atención directa en el Corredor del Henares y propuesta por escrito.",
-    "canonical": "https://36web.es/diseno-web/coslada/",
-    "robots": null,
-    "h1": [
-      "Diseño web en Coslada"
-    ],
-    "h2": [
-      "Una web para tu negocio en Coslada.",
-      "Trabajamos con negocios de Coslada y del Corredor del Henares",
-      "Qué suele necesitar un negocio de Coslada en su web",
-      "Sectores con los que trabajamos en Coslada",
-      "Qué incluye tu página web",
-      "Para autónomos, pymes y empresas",
-      "Así puede quedar tu web en Coslada",
-      "Nuestros clientes están contentos con cómo lo hacemos",
-      "Cómo trabajamos",
-      "Diseño web, tienda o mantenimiento",
-      "Otras páginas de diseño web",
-      "Preguntas de diseño web en Coslada",
-      "Cuéntanos tu negocio en Coslada. Te llamamos."
-    ],
-    "links": [
-      "/",
-      "/diseno-web/",
-      "/diseno-web/madrid/",
-      "/diseno-web/san-fernando-de-henares/",
-      "/diseno-web/torrejon-de-ardoz/",
-      "/mantenimiento-web/",
-      "/tiendas-online/",
-      "/trabaja-con-nosotros/"
-    ],
-    "schema": [
-      "AdministrativeArea",
-      "Answer",
-      "BreadcrumbList",
-      "City",
-      "Country",
-      "FAQPage",
-      "ListItem",
-      "OpeningHoursSpecification",
-      "Person",
-      "PostalAddress",
-      "ProfessionalService",
-      "Question",
-      "Service"
-    ],
-    "words": 1002
-  },
-  "/diseno-web/logrono/": {
-    "title": "Diseño web y tiendas online en Logroño | 36web",
-    "description": "Diseño de páginas web y tiendas online en Logroño. Hicimos la tienda de Camisetas Ahora, que pasó de taller en Logroño a vender en toda España.",
-    "canonical": "https://36web.es/diseno-web/logrono/",
-    "robots": null,
-    "h1": [
-      "Diseño web en Logroño"
-    ],
-    "h2": [
-      "Una web para tu negocio en Logroño.",
-      "Trabajamos con negocios de Logroño y su entorno",
-      "Qué suele necesitar un negocio de Logroño en su web",
-      "Sectores con los que trabajamos en Logroño",
-      "Qué incluye tu página web",
-      "Para autónomos, pymes y empresas",
-      "Así puede quedar tu web en Logroño",
-      "Nuestros clientes están contentos con cómo lo hacemos",
-      "Cómo trabajamos",
-      "Diseño web, tienda o mantenimiento",
-      "Preguntas de diseño web en Logroño",
-      "Cuéntanos tu negocio en Logroño. Te llamamos."
-    ],
-    "links": [
-      "/",
-      "/diseno-web/",
-      "/mantenimiento-web/",
-      "/tiendas-online/",
-      "/trabaja-con-nosotros/"
-    ],
-    "schema": [
-      "AdministrativeArea",
-      "Answer",
-      "BreadcrumbList",
-      "City",
-      "Country",
-      "FAQPage",
-      "ListItem",
-      "OpeningHoursSpecification",
-      "Person",
-      "PostalAddress",
-      "ProfessionalService",
-      "Question",
-      "Service"
-    ],
-    "words": 1158
-  },
-  "/diseno-web/madrid/": {
-    "title": "Diseño web en Madrid para autónomos y pymes | 36web",
-    "description": "Diseño web en Madrid para autónomos, despachos, clínicas y negocios de barrio. Atención directa. Precio y plazos por escrito.",
-    "canonical": "https://36web.es/diseno-web/madrid/",
-    "robots": null,
-    "h1": [
-      "Diseño web en Madrid"
-    ],
-    "h2": [
-      "Una web para tu negocio en Madrid.",
-      "Trabajamos con negocios de Madrid capital",
-      "Qué suele necesitar un negocio de Madrid en su web",
-      "Sectores con los que trabajamos en Madrid",
-      "Qué incluye tu página web",
-      "Para autónomos, pymes y empresas",
-      "Así puede quedar tu web en Madrid",
-      "Nuestros clientes están contentos con cómo lo hacemos",
-      "Cómo trabajamos",
-      "Diseño web, tienda o mantenimiento",
-      "Otras páginas de diseño web",
-      "Preguntas de diseño web en Madrid",
-      "Cuéntanos tu negocio en Madrid. Te llamamos."
-    ],
-    "links": [
-      "/",
-      "/diseno-web/",
-      "/diseno-web/alcala-de-henares/",
-      "/diseno-web/coslada/",
-      "/diseno-web/torrejon-de-ardoz/",
-      "/mantenimiento-web/",
-      "/tiendas-online/",
-      "/trabaja-con-nosotros/"
-    ],
-    "schema": [
-      "AdministrativeArea",
-      "Answer",
-      "BreadcrumbList",
-      "City",
-      "Country",
-      "FAQPage",
-      "ListItem",
-      "OpeningHoursSpecification",
-      "Person",
-      "PostalAddress",
-      "ProfessionalService",
-      "Question",
-      "Service"
-    ],
-    "words": 995
-  },
-  "/diseno-web/san-fernando-de-henares/": {
-    "title": "Diseño web en San Fernando de Henares | 36web",
-    "description": "Diseño web en San Fernando de Henares para autónomos, comercios y empresas de polígono. Atención directa. Precio por escrito.",
-    "canonical": "https://36web.es/diseno-web/san-fernando-de-henares/",
-    "robots": null,
-    "h1": [
-      "Diseño web en San Fernando de Henares"
-    ],
-    "h2": [
-      "Una web para tu negocio en San Fernando de Henares.",
-      "Trabajamos con negocios de San Fernando de Henares y del Corredor del Henares",
-      "Qué suele necesitar un negocio de San Fernando de Henares en su web",
-      "Sectores con los que trabajamos en San Fernando de Henares",
-      "Qué incluye tu página web",
-      "Para autónomos, pymes y empresas",
-      "Así puede quedar tu web en San Fernando de Henares",
-      "Nuestros clientes están contentos con cómo lo hacemos",
-      "Cómo trabajamos",
-      "Diseño web, tienda o mantenimiento",
-      "Otras páginas de diseño web",
-      "Preguntas de diseño web en San Fernando de Henares",
-      "Cuéntanos tu negocio en San Fernando. Te llamamos."
-    ],
-    "links": [
-      "/",
-      "/diseno-web/",
-      "/diseno-web/alcala-de-henares/",
-      "/diseno-web/coslada/",
-      "/diseno-web/torrejon-de-ardoz/",
-      "/mantenimiento-web/",
-      "/tiendas-online/",
-      "/trabaja-con-nosotros/"
-    ],
-    "schema": [
-      "AdministrativeArea",
-      "Answer",
-      "BreadcrumbList",
-      "City",
-      "Country",
-      "FAQPage",
-      "ListItem",
-      "OpeningHoursSpecification",
-      "Person",
-      "PostalAddress",
-      "ProfessionalService",
-      "Question",
-      "Service"
-    ],
-    "words": 1029
-  },
-  "/diseno-web/torrejon-de-ardoz/": {
-    "title": "Diseño web en Torrejón de Ardoz para negocios | 36web",
-    "description": "Diseño web en Torrejón de Ardoz para autónomos y empresas. Webs claras y rápidas, con precio y plazos por escrito.",
-    "canonical": "https://36web.es/diseno-web/torrejon-de-ardoz/",
-    "robots": null,
-    "h1": [
-      "Diseño web en Torrejón de Ardoz"
-    ],
-    "h2": [
-      "Una web para tu negocio en Torrejón de Ardoz.",
-      "Trabajamos con negocios de Torrejón de Ardoz y del Corredor del Henares",
-      "Qué suele necesitar un negocio de Torrejón de Ardoz en su web",
-      "Sectores con los que trabajamos en Torrejón de Ardoz",
-      "Qué incluye tu página web",
-      "Para autónomos, pymes y empresas",
-      "Así puede quedar tu web en Torrejón de Ardoz",
-      "Nuestros clientes están contentos con cómo lo hacemos",
-      "Cómo trabajamos",
-      "Diseño web, tienda o mantenimiento",
-      "Otras páginas de diseño web",
-      "Preguntas de diseño web en Torrejón de Ardoz",
-      "Cuéntanos tu negocio en Torrejón. Te llamamos."
-    ],
-    "links": [
-      "/",
-      "/diseno-web/",
-      "/diseno-web/alcala-de-henares/",
-      "/diseno-web/coslada/",
-      "/diseno-web/san-fernando-de-henares/",
-      "/mantenimiento-web/",
-      "/tiendas-online/",
-      "/trabaja-con-nosotros/"
-    ],
-    "schema": [
-      "AdministrativeArea",
-      "Answer",
-      "BreadcrumbList",
-      "City",
-      "Country",
-      "FAQPage",
-      "ListItem",
-      "OpeningHoursSpecification",
-      "Person",
-      "PostalAddress",
-      "ProfessionalService",
-      "Question",
-      "Service"
-    ],
-    "words": 1041
-  },
-  "/diseno-web/vigo/": {
-    "title": "Diseño web en Vigo | Páginas web con SEO | 36web",
-    "description": "Diseño de páginas web en Vigo con SEO desde el primer día. Carper Sonido, cliente de Vigo, sale primero en Google en sus búsquedas. Propuesta por escrito.",
-    "canonical": "https://36web.es/diseno-web/vigo/",
-    "robots": null,
-    "h1": [
-      "Diseño web en Vigo"
-    ],
-    "h2": [
-      "Una web para tu negocio en Vigo.",
-      "Trabajamos con negocios de Vigo y del Área de Vigo",
-      "Qué suele necesitar un negocio de Vigo en su web",
-      "Sectores con los que trabajamos en Vigo",
-      "Qué incluye tu página web",
-      "Para autónomos, pymes y empresas",
-      "Así puede quedar tu web en Vigo",
-      "Nuestros clientes están contentos con cómo lo hacemos",
-      "Cómo trabajamos",
-      "Diseño web, tienda o mantenimiento",
-      "Preguntas de diseño web en Vigo",
-      "Cuéntanos tu negocio en Vigo. Te llamamos."
-    ],
-    "links": [
-      "/",
-      "/diseno-web/",
-      "/mantenimiento-web/",
-      "/tiendas-online/",
-      "/trabaja-con-nosotros/"
-    ],
-    "schema": [
-      "AdministrativeArea",
-      "Answer",
-      "BreadcrumbList",
-      "City",
-      "Country",
-      "FAQPage",
-      "ListItem",
-      "OpeningHoursSpecification",
-      "Person",
-      "PostalAddress",
-      "ProfessionalService",
-      "Question",
-      "Service"
-    ],
-    "words": 1149
+    "words": 560
   },
   "/mantenimiento-web/": {
     "title": "Mantenimiento web en Torrejón y Corredor del Henares | 36web",
@@ -719,23 +686,37 @@
       "MANTENIMIENTO WEB EN TORREJÓN Y EL CORREDOR DEL HENARES."
     ],
     "h2": [
-      "Qué incluye el servicio de Mantenimiento web",
+      "Actualizaciones",
+      "Copias y seguridad",
+      "Arreglos",
+      "Pequeños cambios",
+      "Tiendas y apps",
+      "Horas claras",
       "Mantenimiento web en Torrejón, Coslada, San Fernando y Alcalá",
-      "Preguntas frecuentes: Mantenimiento web",
-      "¿Revisamos tu web gratis?"
+      "¿Empezamos con Mantenimiento web?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
       "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
       "/contacto/",
       "/diseno-web/",
-      "/diseno-web/alcala-de-henares/",
-      "/diseno-web/coslada/",
-      "/diseno-web/madrid/",
-      "/diseno-web/san-fernando-de-henares/",
-      "/diseno-web/torrejon-de-ardoz/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
       "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
       "/servicios/seo/",
-      "/tiendas-online/"
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "City",
@@ -745,7 +726,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 546
+    "words": 598
   },
   "/politica-de-cookies/": {
     "title": "Política de Cookies | 36web",
@@ -753,10 +734,40 @@
     "canonical": "https://36web.es/politica-de-cookies/",
     "robots": null,
     "h1": [
+      "POLÍTICA DE COOKIES.",
       "Política de Cookies"
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "¿Qué son las cookies?",
+      "Tipos de cookies que utilizo",
+      "Gestión de cookies",
+      "Cookies de terceros",
+      "Consentimiento",
+      "Contacto",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -765,7 +776,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 17
+    "words": 528
   },
   "/politica-de-privacidad/": {
     "title": "Política de Privacidad | 36web",
@@ -773,10 +784,42 @@
     "canonical": "https://36web.es/politica-de-privacidad/",
     "robots": null,
     "h1": [
+      "POLÍTICA DE PRIVACIDAD.",
       "Política de Privacidad"
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "1. Responsable del Tratamiento",
+      "2. Información que Recopilo",
+      "3. Finalidad del Tratamiento",
+      "4. Base Legal",
+      "5. Conservación de Datos",
+      "6. Tus Derechos",
+      "7. Seguridad",
+      "9. Contacto",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -785,7 +828,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 21
+    "words": 467
   },
   "/portfolio/": {
     "title": "Portfolio de webs, tiendas y aplicaciones | 36web",
@@ -793,10 +836,37 @@
     "canonical": "https://36web.es/portfolio/",
     "robots": null,
     "h1": [
-      "Portfolio de webs, tiendas y aplicaciones"
+      "WEBS QUE YA ESTÁN TRABAJANDO."
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "¿Quieres una web así?",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/casos-de-exito/camisetas-ahora",
+      "/casos-de-exito/carper-sonido",
+      "/casos-de-exito/hatena",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -805,7 +875,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 29
+    "words": 599
   },
   "/servicios/": {
     "title": "Servicios de diseño web, SEO, SEM, GEO y redes | 36web",
@@ -813,10 +883,34 @@
     "canonical": "https://36web.es/servicios/",
     "robots": null,
     "h1": [
-      "Servicios de diseño web, SEO, SEM, GEO y redes"
+      "Todo lo digital, en un sitio."
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "¿No sabes cuál necesitas?",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -825,7 +919,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 31
+    "words": 314
   },
   "/servicios/geo/": {
     "title": "GEO: posicionamiento en ChatGPT, Gemini e IA | 36web",
@@ -836,17 +930,34 @@
       "GEO: POSICIONAMIENTO EN CHATGPT, GEMINI E IA."
     ],
     "h2": [
-      "Qué incluye el servicio de GEO",
-      "Preguntas frecuentes: GEO",
-      "¿Revisamos tu web gratis?"
+      "Diagnóstico en IA",
+      "Contenido citable",
+      "Datos estructurados",
+      "Menciones",
+      "¿Empezamos con GEO?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
       "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
       "/contacto/",
       "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
       "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
       "/servicios/seo/",
-      "/tiendas-online/"
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "City",
@@ -856,7 +967,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 316
+    "words": 394
   },
   "/servicios/redes-sociales/": {
     "title": "Gestión de redes sociales y reels | 36web",
@@ -867,17 +978,34 @@
       "GESTIÓN DE REDES SOCIALES Y REELS."
     ],
     "h2": [
-      "Qué incluye el servicio de Redes sociales",
-      "Preguntas frecuentes: Redes sociales",
-      "¿Revisamos tu web gratis?"
+      "Estrategia y calendario",
+      "Reels y carruseles",
+      "Perfil optimizado",
+      "Informe y mejora",
+      "¿Empezamos con Redes sociales?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
       "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
       "/contacto/",
       "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
       "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
       "/servicios/seo/",
-      "/tiendas-online/"
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "City",
@@ -887,7 +1015,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 300
+    "words": 376
   },
   "/servicios/sem/": {
     "title": "Gestión de Google Ads (SEM) | 36web",
@@ -898,17 +1026,34 @@
       "GESTIÓN DE GOOGLE ADS (SEM)."
     ],
     "h2": [
-      "Qué incluye el servicio de SEM",
-      "Preguntas frecuentes: SEM",
-      "¿Revisamos tu web gratis?"
+      "Estrategia y palabras clave",
+      "Anuncios y landings",
+      "Medición real",
+      "Optimización continua",
+      "¿Empezamos con SEM?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
       "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
       "/contacto/",
       "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
       "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
       "/servicios/seo/",
-      "/tiendas-online/"
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "City",
@@ -918,7 +1063,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 296
+    "words": 374
   },
   "/servicios/seo/": {
     "title": "Agencia SEO y SEO local | 36web",
@@ -929,17 +1074,35 @@
       "AGENCIA SEO Y SEO LOCAL."
     ],
     "h2": [
-      "Qué incluye el servicio de SEO",
-      "Preguntas frecuentes: SEO",
-      "¿Revisamos tu web gratis?"
+      "Auditoría técnica",
+      "SEO local",
+      "Contenidos",
+      "Autoridad",
+      "Informe mensual",
+      "¿Empezamos con SEO?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
       "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
       "/contacto/",
       "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
       "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
       "/servicios/sem/",
-      "/tiendas-online/"
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "City",
@@ -949,7 +1112,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 322
+    "words": 400
   },
   "/terminos-y-condiciones/": {
     "title": "Términos y Condiciones | 36web",
@@ -957,47 +1120,44 @@
     "canonical": "https://36web.es/terminos-y-condiciones/",
     "robots": null,
     "h1": [
+      "TÉRMINOS Y CONDICIONES.",
       "Términos y Condiciones"
     ],
-    "h2": [],
-    "links": [],
-    "schema": [
-      "City",
-      "Country",
-      "OpeningHoursSpecification",
-      "Person",
-      "PostalAddress",
-      "ProfessionalService"
-    ],
-    "words": 22
-  },
-  "/tiendas-online/": {
-    "title": "Tiendas online en Torrejón y Corredor del Henares | 36web",
-    "description": "Creamos tu tienda online en Torrejón de Ardoz, Coslada, San Fernando y Alcalá: WooCommerce, Shopify o a medida. Precio y plazos por escrito.",
-    "canonical": "https://36web.es/tiendas-online/",
-    "robots": null,
-    "h1": [
-      "TIENDAS ONLINE EN TORREJÓN Y EL CORREDOR DEL HENARES."
-    ],
     "h2": [
-      "Cómo trabajamos",
-      "Qué incluye el servicio de eCommerce",
-      "Tu tienda online, hecha desde Torrejón de Ardoz",
-      "Preguntas frecuentes: eCommerce",
-      "¿Revisamos tu web gratis?"
+      "1. Información General",
+      "2. Objeto",
+      "3. Servicios",
+      "4. Proceso de Contratación",
+      "5. Precios y Pagos",
+      "6. Plazos de Entrega",
+      "7. Propiedad Intelectual",
+      "8. Garantías",
+      "9. Limitación de Responsabilidad",
+      "10. Resolución de Conflictos",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
       "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/condiciones-del-proyecto",
       "/contacto/",
       "/diseno-web/",
-      "/diseno-web/alcala-de-henares/",
-      "/diseno-web/coslada/",
-      "/diseno-web/madrid/",
-      "/diseno-web/san-fernando-de-henares/",
-      "/diseno-web/torrejon-de-ardoz/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
       "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
       "/servicios/sem/",
-      "/servicios/seo/"
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "City",
@@ -1007,7 +1167,62 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 572
+    "words": 897
+  },
+  "/tiendas-online/": {
+    "title": "Diseño de tiendas online y ecommerce | 36web",
+    "description": "Diseño web de tiendas online para toda España: WooCommerce, Shopify o a medida. Catálogo, pagos y envíos, con precio y plazos por escrito.",
+    "canonical": "https://36web.es/tiendas-online/",
+    "robots": null,
+    "h1": [
+      "DISEÑO DE TIENDAS ONLINE Y ECOMMERCE."
+    ],
+    "h2": [
+      "Revisión",
+      "Propuesta",
+      "Construcción",
+      "Lanzamiento",
+      "Catálogo y fichas",
+      "Compra en pocos pasos",
+      "Pagos rápidos",
+      "Envíos",
+      "Panel de gestión",
+      "Listo para Google",
+      "Tu tienda online, hecha desde Torrejón de Ardoz",
+      "¿Empezamos con eCommerce?",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
+    "schema": [
+      "City",
+      "Country",
+      "OpeningHoursSpecification",
+      "Person",
+      "PostalAddress",
+      "ProfessionalService"
+    ],
+    "words": 629
   },
   "/trabaja-con-nosotros/": {
     "title": "Únete al equipo de 36web | Trabaja con nosotros",
@@ -1015,10 +1230,35 @@
     "canonical": "https://36web.es/trabaja-con-nosotros/",
     "robots": null,
     "h1": [
-      "Únete al equipo de 36web | Trabaja con nosotros"
+      "ÚNETE AL EQUIPO DE 36WEB."
     ],
-    "h2": [],
-    "links": [],
+    "h2": [
+      "Cuéntanos quién eres.",
+      "¿TIENES UN PROYECTO EN MENTE?"
+    ],
+    "links": [
+      "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
+      "/contacto/",
+      "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad",
+      "/politica-de-privacidad/",
+      "/portfolio/",
+      "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
+      "/servicios/seo/",
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
+    ],
     "schema": [
       "City",
       "Country",
@@ -1027,7 +1267,7 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 26
+    "words": 329
   },
   "/tranquilidad-digital/": {
     "title": "Tranquilidad digital: tu representante técnico | 36web",
@@ -1038,18 +1278,40 @@
       "TRANQUILIDAD DIGITAL: REPRESENTACIÓN TÉCNICA PARA TU NEGOCIO."
     ],
     "h2": [
-      "Cómo trabajamos",
-      "Qué incluye el servicio de Tranquilidad digital",
-      "Preguntas frecuentes: Tranquilidad digital",
-      "¿Revisamos tu web gratis?"
+      "Nos cuentas",
+      "Lo ponemos por escrito",
+      "Lo movemos",
+      "Lo comprobamos contigo",
+      "Hablamos por ti",
+      "De idea a encargo claro",
+      "Revisión de presupuestos",
+      "Nadie se queda parado",
+      "Lo probamos antes que tú",
+      "Un solo interlocutor",
+      "¿Empezamos con Tranquilidad digital?",
+      "¿TIENES UN PROYECTO EN MENTE?"
     ],
     "links": [
       "/",
+      "/aplicaciones/",
+      "/aviso-legal/",
+      "/blog/",
+      "/casos-de-exito/",
       "/contacto/",
       "/diseno-web/",
+      "/mantenimiento-web/",
+      "/politica-de-cookies/",
+      "/politica-de-privacidad/",
+      "/portfolio/",
       "/servicios/",
+      "/servicios/geo/",
+      "/servicios/redes-sociales/",
+      "/servicios/sem/",
       "/servicios/seo/",
-      "/tiendas-online/"
+      "/terminos-y-condiciones/",
+      "/tiendas-online/",
+      "/trabaja-con-nosotros/",
+      "/tranquilidad-digital/"
     ],
     "schema": [
       "City",
@@ -1059,6 +1321,6 @@
       "PostalAddress",
       "ProfessionalService"
     ],
-    "words": 466
+    "words": 550
   }
 }
