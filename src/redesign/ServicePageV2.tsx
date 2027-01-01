@@ -81,6 +81,12 @@ export default function ServicePageV2({ slug: slugProp }: { slug?: string }) {
         slogan={seoTitle ? p.title.join(' ') : undefined}
       >
         <p className='hm-lead'>{p.intro}</p>
+        {PRICING[s.slug] ? (
+          <p className='hm-top-price'>
+            <strong>{t(...PRICING[s.slug].from)}</strong>
+            {PRICING[s.slug].rows.some((r) => r.price[0].includes('€')) ? <span>+ {t('IVA', 'VAT')}</span> : null}
+          </p>
+        ) : null}
         <ReviewCta>
           <a href='#precios' className='hm-link'>
             {t('Ver precios', 'See prices')}

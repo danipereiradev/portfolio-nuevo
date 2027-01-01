@@ -63,6 +63,9 @@
 .hm-forwho { padding-top: 0; }
 
 /* Precios (redesign/pricing.ts) */
+.hm-top-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; margin-top: 20px; }
+.hm-top-price strong { font-family: var(--hm-display); font-weight: var(--hm-weight); font-size: clamp(30px, 2.9vw, 40px); line-height: 1.1; letter-spacing: var(--hm-track); }
+.hm-top-price span { color: var(--hm-soft); }
 .hm-from { margin-top: 8px; font-weight: 700; }
 .hm-name + div { max-width: 34em; }
 .hm-name + div p:first-child { color: var(--hm-soft); }

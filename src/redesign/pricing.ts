@@ -90,14 +90,14 @@ export const PRICING: Record<string, Pricing> = {
     rows: [
       {
         name: ['SEO local', 'Local SEO'],
-        detail: ['Una jornada al mes para tu web, tu ficha de Google y tus contenidos, con informe.', 'One working day a month on your website, Google profile and content, with a report.'],
+        detail: ['8 horas al mes para tu web, tu ficha de Google y tus contenidos, con informe.', '8 hours a month on your website, Google profile and content, with a report.'],
         effort: MONTHLY,
         price: ['Desde 300 €', 'From €300'],
       },
     ],
     note: [
-      'Precios sin IVA. Si tu sector tiene mucha competencia, te decimos antes cuántas jornadas hacen falta.',
-      'Prices exclude VAT. If your sector is very competitive, we tell you beforehand how many days it needs.',
+      'Precios sin IVA. Si tu sector tiene mucha competencia, te decimos antes cuántas horas hacen falta.',
+      'Prices exclude VAT. If your sector is very competitive, we tell you beforehand how many hours it needs.',
     ],
   },
   sem: {
@@ -122,12 +122,12 @@ export const PRICING: Record<string, Pricing> = {
     ],
   },
   geo: {
-    from: ['Desde 300 €', 'From €300'],
+    from: ['Desde 300 €/mes', 'From €300/month'],
     rows: [
       {
-        name: ['Diagnóstico y primeros cambios', 'Diagnosis and first changes'],
-        detail: ['Vemos si los asistentes te nombran y preparamos tu web para que te entiendan.', 'We check whether assistants mention you and prepare your website so they understand it.'],
-        effort: ['1 día de trabajo', '1 day of work'],
+        name: ['Presencia en asistentes de IA', 'Presence in AI assistants'],
+        detail: ['8 horas al mes para ver si los asistentes te nombran y preparar tu web para que te entiendan.', '8 hours a month to check whether assistants mention you and prepare your website so they understand it.'],
+        effort: MONTHLY,
         price: ['Desde 300 €', 'From €300'],
       },
     ],
@@ -141,7 +141,7 @@ export const PRICING: Record<string, Pricing> = {
     rows: [
       {
         name: ['Contenido mensual', 'Monthly content'],
-        detail: ['Una jornada al mes de calendario, diseño, edición y publicación.', 'One working day a month of planning, design, editing and publishing.'],
+        detail: ['8 horas al mes de calendario, diseño, edición y publicación.', '8 hours a month of planning, design, editing and publishing.'],
         effort: MONTHLY,
         price: ['Desde 300 €', 'From €300'],
       },
