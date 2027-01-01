@@ -55,5 +55,5 @@ export const getOpenStatus = (now: Date, lang: Lang) => {
     return `Closed now. We open ${when} at 9:00.`;
   }
   const when = offset === 0 ? 'hoy' : offset === 1 ? 'mañana' : `el ${name}`;
-  return `Ahora está cerrado. Abrimos ${when} a las 9:00.`;
+  return `Cerrado. Abrimos ${when} a las 9:00.`;
 };

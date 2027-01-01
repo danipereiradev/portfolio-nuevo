@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { usePageMeta } from '../hooks/usePageMeta';
 import {
   CONTACT_PATH,
@@ -12,6 +12,7 @@ import { usePrefs } from '../redesign/prefs';
 import { useCases, useServices } from '../redesign/i18n/content';
 import GoogleBadge from '../redesign/GoogleBadge';
 import { photoSrcSet } from '../utils/srcset';
+import CallbackForm from './CallbackForm';
 import { HOME } from './content';
 import { getOpenStatus } from './openStatus';
 import { PhoneLink, WhatsAppLink } from './PhoneLink';
@@ -19,8 +20,6 @@ import ReviewVideo from './ReviewVideo';
 
 const googleSearchUrl = (query: string) =>
   `https://www.google.com/search?q=${encodeURIComponent(query)}`;
-
-const FontPicker = lazy(() => import('./FontPicker'));
 
 /** El HTML del build lleva el horario; el navegador lo cambia por el estado real. */
 function OpenStatus({ hours }: { hours: string }) {
@@ -84,11 +83,6 @@ export default function HomePage() {
   const { services } = useServices();
   const cases = useCases();
   const c = HOME[lang];
-  // Solo en la vista previa, mientras Dani elige la letra.
-  const [preview, setPreview] = useState(false);
-  useEffect(() => {
-    setPreview(/(^localhost|\.netlify\.app)$/.test(window.location.hostname));
-  }, []);
   const featured = cases.find((item) => item.slug === 'carper-sonido');
   const others = cases.filter((item) => item !== featured).slice(0, 2);
 
@@ -96,32 +90,27 @@ export default function HomePage() {
     <main className='hm'>
       <section className='hm-hero'>
         <div className='hm-wrap hm-hero-grid'>
-          <div className='hm-hero-copy'>
-            <h1>
-              {c.hero.h1[0]} <br />
-              {c.hero.h1[1]}
-            </h1>
-            <p className='hm-lead'>{c.hero.lead}</p>
-            <div className='hm-actions'>
-              <a href={withSlash(CONTACT_PATH)} className='hm-btn'>
-                {c.hero.cta}
-              </a>
-              <WhatsAppLink source='HomeHero' className='hm-link'>
-                {c.hero.whatsapp}
-              </WhatsAppLink>
-            </div>
+          <h1>
+            {c.hero.h1[0]} <br />
+            {c.hero.h1[1]}
+          </h1>
+          <p className='hm-lead'>
+            {c.hero.lead[0]}
+            <strong>{c.hero.lead[1]}</strong>
+            {c.hero.lead[2]}
+          </p>
+          <div className='hm-hero-photo'>
+            <img
+              // React 18 solo conoce el atributo en minúsculas, y los tipos no.
+              {...{ fetchpriority: 'high' }}
+              src='/img/home/mostrador-760.webp'
+              srcSet='/img/home/mostrador-320.webp 320w, /img/home/mostrador-480.webp 480w, /img/home/mostrador-760.webp 760w, /img/home/mostrador-1000.webp 1000w'
+              sizes='(max-width: 767px) 48vw, 460px'
+              width={1130}
+              height={1250}
+              alt={c.hero.photoAlt}
+            />
           </div>
-          <img
-            // React 18 solo conoce el atributo en minúsculas, y los tipos no.
-            {...{ fetchpriority: 'high' }}
-            className='hm-hero-photo'
-            src='/img/home/portada-800.webp'
-            srcSet='/img/home/portada-480.webp 480w, /img/home/portada-800.webp 800w, /img/home/portada-1200.webp 1200w'
-            sizes='(max-width: 767px) 100vw, 45vw'
-            width={1200}
-            height={1200}
-            alt={c.hero.photoAlt}
-          />
         </div>
         <div className='hm-counter'>
           <div className='hm-wrap'>
@@ -129,12 +118,16 @@ export default function HomePage() {
               <PhoneLink
                 source='HomeHeroNumber'
                 className='hm-number'
-                label={`${c.hero.callLabel}: ${PHONE_DISPLAY}`}
+                label={`${PHONE_DISPLAY}, ${c.hero.callLabel}`}
               >
                 {PHONE_DISPLAY}
               </PhoneLink>
+              <OpenStatus hours={c.hero.hours} />
+              <WhatsAppLink source='HomeHero' className='hm-link'>
+                {c.hero.whatsapp}
+              </WhatsAppLink>
             </div>
-            <OpenStatus hours={c.hero.hours} />
+            <CallbackForm />
           </div>
         </div>
       </section>
@@ -351,11 +344,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      {preview ? (
-        <Suspense fallback={null}>
-          <FontPicker />
-        </Suspense>
-      ) : null}
     </main>
   );
 }

@@ -1,51 +1,43 @@
-/* Hallmark · redesign full · custom · idea: el teléfono del negocio, en grande · signature: el número de la portada
+/* Hallmark · redesign full · custom · idea: el teléfono del negocio, en grande · signature: el número hace de mostrador y la florista se apoya en él
    En px a propósito: index.css cambia el rem según el dispositivo (13 px en escritorio, 12 px en Android).
    Color: blanco, texto negro, gris claro para separar secciones y lima solo como acento. */
 @font-face {
-  font-family: 'Special Gothic Expanded One';
-  font-style: normal;
-  font-weight: 400;
+  font-family: 'Archivo';
+  font-weight: 100 900;
   font-display: swap;
-  src: url('/fonts/special-gothic-expanded-one-latin.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Special Gothic';
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url('/fonts/special-gothic-latin-wght.woff2') format('woff2');
+  src: url('/fonts/archivo-latin-wght.woff2') format('woff2');
 }
 /* Letras de reserva con las mismas medidas: al llegar la buena no se mueve nada. */
 @font-face {
-  font-family: 'Rotulo Arial';
+  font-family: 'Titular Arial';
   src: local('Arial Bold'), local('Arial-BoldMT'), local('Liberation Sans Bold');
-  size-adjust: 121.5%;
-  ascent-override: 82.7%;
-  descent-override: 24.3%;
+  size-adjust: 103.1%;
+  ascent-override: 85.1%;
+  descent-override: 20.4%;
   line-gap-override: 0%;
 }
 @font-face {
-  font-family: 'Rotulo Roboto';
+  font-family: 'Titular Roboto';
   src: local('Roboto Bold'), local('Roboto-Bold'), local('Roboto');
-  size-adjust: 129.5%;
-  ascent-override: 77.6%;
-  descent-override: 22.8%;
+  size-adjust: 110%;
+  ascent-override: 79.9%;
+  descent-override: 19.1%;
   line-gap-override: 0%;
 }
 @font-face {
   font-family: 'Texto Arial';
   src: local('Arial'), local('Liberation Sans');
-  size-adjust: 94.1%;
-  ascent-override: 106.8%;
-  descent-override: 31.3%;
+  size-adjust: 98%;
+  ascent-override: 89.6%;
+  descent-override: 21.4%;
   line-gap-override: 0%;
 }
 @font-face {
   font-family: 'Texto Roboto';
   src: local('Roboto'), local('Roboto-Regular');
-  size-adjust: 95.1%;
-  ascent-override: 105.7%;
-  descent-override: 31%;
+  size-adjust: 99%;
+  ascent-override: 88.7%;
+  descent-override: 21.2%;
   line-gap-override: 0%;
 }
 
@@ -55,18 +47,6 @@
   font-weight: 100 900;
   font-display: block;
   src: url('/fonts/inter-logo.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Archivo';
-  font-weight: 100 900;
-  font-display: swap;
-  src: url('/fonts/archivo-latin-wght.woff2') format('woff2');
-}
-@font-face {
-  font-family: 'Gabarito';
-  font-weight: 400 900;
-  font-display: swap;
-  src: url('/fonts/gabarito-latin-wght.woff2') format('woff2');
 }
 
 :root {
@@ -79,21 +59,13 @@
   --hm-white: #fff;
   --hm-faint: #7a7a77;
   --hm-rule: #cbccc7;
-  --hm-display: 'Special Gothic Expanded One', 'Rotulo Arial', 'Rotulo Roboto', system-ui, sans-serif;
-  --hm-text: 'Special Gothic', 'Texto Arial', 'Texto Roboto', system-ui, sans-serif;
-  /* La letra de los títulos: peso, tamaño relativo y cuánto ocupa el número. */
-  --hm-weight: 400;
-  --hm-scale: 1;
-  --hm-number: 12.7cqi;
-  --hm-track: -0.015em;
+  --hm-display: 'Archivo', 'Titular Arial', 'Titular Roboto', system-ui, sans-serif;
+  --hm-text: 'Archivo', 'Texto Arial', 'Texto Roboto', system-ui, sans-serif;
+  --hm-weight: 800;
+  --hm-track: -0.03em;
   --hm-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   --hm-gap: clamp(24px, 4vw, 64px);
 }
-
-/* Comparador de tipografías de la vista previa (FontPicker.tsx). */
-:root[data-letra='archivo'] { --hm-display: 'Archivo', 'Texto Arial', sans-serif; --hm-text: 'Archivo', 'Texto Arial', sans-serif; --hm-weight: 800; --hm-scale: 1.16; --hm-number: 16.9cqi; --hm-track: -0.03em; }
-:root[data-letra='gabarito'] { --hm-display: 'Gabarito', 'Texto Arial', sans-serif; --hm-weight: 700; --hm-scale: 1.26; --hm-number: 18.5cqi; --hm-track: -0.02em; }
-:root[data-letra='inter'] { --hm-display: 'Inter', 'Inter Arial', sans-serif; --hm-text: 'Inter', 'Inter Arial', sans-serif; --hm-weight: 800; --hm-scale: 1.1; --hm-number: 15.9cqi; --hm-track: -0.04em; }
 
 .hm {
   font-family: var(--hm-text);
@@ -112,7 +84,7 @@
   min-width: 0;
 }
 .hm h1, .hm h2 { text-wrap: balance; }
-.hm h2 { font-size: calc(clamp(30.4px, 4.1vw, 56px) * var(--hm-scale)); line-height: 1.06; max-width: 22ch; }
+.hm h2 { font-size: clamp(35.264px, 4.756vw, 64.96px); line-height: 1.06; max-width: 22ch; }
 .hm h3 { font-size: 20.8px; line-height: 1.2; }
 .hm p { text-wrap: pretty; }
 .hm-lead { font-size: clamp(18.4px, 1.5vw, 21.6px); line-height: 1.45; max-width: 34em; }
@@ -173,17 +145,38 @@
 .hm-menu li a { display: block; padding-block: 8px; font-weight: 600; font-size: 19.2px; }
 .hm-menu .hm-lang { margin-top: 24px; text-decoration: underline; text-underline-offset: 0.3em; }
 
-/* Portada */
-.hm-hero-grid { display: grid; }
-.hm-hero-copy { padding-block: 24px 28px; }
-.hm h1 { font-size: calc(clamp(33px, 8.6vw, 46px) * var(--hm-scale)); line-height: 1.02; }
-.hm-hero .hm-lead { margin-top: 16px; }
-.hm-hero .hm-actions { margin-top: 20px; }
-.hm-hero-photo { display: block; width: calc(100% + 40px); max-width: none; margin-inline: -20px; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 8%; }
-.hm-counter { padding-block: 16px 24px; }
+/* Portada: el número es el mostrador y la florista está detrás */
+.hm-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 12px; padding-top: 24px; }
+.hm h1 { grid-column: 1 / -1; font-size: clamp(30px, 10.2vw, 62px); line-height: 0.98; letter-spacing: -0.035em; word-spacing: 0.04em; }
+.hm-hero .hm-lead { margin-block: 16px; font-size: 17px; line-height: 1.35; }
+.hm-hero-photo { align-self: end; margin-right: -12px; overflow: clip; }
+.hm-hero-photo img { display: block; width: 100%; height: auto; animation: hm-asoma 0.7s var(--hm-ease) both; }
+@keyframes hm-asoma { from { transform: translateY(14%); } }
+.hm-counter { border-top: 6px solid var(--hm-ink); padding-block: 8px 28px; }
 .hm-counter-row { container-type: inline-size; }
-.hm-number { display: block; width: max-content; max-width: 100%; font-size: min(var(--hm-number), 176px); line-height: 1; letter-spacing: -0.02em; white-space: nowrap; }
-.hm-status { display: flex; flex-wrap: wrap; gap: 4px 24px; align-content: flex-start; min-height: 92px; margin-top: 8px; font-size: 17px; }
+.hm-number { display: block; width: max-content; max-width: 100%; font-size: 17.6cqi; line-height: 1; letter-spacing: -0.035em; white-space: nowrap; text-decoration-color: var(--hm-lime); text-decoration-thickness: 0.07em; text-underline-offset: 0.1em; }
+.hm-number:hover { text-decoration-line: underline; }
+.hm-counter > .hm-wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px var(--hm-gap); }
+.hm-counter-row .hm-status { margin-top: 8px; }
+.hm-status { display: flex; flex-wrap: wrap; gap: 4px 24px; align-content: flex-start; min-height: 82px; font-size: 17px; }
+
+/* Un dato y un botón: «te llamamos» */
+.hm-callback > label { display: block; margin-bottom: 8px; font-weight: 700; }
+.hm-field { display: flex; border: 2px solid var(--hm-ink); border-radius: 8px; background: var(--hm-white); }
+.hm-field:focus-within { box-shadow: 0 0 0 4px var(--hm-lime); }
+.hm-field input { flex: 1; min-width: 0; padding: 12px 16px; border: 0; border-radius: 8px; background: transparent; font: inherit; font-size: 20px; font-weight: 600; color: var(--hm-ink); }
+.hm-field input:focus { outline: none; box-shadow: none; }
+.hm-field input::placeholder { color: var(--hm-soft); opacity: 1; font-weight: 400; }
+.hm-field .hm-btn { border-radius: 4px; }
+.hm-consent { display: flex; flex-wrap: wrap; align-items: center; gap: 0 5px; margin-top: 4px; font-size: 16px; }
+.hm-consent label { display: inline-flex; align-items: center; gap: 12px; padding-block: 8px; cursor: pointer; }
+.hm-consent input { width: 20px; height: 20px; border: 2px solid var(--hm-ink); border-radius: 4px; background-color: var(--hm-white); accent-color: var(--hm-ink); color: var(--hm-ink); }
+.hm-consent a { text-decoration: underline; text-underline-offset: 0.2em; }
+.hm-problem { font-size: 16px; font-weight: 700; }
+
+/* En la home, la pestaña de cookies va a la derecha para no tapar el horario. */
+body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
+
 .hm-status strong, .hm-calls-end span, .hm-says-free { background: var(--hm-lime); box-shadow: 0 0 0 4px var(--hm-lime); }
 
 /* Servicios: la frase del cliente y lo que hacemos */
@@ -286,6 +279,7 @@
 .hm-footer-legal ul { display: flex; flex-wrap: wrap; gap: 0 24px; }
 
 @media (max-width: 359px) {
+  .hm-status { min-height: 108px; }
   .hm-header-phone { display: none; }
 }
 @media (min-width: 640px) {
@@ -293,10 +287,12 @@
   .hm-footer-links { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (min-width: 768px) {
-  .hm-hero-grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); column-gap: var(--hm-gap); }
-  .hm-hero-copy { align-self: center; padding-block: 32px; }
-  .hm h1 { font-size: calc(clamp(36.8px, 4.7vw, 68px) * var(--hm-scale)); }
-  .hm-hero-photo { width: calc(100% + max(clamp(20px, 3vw, 40px), (100vw - 1320px) / 2 + 40px)); margin: 0; aspect-ratio: auto; height: clamp(360px, calc(100svh - 300px), 600px); object-position: 50% 0; }
+  /* El titular está medido para partir en cuatro líneas: «marketing digital.» manda. */
+  .hm-hero-grid { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); grid-template-rows: 1fr auto; column-gap: var(--hm-gap); }
+  .hm h1 { grid-column: 1; align-self: end; font-size: clamp(46px, min(6.6vw, 11.6svh), 88px); line-height: 0.94; }
+  .hm-hero .hm-lead { margin-block: 20px 28px; font-size: clamp(18px, 1.5vw, 21px); }
+  .hm-hero-photo { grid-area: 1 / 2 / 3 / 3; margin-right: 0; }
+  .hm-hero-photo img { width: auto; max-width: 100%; max-height: max(340px, 62svh); margin-left: auto; }
   .hm-status { min-height: 30px; }
   .hm-says a { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: start; padding-block: 28px; }
   .hm-head { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: end; }
@@ -309,6 +305,7 @@
   .hm-close .hm-wrap, .hm-footer-top { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: end; }
 }
 @media (min-width: 1024px) {
+  .hm-counter > .hm-wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 384px); align-items: center; }
   .hm-nav { display: flex; align-items: center; gap: 32px; }
   .hm-only-wide { display: inline-block; }
   .hm-only-narrow, .hm-menu-toggle { display: none; }
@@ -321,11 +318,9 @@
   .hm-yours { margin-top: 28px; padding: 24px 20px 28px; }
   .hm-steps li + li .hm-yours { box-shadow: inset 1px 0 var(--hm-rule); }
 }
-@media (prefers-reduced-motion: reduce) {
-  .hm *, .hm *::after { transition: none !important; }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .hm-status { min-height: 56px; }
 }
-
-/* Comparador de letras, solo en la vista previa */
-.hm-letras { position: fixed; z-index: 60; right: 12px; bottom: 12px; display: flex; align-items: center; gap: 4px; padding: 4px 4px 4px 12px; font-size: 15px; border: 1px solid var(--hm-rule); border-radius: 8px; background: var(--hm-white); box-shadow: 0 8px 24px rgb(20 20 20 / 0.12); }
-.hm-letras button { min-height: 40px; min-width: 40px; border-radius: 4px; font-weight: 600; }
-.hm-letras button[aria-pressed='true'] { background: var(--hm-ink); color: var(--hm-white); }
+@media (prefers-reduced-motion: reduce) {
+  .hm *, .hm *::after { transition: none !important; animation: none !important; }
+}

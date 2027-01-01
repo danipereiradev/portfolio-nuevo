@@ -9,12 +9,21 @@ type HomeContent = {
   hero: {
     /** Dos frases; la primera lleva la búsqueda principal */
     h1: [string, string];
-    lead: string;
-    cta: string;
+    /** La parte del medio va en negrita */
+    lead: [string, string, string];
     whatsapp: string;
     photoAlt: string;
     callLabel: string;
     hours: string;
+    callback: {
+      label: string;
+      placeholder: string;
+      button: string;
+      sending: string;
+      consent: string;
+      privacy: string;
+      problems: Record<'phone' | 'consent' | 'send', string>;
+    };
   };
   services: {
     h2: string;
@@ -71,12 +80,28 @@ export const HOME: Record<Lang, HomeContent> = {
   es: {
     hero: {
       h1: ['Diseño web y marketing digital.', 'Y te cogemos el teléfono.'],
-      lead: 'Te hacemos la web, te ponemos en Google y te llevamos las redes. Desde Torrejón de Ardoz, para negocios de toda España.',
-      cta: 'Pide una revisión gratis',
+      lead: [
+        'Te hacemos la web, ',
+        'te ponemos en Google y en la IA',
+        ' y te llevamos las redes. Desde Torrejón de Ardoz, para negocios de toda España.',
+      ],
       whatsapp: 'Escríbenos por WhatsApp',
-      photoAlt: 'Una florista atiende una llamada en su tienda',
+      photoAlt: 'Una florista se ríe mientras habla por teléfono',
       callLabel: 'Llama a 36web',
       hours: 'De lunes a viernes, de 9 a 18 h. Sábados, de\u00a09\u00a0a\u00a014\u00a0h.',
+      callback: {
+        label: '¿Prefieres que te llamemos?',
+        placeholder: 'Tu teléfono',
+        button: 'Llamadme',
+        sending: 'Enviando…',
+        consent: 'Acepto la',
+        privacy: 'política de privacidad',
+        problems: {
+          phone: 'Escribe un teléfono de 9 cifras o más.',
+          consent: 'Marca la casilla de privacidad para que podamos llamarte.',
+          send: 'No se ha podido enviar. Llámanos o escríbenos por WhatsApp.',
+        },
+      },
     },
     services: {
       h2: 'Un solo equipo para tu web, Google y tus redes',
@@ -233,12 +258,29 @@ export const HOME: Record<Lang, HomeContent> = {
   en: {
     hero: {
       h1: ['Web design and digital marketing.', 'And we pick up the phone.'],
-      lead: 'We build your website, put you on Google and run your social media. From Torrejón de Ardoz, for businesses all over Spain.',
+      lead: [
+        'We build your website, ',
+        'put you on Google and in AI answers',
+        ' and run your social media. From Torrejón de Ardoz, for businesses all over Spain.',
+      ],
       cta: 'Get a free review',
       whatsapp: 'Message us on WhatsApp',
       photoAlt: 'A florist takes a phone call in her shop',
       callLabel: 'Call 36web',
       hours: 'Monday to Friday, 9:00 to 18:00. Saturday, 9:00 to 14:00.',
+      callback: {
+        label: 'Would you rather we called you?',
+        placeholder: 'Your phone number',
+        button: 'Call me',
+        sending: 'Sending…',
+        consent: 'I accept the',
+        privacy: 'privacy policy',
+        problems: {
+          phone: 'Enter a phone number with 9 digits or more.',
+          consent: 'Tick the privacy box so we can call you.',
+          send: 'We couldn’t send it. Call us or message us on WhatsApp.',
+        },
+      },
     },
     services: {
       h2: 'One team for your website, Google and social media',
