@@ -34,6 +34,17 @@ export default function HomeHeader() {
     };
   }, [menuOpen]);
 
+  // Al girar la tableta se pasa a la cabecera de escritorio, sin botón de
+  // cerrar: si el menú siguiera abierto, la página no podría bajar.
+  useEffect(() => {
+    const wide = window.matchMedia('(min-width: 1024px)');
+    const onChange = () => {
+      if (wide.matches) setMenuOpen(false);
+    };
+    wide.addEventListener('change', onChange);
+    return () => wide.removeEventListener('change', onChange);
+  }, []);
+
   useEffect(() => {
     if (!menuOpen && !servicesOpen) return;
     const onKey = (e: KeyboardEvent) => {
