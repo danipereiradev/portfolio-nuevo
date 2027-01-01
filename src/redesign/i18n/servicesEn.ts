@@ -7,9 +7,9 @@ export const SERVICES_EN: Record<string, ServiceText> = {
   'diseno-web': {
     name: 'Web design',
     area: 'Presence',
-    short: 'Fast, clear websites built to make your phone ring, not just to look pretty.',
+    short: 'Fast, clear websites built to make your phone ring.',
     page: {
-      title: ['WEBSITES THAT', 'MAKE YOUR', 'PHONE RING.'],
+      title: ['Websites that', 'make your', 'phone ring.'],
       intro:
         'We design and build your website from scratch or on WordPress, depending on what your business needs. Fast, easy to use on mobile and with contact options always at hand, so visitors end up calling or messaging you.',
       includes: [
@@ -29,10 +29,10 @@ export const SERVICES_EN: Record<string, ServiceText> = {
       forWho: ['Businesses that don’t have a website yet', 'Companies with an old website that brings no customers', 'Freelancers who want a professional image'],
       faq: [
         { q: 'WordPress or custom development?', a: 'Whatever your project needs. WordPress when it fits; custom development when it’s required. We explain it in the proposal and never sell you the most expensive option by default.' },
-        { q: 'How long does it take?', a: 'A business website usually takes 3 to 8 weeks once we have the copy and photos. The timeline is in writing in the proposal.' },
+        { q: 'How long does it take?', a: 'One page takes us a day of work and a website with 4 or 5 pages, two or three. It usually goes live 1 to 3 weeks after we have the copy and photos. The timeline is in writing in the proposal.' },
         { q: 'Can I make changes myself?', a: 'Yes. You get a simple dashboard for text and photos. If you’d rather not touch it, maintenance is optional.' },
         { q: 'Do you redesign existing websites?', a: 'Yes. We start from your brand, content and domain and build a new website — not a patch on the old one.' },
-        { q: 'Who owns the website?', a: 'You do. Domain, files and access in your name, plus a 60-day technical warranty after launch.' },
+        { q: 'Who owns the website?', a: 'You do. Domain, files and access in your name, plus a 3-month technical warranty after launch.' },
       ],
     },
   },
@@ -41,7 +41,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Sales',
     short: 'Online stores with a short checkout, fast payments and everything ready to sell on mobile.',
     page: {
-      title: ['STORES THAT', 'SELL', 'ON MOBILE.'],
+      title: ['Stores that', 'sell', 'on mobile.'],
       intro:
         'We build your online store on WooCommerce, Shopify or custom code, with a short checkout, fast payment methods and a dashboard to manage products, stock and orders without hassle.',
       includes: [
@@ -61,7 +61,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
       forWho: ['Brands starting to sell online', 'Brick-and-mortar shops that want to sell beyond their neighbourhood', 'Stores that need a rebuild because they don’t convert'],
       faq: [
         { q: 'WooCommerce, Shopify or custom?', a: 'Whatever fits. With a platform you stay in control of your store; custom builds are usually for complex catalogues or processes.' },
-        { q: 'How long does it take?', a: 'A store usually takes 4 to 8 weeks once we have products, photos and copy.' },
+        { q: 'How long does it take?', a: 'A store usually takes 2 to 4 weeks once we have products, photos and copy.' },
         { q: 'Can you improve my current store?', a: 'Yes. We look at where sales are being lost and tell you whether it’s worth improving or rebuilding.' },
         { q: 'Who owns the store?', a: 'You do. Domain, files and access in your name.' },
       ],
@@ -72,7 +72,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Visibility',
     short: 'Get found on Google when someone nearby searches for what you do.',
     page: {
-      title: ['GET', 'FOUND', 'ON GOOGLE.'],
+      title: ['Get', 'found', 'on Google.'],
       intro:
         'We tidy up your website under the hood, write about what your customers are searching for and look after your Google Business Profile, so you show up before your competitors — especially in your area.',
       includes: [
@@ -94,11 +94,11 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Acquisition',
     short: 'Google Ads campaigns that bring customers from day one, with every euro tracked.',
     page: {
-      title: ['CUSTOMERS', 'FROM', 'DAY ONE.'],
+      title: ['Customers', 'from', 'day one.'],
       intro:
         'We set up and manage your Google Ads campaigns so you appear right when someone is looking for what you sell — and we track every call, form and sale that comes in.',
       includes: [
-        { t: 'Strategy and keywords', d: 'We target what your customers type when they’re ready to buy, not just browse.' },
+        { t: 'Strategy and keywords', d: 'We target what your customers type when they’re ready to buy.' },
         { t: 'Ads and landing pages', d: 'Copy, extensions and landing pages built to convert.' },
         { t: 'Real tracking', d: 'Call, WhatsApp and form tracking so you know which campaign works.' },
         { t: 'Ongoing optimisation', d: 'We review searches, bids and ads every week to lower your cost per customer.' },
@@ -115,7 +115,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'AI',
     short: 'Get recommended by ChatGPT, Gemini and Google’s AI answers.',
     page: {
-      title: ['GET', 'RECOMMENDED', 'BY AI.'],
+      title: ['Get', 'recommended', 'by AI.'],
       intro:
         'More and more people ask ChatGPT or Gemini instead of searching on Google. We prepare your website and online presence so those answers mention you.',
       includes: [
@@ -136,9 +136,9 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Content',
     short: 'Instagram and social content that shows what you do and gets people messaging you.',
     page: {
-      title: ['SOCIAL MEDIA', 'THAT BRINGS', 'MESSAGES.'],
+      title: ['Social media', 'that brings', 'messages.'],
       intro:
-        'We plan, create and publish content that shows your real work: reels, carousels and stories designed to get people messaging you, not just to rack up likes.',
+        'We plan, create and publish content that shows your real work: reels, carousels and stories designed to get people messaging you.',
       includes: [
         { t: 'Strategy and calendar', d: 'What to say, when and in which format, built around your type of customer.' },
         { t: 'Reels and carousels', d: 'Script, editing and design in your brand identity.' },
@@ -157,7 +157,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Representation',
     short: 'We’re on your side with suppliers, developers and platforms. You run your business; we handle the tech.',
     page: {
-      title: ['YOU RUN', 'YOUR BUSINESS.', 'WE HANDLE DIGITAL.'],
+      title: ['You run', 'your business.', 'We handle digital.'],
       intro:
         'For businesses that know what they want but have no technical person on their side. We sit in your chair with suppliers, developers and platforms: we translate what you need, coordinate whoever does the work and make sure it’s delivered properly.',
       includes: [
@@ -188,7 +188,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Support',
     short: 'Updates, backups, security and fixes for your website — even if we didn’t build it.',
     page: {
-      title: ['YOUR WEBSITE,', 'ALWAYS', 'WORKING.'],
+      title: ['Your website,', 'always', 'working.'],
       intro:
         'We take care of updates, backups, security and incidents on your website or store, whether it runs on WordPress, WooCommerce, Shopify or custom code. You’re helped by the person who actually checks your site, not a call centre.',
       includes: [
@@ -213,7 +213,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Product',
     short: 'Custom web, Android and iOS apps for companies and new ventures.',
     page: {
-      title: ['APPS THAT', 'SOLVE', 'REAL PROBLEMS.'],
+      title: ['Apps that', 'solve', 'real problems.'],
       intro:
         'We build custom web and mobile apps: internal tools, platforms and new products. We start with a useful first version and grow it with your project.',
       includes: [

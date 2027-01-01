@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { SITE_WEB_LABEL, SITE_WEB_PATH, withSlash } from '../config/contact';
+import { PageTop } from '../redesign/PageShell';
 import { usePrefs } from '../redesign/prefs';
 
 /**
@@ -24,29 +25,21 @@ const NotFound = () => {
   }, []);
 
   return (
-    <main className='rd rd-page'>
-      <section className='relative overflow-hidden pt-[var(--site-header-h)]'>
-        <div className='rd-grid-bg pointer-events-none absolute inset-0' />
-        <div className='relative mx-auto flex min-h-[calc(80svh-var(--site-header-h))] max-w-[1320px] flex-col justify-center px-5 py-20 md:px-8'>
-          <p className='rd-eyebrow mb-6'>404</p>
-          <h1 className='rd-h1 rd-h1-seo'>
-            {t('Página', 'Page')}{' '}
-            <span className='rd-mark'>{t('no encontrada', 'not found')}</span>
-          </h1>
-          <p className='mt-8 max-w-xl text-lg leading-relaxed text-white/65'>
-            {t(
-              'Esta URL no existe. Si buscabas diseño web, ve a la página de servicio.',
-              'This URL doesn’t exist. If you were looking for web design, go to the service page.',
-            )}
-          </p>
-          <div className='mt-9 flex flex-wrap gap-3'>
-            <a href='/' className='rd-btn'>{t('Inicio', 'Home')}</a>
-            <a href={withSlash(SITE_WEB_PATH)} className='rd-btn-ghost'>
-              {t(SITE_WEB_LABEL, 'Web design')}
-            </a>
-          </div>
+    <main className='hm hm-page'>
+      <PageTop label='404' title={t('Página no encontrada', 'Page not found')}>
+        <p className='hm-lead'>
+          {t(
+            'Esta URL no existe. Si buscabas diseño web, ve a la página de servicio.',
+            'This URL doesn’t exist. If you were looking for web design, go to the service page.',
+          )}
+        </p>
+        <div className='hm-actions'>
+          <a href='/' className='hm-btn'>{t('Inicio', 'Home')}</a>
+          <a href={withSlash(SITE_WEB_PATH)} className='hm-link'>
+            {t(SITE_WEB_LABEL, 'Web design')}
+          </a>
         </div>
-      </section>
+      </PageTop>
     </main>
   );
 };

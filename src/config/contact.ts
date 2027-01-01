@@ -62,7 +62,7 @@ export const ADS_MAINTENANCE_FORM_FINAL =
 
 // Mensaje para el botón de WhatsApp de /web-profesional (landing de packs).
 export const WEB_PROFESIONAL_WHATSAPP_MESSAGE =
-  'Hola, quiero información sobre la web profesional (590 € / 590 €).';
+  'Hola, quiero información sobre la web profesional.';
 
 // Mensaje para el botón de WhatsApp de /tiendas-online.
 export const ECOMMERCE_WHATSAPP_MESSAGE =
@@ -164,8 +164,9 @@ export const SITE_APPS_LABEL = 'Aplicaciones';
 export const SITE_MAINTENANCE_PATH = '/mantenimiento-web';
 export const SITE_MAINTENANCE_LABEL = 'Mantenimiento Web';
 
-export const ABOUT_PATH = '/sobre-36web';
-export const ABOUT_LABEL = '36WEB';
+/** Quién hay detrás. /sobre-36web y las URLs antiguas redirigen aquí. */
+export const ABOUT_PATH = '/quienes-somos';
+export const ABOUT_LABEL = 'Quiénes somos';
 
 export const CONTACT_PATH = '/contacto';
 export const CONTACT_LABEL = 'Contacto';
@@ -281,7 +282,7 @@ export const getWhatsAppMessageForPath = (pathname: string): string => {
   if (path === '/landing-web-psicologos')
     return 'Hola, me interesa una web para mi consulta de psicología. Me gustaría comentar mi proyecto y pedir una propuesta.';
   if (path === ADS_REAL_ESTATE_LANDING_PATH)
-    return 'Hola, me interesa la web para mi inmobiliaria por 590 € + IVA. Quiero información sobre el catálogo y el panel de edición.';
+    return 'Hola, me interesa la web para mi inmobiliaria. Quiero información sobre el catálogo y el panel de edición.';
   if (isAdsLaunchLandingPath(path)) return ADS_LAUNCH_WHATSAPP_MESSAGE;
   if (isAdsGoogleAdsLandingPath(path)) return ADS_GOOGLE_ADS_WHATSAPP_MESSAGE;
   if (isAdsMaintenanceInfraLandingPath(path))

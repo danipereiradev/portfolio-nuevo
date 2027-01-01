@@ -6,7 +6,6 @@ const labels: Record<string, string> = {
   ...Object.fromEntries(SERVICE_NAV.map(({ href, label }) => [href, label])),
   '/portfolio': 'Portfolio',
   '/contacto': 'Contacto',
-  '/sobre-36web': '36WEB',
   '/blog': 'Blog',
   '/trabaja-con-nosotros': 'Trabaja con nosotros',
   '/condiciones-del-proyecto': 'Condiciones del proyecto',
@@ -20,6 +19,7 @@ const labels: Record<string, string> = {
 const HERO_BREADCRUMB_PATHS = new Set([
   ...SERVICE_NAV.map(({ href }) => href),
   '/portfolio',
+  '/quienes-somos',
   '/contacto',
   '/trabaja-con-nosotros',
   '/condiciones-del-proyecto',

@@ -23,8 +23,6 @@ const isAllowedHost = (hostname: string): boolean => {
   return (
     host === 'wa.me' ||
     host.endsWith('whatsapp.com') ||
-    host === 'stripe.com' ||
-    host.endsWith('.stripe.com') ||
     host === 'maps.google.com' ||
     host === 'maps.app.goo.gl' ||
     host === DEMO_HOST
@@ -46,8 +44,6 @@ const normalizePath = (pathname: string): string =>
 const isSafeSameOriginPath = (pathname: string): boolean => {
   const path = normalizePath(pathname);
   if (ADS_LANDING_SAFE_PATHS.has(path)) return true;
-  if (path === '/pago' || path.startsWith('/pago/')) return true;
-  if (path.startsWith('/gracias/')) return true;
   return false;
 };
 

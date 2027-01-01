@@ -49,12 +49,6 @@
   force = true
 
 [[redirects]]
-  from = "/api/google-ads-checkout"
-  to = "/.netlify/functions/google-ads-checkout"
-  status = 200
-  force = true
-
-[[redirects]]
   from = "/landing-express"
   to = "/diseno-web/"
   status = 301

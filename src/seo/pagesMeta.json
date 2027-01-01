@@ -28,6 +28,10 @@
     "description": "Hemos recibido tu mensaje. Te escribimos o te llamamos en breve.",
     "robots": "noindex, nofollow, noarchive"
   },
+  "/quienes-somos": {
+    "title": "Quiénes somos | El equipo de 36web",
+    "description": "Dani, Cristina, Sergio y Karen: las personas que diseñan y programan tu web. Qué hace cada uno, cómo usamos la IA y quién responde si algo falla."
+  },
   "/portfolio": {
     "title": "Portfolio de webs, tiendas y aplicaciones | 36web",
     "description": "Webs y tiendas online de negocios reales: clínicas, talleres, tiendas y empresas de servicios. Visita los proyectos y lee sus casos de éxito."
@@ -38,7 +42,7 @@
   },
   "/blog/cuanto-cuesta-una-pagina-web-profesional": {
     "title": "Cuánto cuesta una página web profesional en 2026 | 36web",
-    "description": "En 2026 una página web profesional suele ir de 590 € a 3.000 € + IVA. Qué entra en el precio, qué no, y cómo pedir presupuesto sin compromiso.",
+    "description": "En 36web, una página web profesional cuesta desde 390 € + IVA. Precios por tipo de web, qué entra, qué no y cómo pedir presupuesto sin compromiso.",
     "ogType": "article"
   },
   "/politica-de-privacidad": {
@@ -61,86 +65,6 @@
     "title": "Condiciones del proyecto | 36web",
     "description": "Cómo se contrata y se paga cada servicio de 36web: webs, tiendas, mantenimiento mensual y bonos de horas. Precio y alcance por escrito."
   },
-  "/pago": {
-    "title": "Activación del servicio | 36web",
-    "description": "Activación del servicio acordado.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/paquete-mantenimiento-3h": {
-    "title": "Bono técnico 3 horas | 36web",
-    "description": "3 horas de trabajo en tu web. Se descuentan según el tiempo real. Las que no uses duran 6 meses.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/paquete-mantenimiento-6h": {
-    "title": "Bono técnico 6 horas | 36web",
-    "description": "6 horas de trabajo en tu web. Se descuentan según el tiempo real. Las que no uses duran 6 meses.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/paquete-mantenimiento-10h": {
-    "title": "Bono técnico 10 horas | 36web",
-    "description": "10 horas de trabajo en tu web. Se descuentan según el tiempo real. Las que no uses duran 6 meses.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/mantenimiento-web": {
-    "title": "Mantenimiento Web · Plan Base | 36web",
-    "description": "Mantenimiento mensual de tu web: 39,90 € + IVA/mes. Sin permanencia. Puedes cancelar.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/mantenimiento-negocio": {
-    "title": "Mantenimiento Web · Plan Negocio | 36web",
-    "description": "Mantenimiento mensual para webs activas: 79,90 € + IVA/mes. Sin permanencia.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/google-ads": {
-    "title": "Google Ads con 36web | Setup 250 € + gestión 200 €/mes | 36web",
-    "description": "Hoy 450 € + IVA: setup de Google Ads y primer mes. Después 200 € + IVA/mes. Sin permanencia. La inversión publicitaria la pagas tú a Google.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/mantenimiento-infra": {
-    "title": "Mantenimiento Negocio + Infraestructura | 36web",
-    "description": "Puesta en marcha 199 € + IVA, 5–7 días laborables. Después empieza el mes a 139 € + IVA. WordPress, hosting, correo, monitorización y backups.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/gracias": {
-    "title": "Pago recibido | 36web",
-    "description": "Gracias. Hemos recibido tu pago.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/gracias/bono-tecnico-3h": {
-    "title": "Pago recibido | Bono técnico 3 horas | 36web",
-    "description": "Gracias. Hemos recibido el pago del bono técnico de 3 horas. En breve te escribimos para revisar la tarea y empezar.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/gracias/bono-tecnico-6h": {
-    "title": "Pago recibido | Bono técnico 6 horas | 36web",
-    "description": "Gracias. Hemos recibido el pago del bono técnico de 6 horas. En breve te escribimos para revisar la tarea y empezar.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/gracias/bono-tecnico-10h": {
-    "title": "Pago recibido | Bono técnico 10 horas | 36web",
-    "description": "Gracias. Hemos recibido el pago del bono técnico de 10 horas. En breve te escribimos para revisar la tarea y empezar.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/gracias/google-ads": {
-    "title": "Pago recibido | Google Ads | 36web",
-    "description": "Gracias. Hemos recibido el pago del setup y la primera mensualidad de Google Ads.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/pago/gracias/mantenimiento-infra": {
-    "title": "Pago recibido | Mantenimiento Negocio + Infraestructura | 36web",
-    "description": "Gracias. Hemos recibido el pago de la puesta en marcha del mantenimiento Negocio + Infraestructura.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/gracias/mantenimiento-web-base-mensual": {
-    "title": "Pago recibido | Mantenimiento web base mensual | 36web",
-    "description": "Gracias. Hemos recibido el pago del mantenimiento web base mensual. En breve nos pondremos en contacto contigo para activar el plan.",
-    "robots": "noindex, nofollow, noarchive"
-  },
-  "/gracias/mantenimiento-web-negocio-mensual": {
-    "title": "Pago recibido | Mantenimiento Negocio | 36web",
-    "description": "Gracias. Hemos recibido el pago del plan Negocio. En breve nos pondremos en contacto contigo para activar el mantenimiento.",
-    "robots": "noindex, nofollow, noarchive"
-  },
   "/tranquilidad-digital": {
     "title": "Tranquilidad digital: tu representante técnico | 36web",
     "description": "Actuamos de tu lado frente a proveedores, programadores y plataformas: traducimos lo que necesitas, coordinamos el trabajo y validamos cada entrega."
@@ -148,11 +72,6 @@
   "/aplicaciones": {
     "title": "Desarrollo de aplicaciones web y móviles a medida | 36web",
     "description": "Creamos aplicaciones web, Android e iOS a medida. Herramientas de gestión, plataformas y apps para tu negocio. Precio y plazos por escrito. Trato directo."
-  },
-  "/pago/tranquilidad-digital": {
-    "title": "Alcance y condiciones de Tranquilidad Digital | 36WEB",
-    "description": "Revisa el alcance de tu web, la cuota y la entrega en propiedad tras 12 cuotas pagadas antes de contratar Tranquilidad Digital.",
-    "robots": "noindex, nofollow"
   },
   "/servicios": {
     "title": "Servicios de diseño web, SEO, SEM, GEO y redes | 36web",

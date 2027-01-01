@@ -1,15 +1,8 @@
 import {
   formatEuro,
   formatEuroWithVat,
-  getTotalsFromNet,
-  MAINTENANCE_PACK_10H_ID,
-  MAINTENANCE_PACK_3H_ID,
-  MAINTENANCE_PACK_6H_ID,
-  MAINTENANCE_PLAN_NEGOCIO_ID,
-  MAINTENANCE_PLAN_WEB_ID,
   HOUR_PACK_VALIDITY_MONTHS,
-  paymentPath,
-} from './payments';
+} from './prices';
 
 /** Origen del formulario. Sale en Formspree y en el tracking. */
 export const MAINTENANCE_FORM_ORIGIN = 'mantenimiento-web';
@@ -19,13 +12,6 @@ export const MAINTENANCE_PLANES_ID = 'planes';
 export const MAINTENANCE_CONTACT_ID = 'contacto';
 
 export { HOUR_PACK_VALIDITY_MONTHS };
-
-/** Rutas /pago. El Stripe Payment Link va en payments.ts (vacío hasta crearlo). */
-export const BONO_3H_URL = paymentPath(MAINTENANCE_PACK_3H_ID);
-export const BONO_6H_URL = paymentPath(MAINTENANCE_PACK_6H_ID);
-export const BONO_10H_URL = paymentPath(MAINTENANCE_PACK_10H_ID);
-export const PLAN_WEB_URL = paymentPath(MAINTENANCE_PLAN_WEB_ID);
-export const PLAN_NEGOCIO_URL = paymentPath(MAINTENANCE_PLAN_NEGOCIO_ID);
 
 export const maintenanceCardAlignClass =
   'items-center text-center md:items-stretch md:text-left';
@@ -52,7 +38,6 @@ export type HourPack = {
   featured?: boolean;
   featuredLabel?: string;
   ideal: string[];
-  checkoutUrl: string;
 };
 
 export const HOUR_PACKS: HourPack[] = [
@@ -71,7 +56,6 @@ export const HOUR_PACKS: HourPack[] = [
       'SSL',
       'Cambios de contenido',
     ],
-    checkoutUrl: BONO_3H_URL,
   },
   {
     id: '6',
@@ -90,7 +74,6 @@ export const HOUR_PACKS: HourPack[] = [
       'Integraciones',
       'Mejoras técnicas',
     ],
-    checkoutUrl: BONO_6H_URL,
   },
   {
     id: '10',
@@ -105,7 +88,6 @@ export const HOUR_PACKS: HourPack[] = [
       'Mantenimiento correctivo',
       'Cambios técnicos más importantes',
     ],
-    checkoutUrl: BONO_10H_URL,
   },
 ];
 
@@ -149,7 +131,7 @@ export const MAINTENANCE_PLANS: MaintenancePlan[] = [
       'Cambios de contenido y nuevas funcionalidades se presupuestan aparte.',
     ],
     cta: 'Contratar',
-    ctaHref: PLAN_WEB_URL,
+    ctaHref: `#${MAINTENANCE_CONTACT_ID}`,
   },
   {
     id: 'negocio',
@@ -171,7 +153,7 @@ export const MAINTENANCE_PLANS: MaintenancePlan[] = [
     ],
     notes: ['No acumulable.'],
     cta: 'Contratar',
-    ctaHref: PLAN_NEGOCIO_URL,
+    ctaHref: `#${MAINTENANCE_CONTACT_ID}`,
   },
   {
     id: 'ecommerce',
@@ -200,11 +182,6 @@ export const MAINTENANCE_PLANS: MaintenancePlan[] = [
 
 export const APP_MAINTENANCE_FROM = 199;
 
-export const getHourPackHref = (pack: HourPack): string => {
-  const url = pack.checkoutUrl.trim();
-  return url || `#${MAINTENANCE_CONTACT_ID}`;
-};
-
 export const getHourPackPriceLabel = (pack: HourPack): string =>
   formatEuroWithVat(pack.amount);
 
@@ -214,14 +191,6 @@ export const getHourPackRateLabel = (pack: HourPack): string =>
 export const getPlanPriceLabel = (plan: MaintenancePlan): string => {
   const prefix = plan.from ? 'Desde ' : '';
   return `${prefix}${formatEuroWithVat(plan.amount, plan.interval)}`;
-};
-
-const MAINTENANCE_VAT_RATE = 21;
-
-export const getPlanGrossPriceLabel = (plan: MaintenancePlan): string => {
-  const prefix = plan.from ? 'Desde ' : '';
-  const { total } = getTotalsFromNet(plan.amount, MAINTENANCE_VAT_RATE);
-  return `${prefix}${formatEuro(total)}/mes con IVA`;
 };
 
 export const getHourPackValidityCopy = (): string =>

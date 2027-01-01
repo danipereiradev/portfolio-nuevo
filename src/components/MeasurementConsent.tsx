@@ -42,7 +42,7 @@ export default function MeasurementConsent() {
   if (!open) {
     return (
       <div className='pointer-events-none fixed inset-x-0 bottom-4 z-[100] hidden justify-center md:flex'>
-        <div className='flex w-[95%] max-w-page justify-start px-page-x'>
+        <div className='cookies-tab flex w-[95%] max-w-page justify-start px-page-x'>
           <button
             type='button'
             onClick={() => setOpen(true)}

@@ -71,9 +71,8 @@ const purgeCss = async () => {
         ...(text.match(/[^<>"'`\\\s]*[^<>"'`\\\s:]/g) ?? []),
         ...(text.match(/[^<>"'`\\\s.(){}[\]#=%$]*[^<>"'`\\\s.(){}[\]#=%:$]/g) ?? []),
       ],
-      // ti-*: las añade Trustindex en el navegador. rd-bgdigit--*: BgDigit
-      // compone el nombre con una variable.
-      safelist: { greedy: [/^ti-/, /^rd-bgdigit/] },
+      // ti-*: las añade Trustindex en el navegador.
+      safelist: { greedy: [/^ti-/] },
     });
     writeFileSync(file, result.css, 'utf-8');
   }
@@ -298,7 +297,7 @@ let rendered = 0;
 for (const [routePath, meta] of Object.entries(pagesMeta)) {
   let html = buildHtmlForRoute(routePath, meta);
 
-  // Pagos y gracias (noindex) se siguen pintando solo en el navegador.
+  // Gracias (noindex) se sigue pintando solo en el navegador.
   if (!isNoindex(meta)) {
     const url = routePath === '/' ? '/' : `${routePath}/`;
     const body = await render(url);
@@ -319,6 +318,24 @@ for (const [routePath, meta] of Object.entries(pagesMeta)) {
   generated += 1;
 }
 
+// Vistas previas de Netlify (ramas y deploy previews): Google no debe
+// indexarlas. CONTEXT lo define Netlify; en producción no se escribe nada.
+const blockPreviewIndexing = () => {
+  const context = process.env.CONTEXT;
+  if (!context || context === 'production') return;
+  const headersPath = path.join(distDir, '_headers');
+  const current = existsSync(headersPath)
+    ? `${readFileSync(headersPath, 'utf-8').trimEnd()}\n\n`
+    : '';
+  writeFileSync(
+    headersPath,
+    `${current}/*\n  X-Robots-Tag: noindex, nofollow\n`,
+    'utf-8',
+  );
+  console.log(`[prerender-meta] Contexto "${context}": vista previa con noindex.`);
+};
+
+blockPreviewIndexing();
 writeNotFoundPage(await render('/404/'));
 const sitemapUrls = writeSitemap();
 

@@ -1,5 +1,4 @@
 import React from 'react';
-import { FileText, Shield, Cookie, Scale } from 'lucide-react';
 import { PHONE_DISPLAY } from '../config/contact';
 
 export type LegalPageId = 'privacy' | 'terms' | 'cookies' | 'legal';
@@ -16,13 +15,6 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
       case 'privacy':
         return (
           <div className='space-y-6'>
-            <div className='flex items-center gap-3 mb-6'>
-              <Shield className='w-8 h-8 text-accent' />
-              <h1 className='text-3xl font-bold text-gray-900'>
-                Política de Privacidad
-              </h1>
-            </div>
-
             <div className='prose max-w-none'>
               <p className='text-gray-600 mb-6'>
                 <strong>Última actualización:</strong>{' '}
@@ -221,17 +213,10 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
       case 'terms':
         return (
           <div className='space-y-6'>
-            <div className='flex items-center gap-3 mb-6'>
-              <FileText className='w-8 h-8 text-accent' />
-              <h1 className='text-3xl font-bold text-gray-900'>
-                Términos y Condiciones
-              </h1>
-            </div>
-
             <div className='prose max-w-none'>
               <p className='text-gray-600 mb-6'>
                 <strong>Última actualización:</strong>{' '}
-                31 de diciembre de 2026
+                1 de enero de 2027
               </p>
 
               <section className='mb-8'>
@@ -299,7 +284,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                   >
                     Condiciones del proyecto
                   </a>
-                  , en la propuesta o en la página de pago correspondiente.
+                  y en la propuesta.
                 </p>
               </section>
 
@@ -326,7 +311,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                   </li>
                   <li>
                     <strong>Pago inicial:</strong> Según lo indicado en la
-                    propuesta o en la página de pago
+                    propuesta
                   </li>
                   <li>
                     <strong>Ejecución:</strong> Se realiza el trabajo acordado
@@ -342,9 +327,8 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                 </ol>
                 <p className='mt-4'>
                   Los mantenimientos mensuales y los bonos de horas se
-                  contratan mediante el pago en la página correspondiente
-                  (Stripe) o, cuando el servicio requiere valoración previa, tras
-                  confirmar por escrito que el plan encaja.
+                  contratan por escrito. Cuando el servicio requiere valoración
+                  previa, tras confirmar que el plan encaja.
                 </p>
               </section>
 
@@ -354,8 +338,7 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                 </h2>
                 <ul className='list-disc pl-6 space-y-2'>
                   <li>
-                    Los precios se especifican en cada propuesta o página de
-                    pago
+                    Los precios se especifican en cada propuesta
                   </li>
                   <li>
                     Los precios se indican sin IVA, salvo que se indique lo
@@ -384,11 +367,11 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
                   </li>
                   <li>
                     Bonos de horas: pago único. Las horas se descuentan según el
-                    tiempo real trabajado y caducan en el plazo indicado en la
-                    página de pago
+                    tiempo real trabajado y caducan en el plazo indicado en las
+                    Condiciones del proyecto
                   </li>
                   <li>
-                    Formas de pago: Stripe y transferencia bancaria
+                    Forma de pago: transferencia bancaria
                   </li>
                 </ul>
               </section>
@@ -478,13 +461,6 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
       case 'cookies':
         return (
           <div className='space-y-6'>
-            <div className='flex items-center gap-3 mb-6'>
-              <Cookie className='w-8 h-8 text-accent' />
-              <h1 className='text-3xl font-bold text-gray-900'>
-                Política de Cookies
-              </h1>
-            </div>
-
             <div className='prose max-w-none'>
               <p className='text-gray-600 mb-6'>
                 <strong>Última actualización:</strong>{' '}
@@ -681,11 +657,6 @@ const LegalPages: React.FC<LegalPagesProps> = ({ page, bare = false }) => {
       case 'legal':
         return (
           <div className='space-y-6'>
-            <div className='flex items-center gap-3 mb-6'>
-              <Scale className='w-8 h-8 text-accent' />
-              <h1 className='text-3xl font-bold text-gray-900'>Aviso Legal</h1>
-            </div>
-
             <div className='prose max-w-none'>
               <section className='mb-8'>
                 <h2 className='text-2xl font-bold text-gray-900 mb-4'>
