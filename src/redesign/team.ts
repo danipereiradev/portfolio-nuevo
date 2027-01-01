@@ -45,8 +45,3 @@ export const TEAM: Member[] = [
     ],
   },
 ];
-
-export const TEAM_INTRO: [string, string] = [
-  'Tu web la hacemos nosotros y respondemos nosotros. Usamos IA para ir más rápido; lo que se publica lo decidimos y lo revisamos las personas que ves aquí.',
-  'We build your website and we stand behind it. We use AI to work faster; what goes live is decided and reviewed by the people you see here.',
-];

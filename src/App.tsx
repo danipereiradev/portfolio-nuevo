@@ -7,6 +7,10 @@ import { LanguageProvider } from './contexts/LanguageContext';
 import { ContactModalProvider, useContactModal } from './contexts/ContactModalContext';
 import Header from './redesign/SiteHeader';
 import './redesign/redesign.css';
+import './home/home.css';
+import './home/pages.css';
+import HomeHeader from './home/HomeHeader';
+import HomeFooter from './home/HomeFooter';
 import { PrefsProvider } from './redesign/prefs';
 import Footer from './redesign/SiteFooter';
 import MeasurementConsent from './components/MeasurementConsent';
@@ -36,7 +40,7 @@ import {
 } from './config/payments';
 
 const TranquilidadCondiciones = lazy(() => import("./pages/TranquilidadCondiciones"));
-const Home = lazy(() => import('./redesign/HomeV2'));
+const Home = lazy(() => import('./home/HomePage'));
 const AboutV2 = lazy(() => import('./redesign/AboutV2'));
 const ContactV2 = lazy(() => import('./redesign/ContactV2'));
 const CasePage = lazy(() => import('./redesign/CasePages'));
@@ -86,6 +90,8 @@ function AppContent() {
   useLandingScrollDepth();
   const { pathname } = useLocation();
   const { isOpen } = useContactModal();
+  // Las condiciones del proyecto siguen como estaban: esa página no se toca.
+  const isOldPage = pathname.startsWith('/condiciones-del-proyecto');
 
   if (isPaymentOrThankYouPath(pathname)) {
     return (
@@ -119,7 +125,7 @@ function AppContent() {
           hasVisibleLaunchBootHero() ? '' : 'min-h-svh'
         }`}
       >
-        <Header />
+        {isOldPage ? <Header /> : <HomeHeader />}
         <Breadcrumbs />
 
         <div className='overflow-x-clip'>
@@ -132,7 +138,7 @@ function AppContent() {
             <Route path='/servicios/:slug' element={<ServicePageV2 />} />
             <Route path='/tranquilidad-digital' element={<ServicePageV2 slug='tranquilidad-digital' />} />
             <Route path={ABOUT_PATH} element={<AboutV2 />} />
-            <Route path='/sobre-36web' element={<Navigate to={ABOUT_PATH} replace />} />
+            <Route path='/sobre-36web' element={<Navigate to='/' replace />} />
             <Route path={SITE_WEB_PATH} element={<ServicePageV2 slug='diseno-web' />} />
             <Route
               path={SITE_WEB_PATH_N}
@@ -196,7 +202,7 @@ function AppContent() {
           </Routes>
         </Suspense>
 
-        <Footer />
+        {isOldPage ? <Footer /> : <HomeFooter />}
       </div>
       {isOpen ? (
         <Suspense fallback={null}>

@@ -8,6 +8,8 @@
     "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender-meta.mjs",
     "check": "tsc --noEmit && eslint .",
     "lint": "eslint .",
+    "seo:save": "node scripts/seo-baseline.mjs save",
+    "seo:compare": "node scripts/seo-baseline.mjs compare",
     "preview": "vite preview"
   },
   "dependencies": {

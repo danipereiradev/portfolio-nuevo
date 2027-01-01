@@ -9,7 +9,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Presence',
     short: 'Fast, clear websites built to make your phone ring, not just to look pretty.',
     page: {
-      title: ['WEBSITES THAT', 'MAKE YOUR', 'PHONE RING.'],
+      title: ['Websites that', 'make your', 'phone ring.'],
       intro:
         'We design and build your website from scratch or on WordPress, depending on what your business needs. Fast, easy to use on mobile and with contact options always at hand, so visitors end up calling or messaging you.',
       includes: [
@@ -41,7 +41,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Sales',
     short: 'Online stores with a short checkout, fast payments and everything ready to sell on mobile.',
     page: {
-      title: ['STORES THAT', 'SELL', 'ON MOBILE.'],
+      title: ['Stores that', 'sell', 'on mobile.'],
       intro:
         'We build your online store on WooCommerce, Shopify or custom code, with a short checkout, fast payment methods and a dashboard to manage products, stock and orders without hassle.',
       includes: [
@@ -72,7 +72,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Visibility',
     short: 'Get found on Google when someone nearby searches for what you do.',
     page: {
-      title: ['GET', 'FOUND', 'ON GOOGLE.'],
+      title: ['Get', 'found', 'on Google.'],
       intro:
         'We tidy up your website under the hood, write about what your customers are searching for and look after your Google Business Profile, so you show up before your competitors — especially in your area.',
       includes: [
@@ -94,7 +94,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Acquisition',
     short: 'Google Ads campaigns that bring customers from day one, with every euro tracked.',
     page: {
-      title: ['CUSTOMERS', 'FROM', 'DAY ONE.'],
+      title: ['Customers', 'from', 'day one.'],
       intro:
         'We set up and manage your Google Ads campaigns so you appear right when someone is looking for what you sell — and we track every call, form and sale that comes in.',
       includes: [
@@ -115,7 +115,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'AI',
     short: 'Get recommended by ChatGPT, Gemini and Google’s AI answers.',
     page: {
-      title: ['GET', 'RECOMMENDED', 'BY AI.'],
+      title: ['Get', 'recommended', 'by AI.'],
       intro:
         'More and more people ask ChatGPT or Gemini instead of searching on Google. We prepare your website and online presence so those answers mention you.',
       includes: [
@@ -136,7 +136,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Content',
     short: 'Instagram and social content that shows what you do and gets people messaging you.',
     page: {
-      title: ['SOCIAL MEDIA', 'THAT BRINGS', 'MESSAGES.'],
+      title: ['Social media', 'that brings', 'messages.'],
       intro:
         'We plan, create and publish content that shows your real work: reels, carousels and stories designed to get people messaging you, not just to rack up likes.',
       includes: [
@@ -157,7 +157,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Representation',
     short: 'We’re on your side with suppliers, developers and platforms. You run your business; we handle the tech.',
     page: {
-      title: ['YOU RUN', 'YOUR BUSINESS.', 'WE HANDLE DIGITAL.'],
+      title: ['You run', 'your business.', 'We handle digital.'],
       intro:
         'For businesses that know what they want but have no technical person on their side. We sit in your chair with suppliers, developers and platforms: we translate what you need, coordinate whoever does the work and make sure it’s delivered properly.',
       includes: [
@@ -188,7 +188,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Support',
     short: 'Updates, backups, security and fixes for your website — even if we didn’t build it.',
     page: {
-      title: ['YOUR WEBSITE,', 'ALWAYS', 'WORKING.'],
+      title: ['Your website,', 'always', 'working.'],
       intro:
         'We take care of updates, backups, security and incidents on your website or store, whether it runs on WordPress, WooCommerce, Shopify or custom code. You’re helped by the person who actually checks your site, not a call centre.',
       includes: [
@@ -213,7 +213,7 @@ export const SERVICES_EN: Record<string, ServiceText> = {
     area: 'Product',
     short: 'Custom web, Android and iOS apps for companies and new ventures.',
     page: {
-      title: ['APPS THAT', 'SOLVE', 'REAL PROBLEMS.'],
+      title: ['Apps that', 'solve', 'real problems.'],
       intro:
         'We build custom web and mobile apps: internal tools, platforms and new products. We start with a useful first version and grow it with your project.',
       includes: [

@@ -1,16 +1,10 @@
 import { usePageMeta } from '../hooks/usePageMeta';
-import {
-  ABOUT_PAGE_WHATSAPP_MESSAGE,
-  ABOUT_PATH,
-  CONTACT_PATH,
-  PORTFOLIO_PATH,
-  buildWhatsAppUrl,
-  withSlash,
-} from '../config/contact';
+import { ABOUT_PATH, CONTACT_PATH, PORTFOLIO_PATH, withSlash } from '../config/contact';
 import { GOOGLE_REVIEWS_URL, MALT_PROFILE_URL } from '../data/testimonials';
+import { WhatsAppLink } from '../home/PhoneLink';
 import { CASES_PATH } from './cases';
 import { usePrefs } from './prefs';
-import BgDigit from './BgDigit';
+import { CloseBand, PageTop } from './PageShell';
 import TeamGrid from './TeamGrid';
 
 const AI_DOES: [string, string][] = [
@@ -26,85 +20,69 @@ const WE_DO: [string, string][] = [
   ['Coger el teléfono si algo falla.', 'Picking up the phone if something breaks.'],
 ];
 
+const PROOF: { href: string; label: [string, string]; external?: boolean }[] = [
+  { href: withSlash(PORTFOLIO_PATH), label: ['Webs que hemos hecho', 'Websites we’ve built'] },
+  { href: withSlash(CASES_PATH), label: ['Casos de éxito', 'Case studies'] },
+  { href: GOOGLE_REVIEWS_URL, label: ['Reseñas en Google', 'Google reviews'], external: true },
+  { href: MALT_PROFILE_URL, label: ['Perfil de Dani en Malt', 'Dani’s Malt profile'], external: true },
+];
+
 export default function AboutV2() {
   const { t } = usePrefs();
   usePageMeta(ABOUT_PATH);
 
   return (
-    <main className='rd rd-page'>
-      <section className='relative isolate overflow-hidden pt-[var(--site-header-h)]'>
-        <BgDigit d='6' side='right' />
-        <div className='rd-grid-bg pointer-events-none absolute inset-0' />
-        <div className='relative mx-auto grid max-w-[1320px] gap-10 px-5 pb-20 pt-20 md:px-8 lg:grid-cols-[1.3fr_1fr] lg:items-end'>
-          <div>
-            <p className='rd-eyebrow mb-6'>{t('Quiénes somos', 'About us')}</p>
-            <h1 className='rd-h1'>
-              {t('DETRÁS DE', 'BEHIND')}
-              <br />
-              <span className='rd-mark'>{t('TU WEB', 'YOUR SITE')}</span>
-              <br />
-              <span className='text-[#e1f56e]'>{t('HAY PERSONAS.', 'ARE PEOPLE.')}</span>
-            </h1>
-          </div>
-          <div>
-            <p className='text-lg leading-relaxed text-white/65'>
-              {t(
-                'Somos cuatro personas de diseño y desarrollo. Hablas directamente con quien hace tu web, desde la primera llamada hasta después de publicarla.',
-                'We are four people in design and development. You talk directly to whoever builds your website, from the first call until after it goes live.',
-              )}
-            </p>
-            <div className='mt-8 flex flex-wrap gap-3'>
-              <a href={withSlash(CONTACT_PATH)} className='rd-btn'>{t('Cuéntanos', 'Tell us')} ↗</a>
-              <a
-                href={buildWhatsAppUrl(ABOUT_PAGE_WHATSAPP_MESSAGE)}
-                target='_blank'
-                rel='noopener noreferrer'
-                className='rd-btn-ghost'
-              >
-                WhatsApp
-              </a>
-            </div>
-          </div>
+    <main className='hm hm-page'>
+      <PageTop
+        label={t('Quiénes somos', 'About us')}
+        title={t('Detrás de tu web hay personas.', 'Behind your website there are people.')}
+      >
+        <p className='hm-lead'>
+          {t(
+            'Somos cuatro personas de diseño y desarrollo. Hablas directamente con quien hace tu web, desde la primera llamada hasta después de publicarla.',
+            'We are four people in design and development. You talk directly to whoever builds your website, from the first call until after it goes live.',
+          )}
+        </p>
+        <div className='hm-actions'>
+          <a href={withSlash(CONTACT_PATH)} className='hm-btn'>
+            {t('Cuéntanos', 'Tell us')}
+          </a>
+          <WhatsAppLink source='About' className='hm-link'>
+            WhatsApp
+          </WhatsAppLink>
         </div>
-      </section>
+      </PageTop>
 
-      <section className='rd-light'>
-        <div className='mx-auto max-w-[1320px] px-5 py-20 md:px-8 md:py-28'>
-          <h2 className='rd-h2 mb-12'>
-            {t('El', 'The')} <span className='rd-mark'>{t('equipo.', 'team.')}</span>
-          </h2>
+      <section className='hm-bar hm-section'>
+        <div className='hm-wrap'>
+          <h2 className='hm-sr'>{t('El equipo', 'The team')}</h2>
           <TeamGrid bios />
         </div>
       </section>
 
-      <section id='ia' className='bg-[#101110]'>
-        <div className='mx-auto max-w-[1320px] px-5 py-24 md:px-8 md:py-32'>
-          <p className='rd-eyebrow mb-5'>{t('Cómo trabajamos', 'How we work')}</p>
-          <h2 className='rd-h2 max-w-[18ch]'>
-            {t('Sí, usamos IA.', 'Yes, we use AI.')}{' '}
-            <span className='text-[#e1f56e]'>{t('Y te lo contamos.', 'And we tell you.')}</span>
-          </h2>
-          <p className='mt-7 max-w-2xl text-lg text-white/60'>
-            {t(
-              'Nos ahorra muchas horas, y ese ahorro está en tu precio. Lo que pagas es el criterio, la revisión y que alguien responda.',
-              'It saves us many hours, and that saving is in your price. What you pay for is judgement, review and someone who answers.',
-            )}
-          </p>
-          <div className='mt-12 grid gap-4 md:grid-cols-2'>
+      <section id='ia' className='hm-section hm-stone'>
+        <div className='hm-wrap'>
+          <div className='hm-split'>
+            <h2>{t('Sí, usamos IA. Y\u00a0te lo contamos.', 'Yes, we use AI. And we tell you.')}</h2>
+            <p className='hm-big'>
+              {t(
+                'Nos ahorra muchas horas, y ese ahorro está en tu precio. Lo que pagas es el criterio, la revisión y que alguien responda.',
+                'It saves us many hours, and that saving is in your price. What you pay for is judgement, review and someone who answers.',
+              )}
+            </p>
+          </div>
+          <div className='hm-change hm-duo'>
             {(
               [
                 [t('Lo que hace la IA', 'What AI does'), AI_DOES],
                 [t('Lo que hacemos nosotros', 'What we do'), WE_DO],
               ] as const
             ).map(([title, items]) => (
-              <div key={title} className='rd-card p-7 md:p-9'>
-                <h3 className='text-xl font-extrabold uppercase'>{title}</h3>
-                <ul className='mt-6 space-y-4 text-white/65'>
+              <div key={title}>
+                <h3>{title}</h3>
+                <ul>
                   {items.map(([es, en]) => (
-                    <li key={es} className='flex gap-3'>
-                      <span className='rd-dot mt-2 shrink-0' aria-hidden='true' />
-                      {t(es, en)}
-                    </li>
+                    <li key={es}>{t(es, en)}</li>
                   ))}
                 </ul>
               </div>
@@ -113,24 +91,24 @@ export default function AboutV2() {
         </div>
       </section>
 
-      <section className='rd-light bg-white'>
-        <div className='mx-auto max-w-[1320px] px-5 py-20 md:px-8 md:py-28'>
-          <h2 className='rd-h2'>
-            {t('No nos creas.', 'Don’t take our word.')}{' '}
-            <span className='rd-mark'>{t('Compruébalo.', 'Check it.')}</span>
-          </h2>
-          <div className='mt-10 flex flex-wrap gap-3'>
-            <a href={withSlash(PORTFOLIO_PATH)} className='rd-btn-ghost'>{t('Webs que hemos hecho', 'Websites we’ve built')}</a>
-            <a href={withSlash(CASES_PATH)} className='rd-btn-ghost'>{t('Casos de éxito', 'Case studies')}</a>
-            <a href={GOOGLE_REVIEWS_URL} target='_blank' rel='noopener noreferrer' className='rd-btn-ghost'>
-              {t('Reseñas en Google', 'Google reviews')} ↗
-            </a>
-            <a href={MALT_PROFILE_URL} target='_blank' rel='noopener noreferrer' className='rd-btn-ghost'>
-              {t('Perfil de Dani en Malt', 'Dani’s Malt profile')} ↗
-            </a>
-          </div>
+      <section className='hm-section'>
+        <div className='hm-wrap hm-split'>
+          <h2>{t('No nos creas. Compruébalo.', 'Don’t take our word. Check it.')}</h2>
+          <ul className='hm-lines'>
+            {PROOF.map((l) => (
+              <li key={l.href}>
+                <a href={l.href} {...(l.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
+                  {t(...l.label)}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
+
+      <div className='hm-stone'>
+        <CloseBand source='About' text={t('¿Hablamos de tu web?', 'Shall we talk about your website?')} />
+      </div>
     </main>
   );
 }

@@ -39,8 +39,8 @@ export const SERVICES: Service[] = [
     short: 'Webs rápidas, claras y pensadas para que te llamen, no solo para que se vean bonitas.',
     href: '/diseno-web',
     page: {
-      title: ['WEBS QUE', 'HACEN', 'SONAR EL MÓVIL.'],
-      h1: ['', 'DISEÑO WEB', 'A MEDIDA PARA EMPRESAS.'],
+      title: ['Webs que', 'hacen', 'sonar el móvil.'],
+      h1: ['', 'Diseño web', 'a medida para empresas.'],
       intro:
         'Diseñamos y desarrollamos tu web a medida o con WordPress, según lo que pida tu negocio. Rápida, clara en el móvil y con el contacto siempre a mano para que quien entre acabe llamando o escribiendo.',
       image: '/img/services/paginas-web.png',
@@ -76,8 +76,8 @@ export const SERVICES: Service[] = [
     short: 'Tiendas online con un proceso de compra corto, pagos rápidos y todo listo para vender desde el móvil.',
     href: '/tiendas-online',
     page: {
-      title: ['TIENDAS QUE', 'VENDEN', 'DESDE EL MÓVIL.'],
-      h1: ['DISEÑO DE', 'TIENDAS ONLINE', 'Y ECOMMERCE.'],
+      title: ['Tiendas que', 'venden', 'desde el móvil.'],
+      h1: ['Diseño de', 'tiendas online', 'y ecommerce.'],
       intro:
         'Creamos tu tienda online con WooCommerce, Shopify o a medida, con un proceso de compra corto, pagos rápidos y un panel para que gestiones productos, stock y pedidos sin complicarte.',
       image: '/img/services/tiendas-online.png',
@@ -121,8 +121,8 @@ export const SERVICES: Service[] = [
     short: 'Que te encuentren en Google cuando alguien de tu zona busca lo que haces.',
     href: `${SERVICES_PATH}/seo`,
     page: {
-      title: ['QUE TE', 'ENCUENTREN', 'EN GOOGLE.'],
-      h1: ['AGENCIA', 'SEO', 'Y SEO LOCAL.'],
+      title: ['Que te', 'encuentren', 'en Google.'],
+      h1: ['Agencia', 'SEO', 'y SEO local.'],
       intro:
         'Ordenamos tu web por dentro, escribimos lo que tus clientes buscan y cuidamos tu ficha de Google para que aparezcas antes que la competencia, sobre todo en tu zona.',
       includes: [
@@ -147,8 +147,8 @@ export const SERVICES: Service[] = [
     short: 'Campañas en Google Ads que traen clientes desde el primer día, con cada euro medido.',
     href: `${SERVICES_PATH}/sem`,
     page: {
-      title: ['CLIENTES', 'DESDE EL', 'PRIMER DÍA.'],
-      h1: ['GESTIÓN DE', 'GOOGLE ADS', '(SEM).'],
+      title: ['Clientes', 'desde el', 'primer día.'],
+      h1: ['Gestión de', 'Google Ads', '(SEM).'],
       intro:
         'Montamos y gestionamos tus campañas en Google Ads para que aparezcas justo cuando alguien está buscando lo que vendes, y medimos cada llamada, formulario y venta que llega.',
       includes: [
@@ -172,8 +172,8 @@ export const SERVICES: Service[] = [
     short: 'Que ChatGPT, Gemini y las respuestas de IA de Google te recomienden a ti.',
     href: `${SERVICES_PATH}/geo`,
     page: {
-      title: ['QUE LA IA', 'TE', 'RECOMIENDE.'],
-      h1: ['GEO:', 'POSICIONAMIENTO', 'EN CHATGPT, GEMINI E IA.'],
+      title: ['Que la IA', 'te', 'recomiende.'],
+      h1: ['GEO:', 'posicionamiento', 'en ChatGPT, Gemini e IA.'],
       intro:
         'Cada vez más gente pregunta a ChatGPT o a Gemini en vez de buscar en Google. Preparamos tu web y tu presencia online para que esas respuestas te nombren a ti.',
       includes: [
@@ -197,8 +197,8 @@ export const SERVICES: Service[] = [
     short: 'Contenido para Instagram y redes que enseña lo que haces y lleva a la gente a escribirte.',
     href: `${SERVICES_PATH}/redes-sociales`,
     page: {
-      title: ['REDES QUE', 'TRAEN', 'MENSAJES.'],
-      h1: ['GESTIÓN DE', 'REDES SOCIALES', 'Y REELS.'],
+      title: ['Redes que', 'traen', 'mensajes.'],
+      h1: ['Gestión de', 'redes sociales', 'y Reels.'],
       intro:
         'Planificamos, creamos y publicamos contenido que enseña tu trabajo de verdad: reels, carruseles y stories pensados para que te escriban, no solo para sumar likes.',
       includes: [
@@ -222,8 +222,8 @@ export const SERVICES: Service[] = [
     short: 'Estamos de tu lado frente a proveedores, programadores y plataformas. Tú a lo tuyo; lo técnico lo llevamos nosotros.',
     href: '/tranquilidad-digital',
     page: {
-      title: ['TÚ A LO TUYO.', 'NOSOTROS,', 'A LO DIGITAL.'],
-      h1: ['', 'TRANQUILIDAD DIGITAL:', 'REPRESENTACIÓN TÉCNICA PARA TU NEGOCIO.'],
+      title: ['Tú a lo tuyo.', 'Nosotros,', 'a lo digital.'],
+      h1: ['', 'Tranquilidad digital:', 'representación técnica para tu negocio.'],
       intro:
         'Para negocios que saben lo que quieren pero no tienen a nadie técnico de su lado. Nos sentamos en tu silla frente a proveedores, programadores y plataformas: traducimos lo que necesitas, coordinamos a quien lo hace y comprobamos que se entrega bien.',
       image: '/img/services/tranquilidad-digital.webp',
@@ -262,8 +262,8 @@ export const EXTRA_SERVICES: Service[] = [
     short: 'Actualizaciones, copias, seguridad y arreglos para tu web, aunque no la hayamos hecho nosotros.',
     href: '/mantenimiento-web',
     page: {
-      title: ['TU WEB,', 'SIEMPRE', 'FUNCIONANDO.'],
-      h1: ['', 'MANTENIMIENTO WEB', 'EN TORREJÓN Y EL CORREDOR DEL HENARES.'],
+      title: ['Tu web,', 'siempre', 'funcionando.'],
+      h1: ['', 'Mantenimiento web', 'en Torrejón y el Corredor del Henares.'],
       intro:
         'Nos ocupamos de actualizaciones, copias, seguridad e incidencias de tu web o tienda, sea WordPress, WooCommerce, Shopify o desarrollo a medida. Te atiende quien revisa la web, no un call center.',
       image: '/img/services/mantenimiento-web.png',
@@ -301,8 +301,8 @@ export const EXTRA_SERVICES: Service[] = [
     short: 'Aplicaciones web, Android e iOS a medida para empresas y nuevos proyectos.',
     href: '/aplicaciones',
     page: {
-      title: ['APPS QUE', 'RESUELVEN', 'ALGO DE VERDAD.'],
-      h1: ['DESARROLLO DE', 'APLICACIONES', 'WEB Y MÓVILES A MEDIDA.'],
+      title: ['Apps que', 'resuelven', 'algo de verdad.'],
+      h1: ['Desarrollo de', 'aplicaciones', 'web y móviles a medida.'],
       intro:
         'Desarrollamos aplicaciones web y móviles a medida: herramientas internas, plataformas y productos nuevos. Empezamos por una primera versión útil y la hacemos crecer con el proyecto.',
       image: '/img/services/aplicaciones.png',

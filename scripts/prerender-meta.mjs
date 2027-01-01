@@ -143,6 +143,13 @@ const buildHtmlForRoute = (
 
   html = html.replace('<!--hero-lcp-->', buildHeroPreloadTags(routePath));
 
+  // El diseño nuevo usa una sola letra. Pago y condiciones siguen con las de antes.
+  if (!/^\/(pago|condiciones-del-proyecto)/.test(routePath)) {
+    html = html
+      .replace(/<link\s[^>]*space-grotesk-latin-700-normal[^>]*>\s*/, '')
+      .replace('/fonts/inter-latin-wght-normal.woff2"\n      as', '/fonts/archivo-latin-wght.woff2"\n      as');
+  }
+
   html = html.replace(
     /<title>[\s\S]*?<\/title>/,
     `<title>${safeTitle}</title>`,
@@ -319,6 +326,24 @@ for (const [routePath, meta] of Object.entries(pagesMeta)) {
   generated += 1;
 }
 
+// Vistas previas de Netlify (ramas y deploy previews): Google no debe
+// indexarlas. CONTEXT lo define Netlify; en producción no se escribe nada.
+const blockPreviewIndexing = () => {
+  const context = process.env.CONTEXT;
+  if (!context || context === 'production') return;
+  const headersPath = path.join(distDir, '_headers');
+  const current = existsSync(headersPath)
+    ? `${readFileSync(headersPath, 'utf-8').trimEnd()}\n\n`
+    : '';
+  writeFileSync(
+    headersPath,
+    `${current}/*\n  X-Robots-Tag: noindex, nofollow\n`,
+    'utf-8',
+  );
+  console.log(`[prerender-meta] Contexto "${context}": vista previa con noindex.`);
+};
+
+blockPreviewIndexing();
 writeNotFoundPage(await render('/404/'));
 const sitemapUrls = writeSitemap();
 

@@ -52,7 +52,9 @@
           host === 'localhost' ||
           host === '127.0.0.1' ||
           host === '[::1]' ||
-          /\.local$/.test(host)
+          /\.local$/.test(host) ||
+          // Vistas previas de Netlify (ramas y deploy previews).
+          /\.netlify\.app$/.test(host)
         ) {
           disabled = true;
         }
