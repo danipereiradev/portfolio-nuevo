@@ -1,4 +1,4 @@
-/* Hallmark · redesign full · custom · idea: el teléfono del negocio, en grande · signature: el número hace de mostrador y la florista se apoya en él
+/* Hallmark · redesign full · custom · idea: el teléfono del negocio, en grande · signature: el número hace de mostrador y la mujer del avatar asoma detrás
    En px a propósito: index.css cambia el rem según el dispositivo (13 px en escritorio, 12 px en Android).
    Color: blanco, texto negro, gris claro para separar secciones y lima solo como acento. */
 @font-face {
@@ -145,7 +145,7 @@
 .hm-menu li a { display: block; padding-block: 8px; font-weight: 600; font-size: 19.2px; }
 .hm-menu .hm-lang { margin-top: 24px; text-decoration: underline; text-underline-offset: 0.3em; }
 
-/* Portada: el número es el mostrador y la florista está detrás */
+/* Portada: el número es el mostrador y ella está detrás */
 .hm-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 12px; padding-top: 24px; }
 .hm h1 { grid-column: 1 / -1; font-size: clamp(30px, 10.2vw, 62px); line-height: 0.98; letter-spacing: -0.035em; word-spacing: 0.04em; }
 .hm-hero .hm-lead { margin-block: 16px; font-size: 17px; line-height: 1.35; }
@@ -293,7 +293,6 @@ body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
   .hm-hero .hm-lead { margin-block: 20px 28px; font-size: clamp(18px, 1.5vw, 21px); }
   .hm-hero-photo { grid-area: 1 / 2 / 3 / 3; margin-right: 0; }
   .hm-hero-photo img { width: auto; max-width: 100%; max-height: max(330px, 57svh); margin-left: auto; }
-  .hm-hero-photo.is-wide { margin-left: -28%; }
   .hm-status { min-height: 30px; }
   .hm-says a { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: start; padding-block: 28px; }
   .hm-head { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: end; }
@@ -325,9 +324,3 @@ body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
 @media (prefers-reduced-motion: reduce) {
   .hm *, .hm *::after { transition: none !important; animation: none !important; }
 }
-
-/* Temporal: elegir foto y titular en la vista previa */
-.hm-picker { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; padding: 4px 8px; background: var(--hm-stone); font-size: 15px; }
-.hm-picker span { margin-right: 6px; }
-.hm-picker button { min-width: 32px; min-height: 40px; border-radius: 4px; font-weight: 600; }
-.hm-picker button[aria-pressed='true'] { background: var(--hm-ink); color: var(--hm-white); }

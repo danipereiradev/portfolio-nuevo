@@ -12,6 +12,7 @@ type HomeContent = {
     /** La parte del medio va en negrita */
     lead: [string, string, string];
     whatsapp: string;
+    photoAlt: string;
     callLabel: string;
     hours: string;
     callback: {
@@ -86,6 +87,7 @@ export const HOME: Record<Lang, HomeContent> = {
         ' y te llevamos las redes. Desde Torrejón de Ardoz, para negocios de toda España.',
       ],
       whatsapp: 'Escríbenos por WhatsApp',
+      photoAlt: 'Una mujer con gafas se lleva las manos a la cara, sorprendida',
       callLabel: 'Llama a 36web',
       hours: 'De lunes a viernes, de 9 a 18 h. Sábados, de\u00a09\u00a0a\u00a014\u00a0h.',
       callback: {
@@ -264,6 +266,7 @@ export const HOME: Record<Lang, HomeContent> = {
       ],
       cta: 'Get a free review',
       whatsapp: 'Message us on WhatsApp',
+      photoAlt: 'A woman in glasses holds her face in surprise',
       callLabel: 'Call 36web',
       hours: 'Monday to Friday, 9:00 to 18:00. Saturday, 9:00 to 14:00.',
       callback: {

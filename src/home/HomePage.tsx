@@ -14,8 +14,6 @@ import GoogleBadge from '../redesign/GoogleBadge';
 import { photoSrcSet } from '../utils/srcset';
 import CallbackForm from './CallbackForm';
 import { HOME } from './content';
-import HeroPicker from './HeroPicker';
-import { PHOTOS } from './heroOptions';
 import { getOpenStatus } from './openStatus';
 import { PhoneLink, WhatsAppLink } from './PhoneLink';
 import ReviewVideo from './ReviewVideo';
@@ -85,24 +83,11 @@ export default function HomePage() {
   const { services } = useServices();
   const cases = useCases();
   const c = HOME[lang];
-  // Temporal: en la vista previa Dani elige la foto (?foto=2).
-  const [photoIndex, setPhotoIndex] = useState(0);
-  const [preview, setPreview] = useState(false);
-  useEffect(() => {
-    if (!/(^localhost|\.netlify\.app)$/.test(window.location.hostname)) return;
-    setPreview(true);
-    const wanted = new URLSearchParams(window.location.search).get('foto');
-    setPhotoIndex(Math.max(0, PHOTOS.findIndex((p) => p.name === wanted)));
-  }, []);
-  const photo = PHOTOS[photoIndex];
   const featured = cases.find((item) => item.slug === 'carper-sonido');
   const others = cases.filter((item) => item !== featured).slice(0, 2);
 
   return (
     <main className='hm'>
-      {preview ? (
-        <HeroPicker photo={photoIndex} onPhoto={setPhotoIndex} />
-      ) : null}
       <section className='hm-hero'>
         <div className='hm-wrap hm-hero-grid'>
           <h1>
@@ -114,17 +99,16 @@ export default function HomePage() {
             <strong>{c.hero.lead[1]}</strong>
             {c.hero.lead[2]}
           </p>
-          <div className={`hm-hero-photo ${photo.className ?? ''}`}>
+          <div className='hm-hero-photo'>
             <img
-              key={photo.name}
               // React 18 solo conoce el atributo en minúsculas, y los tipos no.
               {...{ fetchpriority: 'high' }}
-              src={photo.src}
-              srcSet={photo.srcSet}
-              sizes='(max-width: 767px) 48vw, 460px'
-              width={photo.width}
-              height={photo.height}
-              alt={photo.alt[lang]}
+              src='/img/home/avatar-1000.webp'
+              srcSet='/img/home/avatar-480.webp 480w, /img/home/avatar-1000.webp 1000w'
+              sizes='(max-width: 767px) 48vw, 430px'
+              width={1362}
+              height={1405}
+              alt={c.hero.photoAlt}
             />
           </div>
         </div>
