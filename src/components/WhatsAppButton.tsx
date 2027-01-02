@@ -11,7 +11,6 @@ import {
   buildWhatsAppUrl,
   getWhatsAppMessageForPath,
   isAdsMaintenanceLandingPath,
-  isHomePath,
   isAdsLaunchLandingPath,
   isLegalPath,
   isFormThanksPath,
@@ -97,7 +96,6 @@ const WhatsAppButton = () => {
   }
 
   if (
-    isHomePath(pathname) ||
     isLegalPath(pathname) ||
     isFormThanksPath(pathname)
   )
