@@ -340,3 +340,30 @@ body:has(.hm-hero) .cookies-tab { justify-content: flex-end; }
 @media (prefers-reduced-motion: reduce) {
   .hm *, .hm *::after { transition: none !important; animation: none !important; }
 }
+
+/* Botón flotante «IA». A la derecha, encima de WhatsApp (móvil) o de la pestaña de cookies (escritorio). */
+.hm-ai { position: fixed; z-index: 40; bottom: 24px; right: 20px; font-family: var(--hm-text); color: var(--hm-ink); }
+.hm-ai-btn {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--hm-ink);
+  border-radius: 50%;
+  background: var(--hm-white);
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1;
+  transition: background-color 0.16s;
+}
+.hm-ai-btn:hover, .hm-ai-btn[aria-expanded='true'] { background: var(--hm-lime); }
+.hm-ai-btn:focus-visible { outline: 3px solid var(--hm-ink); outline-offset: 3px; box-shadow: 0 0 0 3px var(--hm-white); }
+/* El relleno de abajo une el aviso con el botón: el ratón pasa de uno a otro sin que se cierre. */
+.hm-ai-note { position: absolute; bottom: 100%; right: 0; width: min(340px, calc(100vw - 50px)); padding-bottom: 12px; }
+.hm-ai-note[hidden] { display: none; }
+.hm-ai-note p { padding: 18px 20px; border-radius: 8px; background: var(--hm-ink); color: var(--hm-white); border: 1px solid var(--hm-soft); font-size: 16px; line-height: 1.5; text-wrap: pretty; }
+html.cookies-open .hm-ai { display: none; }
+.whatsapp-bubble ~ .hm-ai { bottom: 92px; right: 30px; }
+@media (min-width: 768px) {
+  .hm-ai, .whatsapp-bubble ~ .hm-ai { bottom: 64px; right: 24px; }
+}
