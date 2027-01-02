@@ -13,6 +13,7 @@ import { PrefsProvider } from './redesign/prefs';
 import MeasurementConsent from './components/MeasurementConsent';
 import BackToTopButton from './components/BackToTopButton';
 import WhatsAppButton from './components/WhatsAppButton';
+import AiNoteButton from './components/AiNoteButton';
 import {
   isMaintenanceActive,
   isMaintenancePreviewPath,
@@ -163,6 +164,7 @@ function AppContent() {
       </div>
       <BackToTopButton />
       <WhatsAppButton />
+      <AiNoteButton />
     </div>
     </>
   );
