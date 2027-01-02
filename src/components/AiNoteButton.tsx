@@ -56,8 +56,8 @@ export default function AiNoteButton() {
         {open ? (
           <p>
             {t(
-              'En 36web somos partidarios de un uso responsable de la IA. Utilizamos Claude Code y Codex para automatizar procesos repetitivos y trabajar más rápido, y eso se ve reflejado en el precio final. No utilizamos IA para diseñar ni para tareas creativas.',
-              'At 36web we believe in using AI responsibly. We use Claude Code and Codex to automate repetitive processes and work faster, and that is reflected in the final price. We don’t use AI for design or creative work.',
+              'En 36web somos partidarios de un uso responsable de la IA. Utilizamos Claude Code y Codex para automatizar procesos repetitivos y trabajar más rápido, y eso se ve reflejado en el precio final. El diseño y las decisiones creativas son cosa nuestra.',
+              'At 36web we believe in using AI responsibly. We use Claude Code and Codex to automate repetitive processes and work faster, and that is reflected in the final price. The design and the creative decisions are ours.',
             )}
           </p>
         ) : null}
